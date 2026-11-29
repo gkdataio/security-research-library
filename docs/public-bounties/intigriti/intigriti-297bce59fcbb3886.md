@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-28T16:22:06Z.
+**Capture time:** 2026-11-29T16:23:16Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/dpgm/hetlaatstenieuws/detail>)
 

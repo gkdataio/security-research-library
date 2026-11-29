@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "completed_at": "2026-11-28T15:41:01.341327Z",
+  "completed_at": "2026-11-29T15:42:14.595877Z",
   "status": "incomplete",
   "mode": "offline_observation_import",
   "notice": "New means absent from the historical URL baseline, not newly launched. Directory listings are not testing authorization. No removals inferred; canonical data is unchanged.",
@@ -39,8 +39,8 @@
       "reason": "No current browser-observed complete directory supplied. No live collector is implemented."
     }
   ],
-  "baseline_sha256": "cde418c9a461ed0d9ddd4f9083ae8d773e36a4cd169ccfe99731671f291596f6",
-  "workflow_run_id": "46161093464",
+  "baseline_sha256": "e7d1bb81901dc84cad39c895e53ad4651c66051bba7c6384edc099e49deabbac",
+  "workflow_run_id": "46279845066",
   "workflow_run_attempt": "1",
-  "baseline_commit": "aabf47876ff79cbad2a6cbef0a44fe5bfcad3ce1"
+  "baseline_commit": "05320c2caf3ac9a98bcb4a1872cedda01ea46402"
 }
