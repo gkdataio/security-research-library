@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** verified policy record.
 
-**Capture time:** 2026-11-29T16:24:35Z.
+**Capture time:** 2026-11-30T20:11:43Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail>)
 

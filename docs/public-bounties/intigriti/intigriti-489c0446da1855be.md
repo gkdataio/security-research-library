@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:25:20Z.
+**Capture time:** 2026-11-30T20:12:27Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/truelayer/truelayer/detail>)
 
-## In-scope entries (33)
+## In-scope entries (34)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | \*\.truelayer\.cloud | Wildcard | — | Tier 3 | — |
 | \*\.truelayer\.com | Wildcard | — | Tier 3 | — |
 | \*\.truelayer\.io | Wildcard | — | Tier 3 | — |
+| mcp\.truelayer\.com | URL | http://mcp\.truelayer\.com | Tier 3 | — |
 | iOS SDK | Other | — | Tier 3 | — |
 | React Native SDK | Other | — | Tier 3 | — |
 | Web SDK | Other | — | Tier 3 | — |

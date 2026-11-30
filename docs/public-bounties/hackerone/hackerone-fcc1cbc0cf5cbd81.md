@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:17:51Z.
+**Capture time:** 2026-11-30T20:04:59Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/krisp/assets/download_csv.csv>)
 
-## In-scope entries (15)
+## In-scope entries (12)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -23,10 +23,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | krisp\.ai | URL | — | — | Bounty eligible |
 | account\.krisp\.ai | URL | — | — | Bounty eligible |
 | api\.krisp\.ai | URL | — | — | Bounty eligible |
-| teams\.krisp\.ai | URL | — | — | Bounty eligible |
-| download\.krisp\.ai | URL | — | — | Bounty eligible |
 | analytics\.krisp\.ai | URL | — | — | Bounty eligible |
-| upld\.krisp\.ai | URL | — | — | Bounty eligible |
 | \*\.krisp\.ai | WILDCARD | — | — | Bounty eligible |
 | help\.krisp\.ai | URL | — | — | Not bounty eligible |
 | Other | OTHER | — | — | Bounty eligible |
@@ -34,7 +31,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | help-jp\.krisp\.ai | URL | — | — | Not bounty eligible |
 | app\.krisp\.ai | URL | — | — | Bounty eligible |
 
-## Out-of-scope entries (6)
+## Out-of-scope entries (7)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -44,6 +41,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | voice-ai-newsletter\.krisp\.ai | URL | — | — | Not bounty eligible |
 | sdk-docs\.krisp\.ai | URL | — | — | Not bounty eligible |
 | metabase\.krisp\.ai | URL | — | — | Not bounty eligible |
+| collateral\.krisp\.ai | URL | — | — | Not bounty eligible |
 
 **Limits**
 

@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:17:19Z.
+**Capture time:** 2026-11-30T20:04:27Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/hostinger/assets/download_csv.csv>)
 
-## In-scope entries (13)
+## In-scope entries (11)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -23,10 +23,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | hpanel\.hostinger\.com | URL | — | — | Bounty eligible |
 | builder\.hostinger\.com | URL | — | — | Bounty eligible |
 | H5G/Agency | OTHER | — | — | Bounty eligible |
-| horizons\.hostinger\.com | URL | — | — | Bounty eligible |
 | reach\.hostinger\.com | URL | — | — | Bounty eligible |
 | mail\.hostinger\.com | OTHER | — | — | Bounty eligible |
-| agents\.hostinger\.com | URL | — | — | Bounty eligible |
 | payments\.hostinger\.com | URL | — | — | Bounty eligible |
 | Managed OpenClaw | OTHER | — | — | Bounty eligible |
 | ecommerce\.hostinger\.com | URL | — | — | Bounty eligible |

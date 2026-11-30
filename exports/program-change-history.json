@@ -15679,6 +15679,365 @@
           ]
         }
       ]
+    },
+    {
+      "id": "7bedb2e632a31659279e8d30d15f643738d174232f2dd89088061222faf50356",
+      "recorded_at": "2026-11-30T20:14:49Z",
+      "baseline_commit": "7bf7cf42591b5e67e07c8966a29d500cff7c7e4f",
+      "baseline_digest": "9c89b1a662d1d23007d22953070234465e30e9cf3aa72022aa67562e08f49fca",
+      "current_digest": "d2e6ed8268351523984dc05572acb42b6c3ec978cd36f806724ce8f137d3028b",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-005bf6589fbb8fe1",
+          "name": "Lightspeed Hospitality",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/lightspeed-hospitality",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-21T05:12:10.834Z",
+              "after": "2026-11-30T03:44:24.292Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/lightspeed-hospitality/changelog/173a4630-df00-41fb-96ca-410934318301.json",
+              "after": "https://bugcrowd.com/engagements/lightspeed-hospitality/changelog/7affcdad-7c89-4b0a-b451-75467b70f1ad.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-1d80f55318d6b971",
+          "name": "Requirement Yogi (Bug bounty)",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/requirement-yogi",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of scope",
+                  "location": "https://docs.requirementyogi.com",
+                  "name": "Documentation (Out of scope)",
+                  "scope": "out"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of scope",
+                  "location": null,
+                  "name": "Corporate website (Out of scope) - https://www.requirementyogi.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out of scope",
+                  "location": null,
+                  "name": "Documentation (Out of scope) - https://docs.requirementyogi.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-06-24T23:40:19.459Z",
+              "after": "2026-11-30T15:29:05.411Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/requirement-yogi/changelog/1a2d4655-56f5-4c58-a543-cd511c1ddb7c.json",
+              "after": "https://bugcrowd.com/engagements/requirement-yogi/changelog/f324d794-8061-48b4-bfe3-f3752f6f9705.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-5988a137d047f023",
+          "name": "Lightspeed Retail",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/lightspeed-retail",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-21T05:15:44.465Z",
+              "after": "2026-11-30T03:47:52.212Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/lightspeed-retail/changelog/dc6b00d1-1558-4f82-a37e-94f5f14d55a2.json",
+              "after": "https://bugcrowd.com/engagements/lightspeed-retail/changelog/75ef8364-37ea-4092-8bd8-8cf0724b947f.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-801fed70d571ca5b",
+          "name": "CoStar Vulnerability Disclosure Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/costar-vdp-pro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-07T17:20:31.648Z",
+              "after": "2026-11-30T12:20:32.269Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/costar-vdp-pro/changelog/9e347b78-3183-4a14-9f94-34a38994eb66.json",
+              "after": "https://bugcrowd.com/engagements/costar-vdp-pro/changelog/2f5c51c8-e0ee-4239-abfd-278f88f97644.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-8501ce85809a9bd4",
+          "name": "Banco Plata",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/banco_plata?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "https://bancoplata.mx/*/stop-calls",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "https://platacard.mx/*/stop-calls",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-b7411606785f28e7",
+          "name": "TikTok",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/tiktok?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "academy-outbound-ads.tiktok.com",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "academy-outbound-ads.tiktok.com",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-b883a2de21ea0333",
+          "name": "Semrush",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/semrush?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "*.prowly.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.myinsights.io",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.scatec.io",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.sellzone.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.seoab.io",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.seoquake.com",
+                  "scope": "in"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.prowly.com",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-c11655104a7ffb56",
+          "name": "hostinger ",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/hostinger?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "agents.hostinger.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "horizons.hostinger.com",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-fcc1cbc0cf5cbd81",
+          "name": "Krisp",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/krisp?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "download.krisp.ai",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "teams.krisp.ai",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "upld.krisp.ai",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "collateral.krisp.ai",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-489c0446da1855be",
+          "name": "TrueLayer",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/truelayer/truelayer",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 3",
+                  "location": "http://mcp.truelayer.com",
+                  "name": "mcp.truelayer.com",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

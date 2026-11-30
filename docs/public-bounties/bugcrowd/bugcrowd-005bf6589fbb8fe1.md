@@ -10,9 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-22T14:57:34Z.
-
-**Latest refresh failed (2026-11-29T15:56:05Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Capture time:** 2026-11-30T19:43:16Z.
 
 **Directory category:** Bug Bounty.
 
@@ -20,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Computer Software.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/lightspeed-hospitality/changelog/173a4630-df00-41fb-96ca-410934318301.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/lightspeed-hospitality/changelog/7affcdad-7c89-4b0a-b451-75467b70f1ad.json>)
 
 ## In-scope entries (3)
 

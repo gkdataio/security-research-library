@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:15:01Z.
+**Capture time:** 2026-11-30T20:02:08Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/banco_plata/assets/download_csv.csv>)
 
@@ -26,12 +26,14 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | plata\.co | URL | — | — | Bounty eligible |
 | prime\.plata\.co | API | — | — | Bounty eligible |
 
-## Out-of-scope entries (2)
+## Out-of-scope entries (4)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | https://bancoplata\.mx/\*/whistleblowing | WILDCARD | — | — | Not bounty eligible |
 | https://platacard\.mx/\*/whistleblowing | WILDCARD | — | — | Not bounty eligible |
+| https://bancoplata\.mx/\*/stop-calls | WILDCARD | — | — | Not bounty eligible |
+| https://platacard\.mx/\*/stop-calls | WILDCARD | — | — | Not bounty eligible |
 
 **Limits**
 

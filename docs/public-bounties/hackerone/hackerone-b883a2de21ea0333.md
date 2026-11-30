@@ -10,25 +10,20 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:19:57Z.
+**Capture time:** 2026-11-30T20:07:05Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/semrush/assets/download_csv.csv>)
 
-## In-scope entries (14)
+## In-scope entries (9)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | \*\.semrush\.com | WILDCARD | — | — | Bounty eligible |
 | \*\.berush\.com | WILDCARD | — | — | Not bounty eligible |
 | \*\.semrush\.net | WILDCARD | — | — | Bounty eligible |
-| \*\.seoquake\.com | WILDCARD | — | — | Bounty eligible |
-| \*\.seoab\.io | WILDCARD | — | — | Bounty eligible |
-| \*\.scatec\.io | WILDCARD | — | — | Bounty eligible |
 | workflows\.semrush\.com | URL | — | — | Not bounty eligible |
 | investors\.semrush\.com | URL | — | — | Not bounty eligible |
-| \*\.sellzone\.com | WILDCARD | — | — | Bounty eligible |
-| \*\.prowly\.com | WILDCARD | — | — | Not bounty eligible |
-| \*\.myinsights\.io | WILDCARD | — | — | Bounty eligible |
+| \*\.prowly\.com | WILDCARD | — | — | Bounty eligible |
 | Other Semrush Related Asset | OTHER | — | — | Bounty eligible |
 | Leaked/Сompromised Employee accounts | OTHER | — | — | Bounty eligible |
 | www\.semrush\.com | URL | — | — | Bounty eligible |

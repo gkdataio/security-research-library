@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:22:14Z.
+**Capture time:** 2026-11-30T20:09:23Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/aswatson/superdrug/detail>)
 

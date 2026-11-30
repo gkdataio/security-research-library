@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-29T16:15:30Z.
+**Capture time:** 2026-11-30T20:02:36Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/chaturbate/assets/download_csv.csv>)
 
