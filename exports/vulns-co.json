@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-10-05T21:13:58Z",
+  "latest_reviewed_at": "2026-12-02T23:42:32Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -3147,7 +3147,7 @@
       "impact": "Memory read/write was possible. The researcher describes possible code execution within Chrome's renderer when combined with a separate V8 heap-sandbox escape. This does not establish escape from the renderer's process sandbox or full-machine compromise.",
       "defensive_takeaways": [
         "Optimized execution must invalidate cached assumptions when object state changes and handle all supported object families consistently.",
-        "Distinguish issue-status fixes from stable-release availability."
+        "The researcher and Chrome release notes identify Chrome 142.0.7444.59/60 as the stable fix. Use the release for your platform to confirm patch coverage."
       ],
       "reward": {
         "amount": 50000,
@@ -3247,7 +3247,7 @@
           "title": "Chrome Stable Channel Update for Desktop, 2025-10-28",
           "type": "vendor",
           "author": "Google Chrome team",
-          "retrieved_at": "2026-10-02T16:08:00Z",
+          "retrieved_at": "2026-12-02T23:42:32Z",
           "supports": [
             "reward",
             "dates",
@@ -3263,7 +3263,7 @@
           "title": "Security rewards at Google: Two MEEELLION Dollars Later",
           "type": "vendor",
           "author": "Chromium team",
-          "retrieved_at": "2026-10-02T16:08:00Z",
+          "retrieved_at": "2026-12-02T23:42:32Z",
           "supports": [
             "reward"
           ]
@@ -3274,7 +3274,7 @@
           "title": "GHSL-2025-114: Chromium V8 advisory",
           "type": "researcher",
           "author": "Man Yue Mo / GitHub Security Lab",
-          "retrieved_at": "2026-10-02T16:08:00Z",
+          "retrieved_at": "2026-12-02T23:42:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -3287,8 +3287,8 @@
       "primary_source_id": "researcher-advisory",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T16:08:00Z",
-        "method": "Public Chromium issue award/date metadata read in the cloud browser; official release corroborates exact per-issue total and CVE. Researcher advisory independently reviewed.",
+        "reviewed_at": "2026-12-02T23:42:32Z",
+        "method": "Rechecked the Chrome stable release notice and GitHub Security Lab advisory for the report identity, award amount, public dates, impact limits, and fixed release. Rechecked the Chromium currency reference. Issue-tracker-only dates and the original panel comment retain their prior source review.",
         "limitations": [
           "Case notices use dollar notation; USD denomination relies on official Chromium program context.",
           "Award decisions are established; payment completion is not.",
