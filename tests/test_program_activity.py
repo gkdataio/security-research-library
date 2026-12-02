@@ -21,7 +21,7 @@ class ProgramActivityTests(unittest.TestCase):
         self.program = "https://bugcrowd.com/engagements/example"
         self.catalog = [{"id": "test-program", "program_url": self.program}]
         self.disclosure = dict(type="crowdstream_disclosure", program_url=self.program,
-                               source_url="https://bugcrowd.com/disclosures/example-public-id",
+                               source_url="https://bugcrowd.com/disclosures/00000000-0000-0000-0000-000000000001/example-disclosure",
                                published_date=None, reviewed_date="2026-12-02")
         self.announcement = dict(type="program_announcement", program_url=self.program,
                                  source_url=self.program + "/announcements/example-id",
@@ -48,6 +48,15 @@ class ProgramActivityTests(unittest.TestCase):
         first = json.loads(self.export([self.announcement]))["entries"][0]
         later = json.loads(self.export([dict(self.announcement, reviewed_date="2026-12-03")]))["entries"][0]
         self.assertEqual(first["id"], later["id"])
+
+    def test_disclosure_slug_does_not_change_identity(self):
+        first = json.loads(self.export([self.disclosure]))["entries"][0]
+        changed = dict(self.disclosure, source_url=self.disclosure["source_url"].rsplit("/", 1)[0] + "/updated")
+        later = json.loads(self.export([changed]))["entries"][0]
+        self.assertEqual(first["id"], later["id"])
+        self.assertEqual(changed["source_url"], later["source_url"])
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            self.export([self.disclosure, changed])
 
     def test_rejects_integrity_errors(self):
         bad_sets = [

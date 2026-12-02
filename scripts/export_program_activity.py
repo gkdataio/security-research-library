@@ -16,7 +16,7 @@ CATALOG = "exports/bugcrowd-programs.json"
 OUTPUT = "exports/program-activity.json"
 VERSION = "1.0.0"
 KINDS = ("crowdstream_disclosure", "program_announcement")
-SEGMENT = re.compile(r"[A-Za-z0-9_-]+")
+DISCLOSURE_ID = re.compile(r"[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}")
 PROGRAM_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
@@ -76,17 +76,24 @@ def build(root=ROOT):
         require_source_access(item["source_url"])
         host, path = public_url(item["source_url"])
         if kind == "crowdstream_disclosure":
-            if host != key[0] or len(path) != 2 or path[0] != "disclosures" or not SEGMENT.fullmatch(path[1]):
+            if (
+                host != key[0] or len(path) not in (2, 3) or path[0] != "disclosures"
+                or not DISCLOSURE_ID.fullmatch(path[1])
+            ):
                 raise ValueError("Expected a public disclosure permalink on the program's Bugcrowd host")
+            # The human-readable slug can change without changing the disclosure.
+            source_identity = f"{host}/disclosures/{path[1].lower()}"
         elif host != key[0] or path[:2] != key[1] or len(path) != 4 or path[2] != "announcements":
             raise ValueError("Expected an announcement permalink under the same engagement")
+        else:
+            source_identity = f"{host}/" + "/".join(path)
         reviewed = evidence_date(item["reviewed_date"])
         published = item["published_date"]
         if published is not None and evidence_date(published) > reviewed:
             raise ValueError("Publication date is after the review date")
         program = by_url[key]
         source_url = f"https://{host}/" + "/".join(path)
-        identity = (kind, program, source_url)
+        identity = (kind, program, source_identity)
         if identity in seen:
             raise ValueError("Duplicate program activity")
         seen.add(identity)

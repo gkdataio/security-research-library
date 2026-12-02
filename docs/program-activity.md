@@ -6,7 +6,7 @@
 
 This separate, versioned feed holds links to individually reviewed public CrowdStream disclosures and program announcements. It does not update scope or rewards and is not part of the award-backed report export.
 
-Join `entries[].program_id` to `programs[].id` in the Bugcrowd catalog. Use `entries[].id` to deduplicate imports. Each entry contains an activity type, official source URL, nullable publication date and review date. The review date is not a substitute for an unknown publication date.
+Join `entries[].program_id` to `programs[].id` in the Bugcrowd catalog. Use `entries[].id` to deduplicate imports. A CrowdStream disclosure keeps the same event ID if Bugcrowd changes the title slug in its permalink. Each entry contains an activity type, official source URL, nullable publication date and review date. The review date is not a substitute for an unknown publication date.
 
 Coverage is separate from retained entries. Version 1 starts with both activity types marked `not_checked` in `manual_review_only` mode. An empty array means no reviewed entries are stored; it does not mean Bugcrowd published nothing. There is no live or scheduled collection.
 

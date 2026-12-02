@@ -1,4 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "entries": []
+  "entries": [
+    {
+      "type": "crowdstream_disclosure",
+      "program_url": "https://bugcrowd.com/engagements/nasa-vdp",
+      "source_url": "https://bugcrowd.com/disclosures/6b94989f-9831-4e67-a07f-2ebc074b19b4/open-redirect",
+      "published_date": "2024-11-13",
+      "reviewed_date": "2026-12-02"
+    },
+    {
+      "type": "crowdstream_disclosure",
+      "program_url": "https://bugcrowd.com/engagements/nasa-vdp",
+      "source_url": "https://bugcrowd.com/disclosures/c209da9f-651f-4efc-a61d-1c12c1379f95/path-traversal",
+      "published_date": "2024-10-25",
+      "reviewed_date": "2026-12-02"
+    }
+  ]
 }

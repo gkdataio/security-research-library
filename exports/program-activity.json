@@ -11,5 +11,22 @@
       "mode": "manual_review_only"
     }
   },
-  "entries": []
+  "entries": [
+    {
+      "id": "activity-f0243ce39b647620723b6aceae3ba2803b587f5f4387a7f75cc42ade811b81d3",
+      "type": "crowdstream_disclosure",
+      "program_id": "bugcrowd-ec0cf9c95db08ebd",
+      "source_url": "https://bugcrowd.com/disclosures/6b94989f-9831-4e67-a07f-2ebc074b19b4/open-redirect",
+      "published_date": "2024-11-13",
+      "reviewed_date": "2026-12-02"
+    },
+    {
+      "id": "activity-3f6ad21efa32f69d76ba459692b211fd47265ad3670c8cbb193b021d47bb604d",
+      "type": "crowdstream_disclosure",
+      "program_id": "bugcrowd-ec0cf9c95db08ebd",
+      "source_url": "https://bugcrowd.com/disclosures/c209da9f-651f-4efc-a61d-1c12c1379f95/path-traversal",
+      "published_date": "2024-10-25",
+      "reviewed_date": "2026-12-02"
+    }
+  ]
 }
