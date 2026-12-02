@@ -175,6 +175,7 @@ Canonical records live in `data/`; files in `exports/` are deterministic, genera
 | Bugcrowd public VDP scope captures | [data/bugcrowd-vdp-scopes.json](data/bugcrowd-vdp-scopes.json) | [VDP capture schema](schema/bugcrowd-vdp-scopes.schema.json) | [exports/bugcrowd-programs.json](exports/bugcrowd-programs.json) |
 | Reconciled scope coverage | The three program collections above | Validated by [scope audit exporter](scripts/export_scope_audit.py) | [exports/program-scope-audit.json](exports/program-scope-audit.json) |
 | Public program policies | [data/programs/](data/programs/) | [Program schema](schema/program.schema.json) | [exports/programs.json](exports/programs.json) |
+| Reviewed Bugcrowd program activity | [data/program-activity.json](data/program-activity.json) | [Activity export schema](schema/program-activity-export.schema.json) | [exports/program-activity.json](exports/program-activity.json) |
 | Award-backed reports | [data/reports/](data/reports/) | [Report schema](schema/report.schema.json) | [exports/vulns-co.json](exports/vulns-co.json) |
 | Educational resources | [data/resources/](data/resources/) | [Resource schema](schema/resource.schema.json) | [exports/resources.json](exports/resources.json) |
 | Conceptual diagrams | [data/diagrams/](data/diagrams/) | [Diagram schema](schema/diagram.schema.json) | Included in [resources.json](exports/resources.json) |

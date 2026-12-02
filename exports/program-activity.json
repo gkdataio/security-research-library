@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "program_catalog": "exports/bugcrowd-programs.json",
+  "coverage": {
+    "crowdstream_disclosure": {
+      "status": "not_checked",
+      "mode": "manual_review_only"
+    },
+    "program_announcement": {
+      "status": "not_checked",
+      "mode": "manual_review_only"
+    }
+  },
+  "entries": []
+}

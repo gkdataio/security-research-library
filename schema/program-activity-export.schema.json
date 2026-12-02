@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public Bugcrowd program activity export",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "program_catalog", "coverage", "entries"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "program_catalog": {"const": "exports/bugcrowd-programs.json"},
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["crowdstream_disclosure", "program_announcement"],
+      "properties": {
+        "crowdstream_disclosure": {"$ref": "#/$defs/coverage"},
+        "program_announcement": {"$ref": "#/$defs/coverage"}
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "mode"],
+      "properties": {
+        "status": {"const": "not_checked"},
+        "mode": {"const": "manual_review_only"}
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "program_id", "source_url", "published_date", "reviewed_date"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^activity-[0-9a-f]{64}$"},
+        "type": {"enum": ["crowdstream_disclosure", "program_announcement"]},
+        "program_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "source_url": {"type": "string", "format": "uri", "pattern": "^https://(?:bugcrowd\\.com|(?:eu|gov)\\.bugcrowd\\.net)/[A-Za-z0-9_/-]+$"},
+        "published_date": {"type": ["string", "null"], "format": "date"},
+        "reviewed_date": {"type": "string", "format": "date"}
+      }
+    }
+  }
+}
