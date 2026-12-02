@@ -16038,6 +16038,175 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5440022c0525e8ab39f9b9b6adba99f887044f1cb9eaec795fd7ef5fe4fecb36",
+      "recorded_at": "2026-12-02T03:47:55Z",
+      "baseline_commit": "e220b68a78a98bf524ea40ee474d5fbe16d3caf8",
+      "baseline_digest": "d2e6ed8268351523984dc05572acb42b6c3ec978cd36f806724ce8f137d3028b",
+      "current_digest": "d77b1c97e16cc131e6c664eb77dd53098a1e0167e28cbcb0b0b9bf1ea390170e",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-2224351fa688572d",
+          "name": "ToolsPlus",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/toolsplus",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-08-19T23:46:12.381Z",
+              "after": "2026-12-01T03:36:35.815Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/toolsplus/changelog/2517f0c1-3ae0-4fb2-9f26-f910d8197176.json",
+              "after": "https://bugcrowd.com/engagements/toolsplus/changelog/0bf0edd2-e3e9-4069-9272-d63bcb21dc9e.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-9d9f8f6730052dfa",
+          "name": "SoundCloud",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/soundcloud",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-01-29T14:30:30.666Z",
+              "after": "2026-12-01T17:14:25.620Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/soundcloud/changelog/1450ec8b-3581-4da6-9025-960d20d7b4c9.json",
+              "after": "https://bugcrowd.com/engagements/soundcloud/changelog/3dcff387-72da-4133-adb7-e756cc184c97.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-eb00ad17166ce3df",
+          "name": "Felix Health Managed Bug Bounty Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/felix-health-mbb-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-09-23T17:01:25.709Z",
+              "after": "2026-12-01T22:45:17.664Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/felix-health-mbb-og/changelog/fe9726ec-9264-49e8-9fbf-2bb7e7439542.json",
+              "after": "https://bugcrowd.com/engagements/felix-health-mbb-og/changelog/c3ea16c0-7b3d-423c-a6ca-39fbaf50a6b8.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-f1eb6c244ded627b",
+          "name": "codeclou GmbH",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/codeclou",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-27T12:51:59.846Z",
+              "after": "2026-12-01T21:38:25.325Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/codeclou/changelog/a19f539a-119a-45ce-9a48-dfb149771597.json",
+              "after": "https://bugcrowd.com/engagements/codeclou/changelog/abd7148a-3ee1-46ee-ae39-1184aa77c022.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-441cfdf2fe7aac5e",
+          "name": "X / xAI",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/x?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "APPLE_STORE_APP_ID",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "co.anysphere.sand",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Grok Bot Desktop",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "cursor.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "cursor.sh",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "authenticator.cursor.sh",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-948ca6c9ff8f5ff6",
+          "name": "Visa",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/visa?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://ebctest.cybersource.com/sps/v1/seller",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

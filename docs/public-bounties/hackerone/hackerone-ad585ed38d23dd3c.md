@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-30T20:05:01Z.
+**Capture time:** 2026-12-02T03:37:56Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/kubernetes/assets/download_csv.csv>)
 

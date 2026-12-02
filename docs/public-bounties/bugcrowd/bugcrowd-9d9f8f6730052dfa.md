@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-30T19:55:00Z.
+**Capture time:** 2026-12-02T03:27:58Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Entertainment.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/soundcloud/changelog/1450ec8b-3581-4da6-9025-960d20d7b4c9.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/soundcloud/changelog/3dcff387-72da-4133-adb7-e756cc184c97.json>)
 
 ## In-scope entries (10)
 

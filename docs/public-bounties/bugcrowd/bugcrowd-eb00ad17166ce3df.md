@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-30T19:38:00Z.
+**Capture time:** 2026-12-02T03:11:06Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Healthcare.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/felix-health-mbb-og/changelog/fe9726ec-9264-49e8-9fbf-2bb7e7439542.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/felix-health-mbb-og/changelog/c3ea16c0-7b3d-423c-a6ca-39fbaf50a6b8.json>)
 
 ## In-scope entries (2)
 

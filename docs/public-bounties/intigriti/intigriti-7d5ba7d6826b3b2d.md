@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-30T20:12:16Z.
+**Capture time:** 2026-12-02T03:45:11Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/sqills/sqillscorporatewebsite/detail>)
 
