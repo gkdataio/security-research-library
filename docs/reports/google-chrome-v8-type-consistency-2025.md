@@ -25,7 +25,7 @@ Memory read/write was possible\. The researcher describes possible code executio
 ## Defensive lessons
 
 - Optimized execution must invalidate cached assumptions when object state changes and handle all supported object families consistently\.
-- Distinguish issue-status fixes from stable-release availability\.
+- The researcher and Chrome release notes identify Chrome 142\.0\.7444\.59/60 as the stable fix\. Use the release for your platform to confirm patch coverage\.
 
 ## Award and evidence
 
@@ -50,7 +50,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T16:08:00Z. Public Chromium issue award/date metadata read in the cloud browser; official release corroborates exact per-issue total and CVE\. Researcher advisory independently reviewed\.
+Reviewed: 2026-12-02T23:42:32Z. Rechecked the Chrome stable release notice and GitHub Security Lab advisory for the report identity, award amount, public dates, impact limits, and fixed release\. Rechecked the Chromium currency reference\. Issue-tracker-only dates and the original panel comment retain their prior source review\.
 
 - Case notices use dollar notation; USD denomination relies on official Chromium program context\.
 - Award decisions are established; payment completion is not\.
@@ -64,8 +64,8 @@ Reviewed: 2026-10-02T16:08:00Z. Public Chromium issue award/date metadata read i
 ## Sources and attribution
 
 - [Chromium issue 447613211](<https://issues.chromium.org/issues/447613211>) — Google Chromium security team; source ID: vendor-report; retrieved 2026-10-02T16:08:00Z.
-- [Chrome Stable Channel Update for Desktop, 2025-10-28](<https://chromereleases.googleblog.com/2025/10/stable-channel-update-for-desktop_28.html?hl=fr>) — Google Chrome team; source ID: release; retrieved 2026-10-02T16:08:00Z.
-- [Security rewards at Google: Two MEEELLION Dollars Later](<https://blog.chromium.org/2013/08/security-rewards-at-google-two.html>) — Chromium team; source ID: currency-context; retrieved 2026-10-02T16:08:00Z.
-- [GHSL-2025-114: Chromium V8 advisory](<https://securitylab.github.com/advisories/GHSL-2025-114_Chromium/>) — Man Yue Mo / GitHub Security Lab; source ID: researcher-advisory; retrieved 2026-10-02T16:08:00Z.
+- [Chrome Stable Channel Update for Desktop, 2025-10-28](<https://chromereleases.googleblog.com/2025/10/stable-channel-update-for-desktop_28.html?hl=fr>) — Google Chrome team; source ID: release; retrieved 2026-12-02T23:42:32Z.
+- [Security rewards at Google: Two MEEELLION Dollars Later](<https://blog.chromium.org/2013/08/security-rewards-at-google-two.html>) — Chromium team; source ID: currency-context; retrieved 2026-12-02T23:42:32Z.
+- [GHSL-2025-114: Chromium V8 advisory](<https://securitylab.github.com/advisories/GHSL-2025-114_Chromium/>) — Man Yue Mo / GitHub Security Lab; source ID: researcher-advisory; retrieved 2026-12-02T23:42:32Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
