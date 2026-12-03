@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-02T03:08:08Z.
+**Capture time:** 2026-12-03T07:54:27Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -18,9 +18,9 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/costar-vdp-pro/changelog/2f5c51c8-e0ee-4239-abfd-278f88f97644.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/costar-vdp-pro/changelog/988bf23e-a360-435f-a366-4c876934dafc.json>)
 
-## In-scope entries (63)
+## In-scope entries (78)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -87,12 +87,32 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 | Deal Navigator | website | https://www\.dealnavigator\.com | In Scope | — |
 | Dev Auth Matterport | website | https://dev-authn\.matterport\.com/ | In Scope | — |
 | Dev CaptureServices Matterport | website | https://dev-captureservices\.matterport\.com | In Scope | — |
+| Domain | website | https://\*\.domain\.com\.au | In Scope | — |
+| Commercial Realestate | website | https://\*\.commercialrealestate\.com\.au | In Scope | — |
+| Realtime Agent | website | https://\*\.realtimeagent\.com\.au | In Scope | — |
+| AllHomes | website | https://\*\.allhomes\.com\.au | In Scope | — |
+| PriceFinder | website | https://\*\.pricefinder\.com\.au | In Scope | — |
+| CampaignTrack | website | https://\*\.campaigntrack\.com | In Scope | — |
+| Realbase | website | https://\*\.realbase\.io | In Scope | — |
+| RealHub | website | https://\*\.realhub\.com\.au | In Scope | — |
+| Domain Job Track | website | https://\*\.jobtrackstudio\.com | In Scope | — |
+| Skylight | website | https://skylight\.domain\.com\.au/ | In Scope | — |
+| Domain Users | website | https://users\.domain\.com\.au/ | In Scope | — |
+| Bid tracker | website | https://\*\.bidtracker\.com\.au | In Scope | — |
+| Commercial View | website | https://\*\.commercialview\.com\.au | In Scope | — |
+| Real Hub App | website | https://\*\.realhubapp\.com | In Scope | — |
+| Domain Developer | website | https://developer\.domain\.com\.au/ | In Scope | — |
 
-## Out-of-scope entries (1)
+## Out-of-scope entries (6)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | OnTheMarket | website | https://www\.onthemarket\.com/ | Out-of-Scope | — |
+| https://agent\.domain\.com\.au/contact-us/ | website | https://agent\.domain\.com\.au/contact-us/ | Out-of-Scope | — |
+| https://agent\.domain\.com\.au/wp-admin/admin-ajax\.php | website | https://agent\.domain\.com\.au/wp-admin/admin-ajax\.php | Out-of-Scope | — |
+| https://www\.allhomes\.com\.au/wsvc/listing/sale/\*/contact | website | https://www\.allhomes\.com\.au/wsvc/listing/sale/\*/contact | Out-of-Scope | — |
+| https://www\.realtimeagent\.com\.au/wp-admin/admin-ajax\.php | website | https://www\.realtimeagent\.com\.au/wp-admin/admin-ajax\.php | Out-of-Scope | — |
+| https://www\.domain\.com\.au/phoenix/api/simple-enquiry | api | https://www\.domain\.com\.au/phoenix/api/simple-enquiry | Out-of-Scope | — |
 
 **Limits**
 

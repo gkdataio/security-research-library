@@ -80,7 +80,7 @@
       "title": "Current published public asset table",
       "url": "https://hackerone.com/teams/arc-bbp/assets/download_csv.csv",
       "publisher": "HackerOne",
-      "retrieved_at": "2026-12-02T03:34:54Z",
+      "retrieved_at": "2026-12-03T08:21:13Z",
       "provenance": "official_primary",
       "access_method": "text"
     }
@@ -88,7 +88,7 @@
   "asset_scope": {
     "capture_status": "published_list",
     "collection_method": "official_platform_scope_table",
-    "verified_at": "2026-12-02T03:34:54Z",
+    "verified_at": "2026-12-03T08:21:13Z",
     "source_ids": [
       "automated-public-asset-scope"
     ],

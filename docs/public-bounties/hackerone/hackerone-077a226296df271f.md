@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-02T03:35:48Z.
+**Capture time:** 2026-12-03T08:22:07Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/common_codes/assets/download_csv.csv>)
 
-## In-scope entries (7)
+## In-scope entries (11)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -25,13 +25,18 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://wallet-backend-sandbox\.apps\.sandbox\.nwb\.youniqx\.com/v1/mdvm | API | — | — | Bounty eligible |
 | https://wallet-backend-sandbox\.apps\.sandbox\.nwb\.youniqx\.com/v1/pns | API | — | — | Bounty eligible |
 | https://wallet-backend-sandbox\.apps\.sandbox\.nwb\.youniqx\.com/status-lists | API | — | — | Bounty eligible |
+| https://pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
+| https://pidp-tsl\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
+| https://pidp-tsl\.preprod\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
+| https://preprod\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
 
-## Out-of-scope entries (2)
+## Out-of-scope entries (3)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
-| OOS: All domains from \[\*\.\]bundesdruckerei\.de | API | — | — | Not bounty eligible |
 | OOS: All other domains from \[\*\.\]youniqx\.com | API | — | — | Not bounty eligible |
+| OOS: All other domains from \[\*\.\]bundesdruckerei\.de | API | — | — | Not bounty eligible |
+| OOS: All domains from \[\*\.\]eid-service\.de | API | — | — | Not bounty eligible |
 
 **Limits**
 

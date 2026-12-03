@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-02T03:26:50Z.
+**Capture time:** 2026-12-03T08:13:09Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -18,7 +18,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/shuffle-vdp-pro/changelog/75306841-cccc-459c-9227-8555e893c76e.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/shuffle-vdp-pro/changelog/df74b582-05b5-43d0-8b41-208632c9846a.json>)
 
 ## In-scope entries (2)
 
@@ -27,13 +27,14 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 | \*\.shuffle\.com | website | — | In Scope  | — |
 | \*\.shuffle\.us | website | — | In Scope  | — |
 
-## Out-of-scope entries (3)
+## Out-of-scope entries (4)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | https://shufflecommunity\.com | website | https://shufflecommunity\.com | Out of Scope | — |
 | https://shuffle\.store | website | https://shuffle\.store | Out of Scope | — |
 | Third Party Software | other | — | Out of Scope | — |
+| Payment &amp; Wallet Systems | website | — | Out of Scope | — |
 
 **Limits**
 

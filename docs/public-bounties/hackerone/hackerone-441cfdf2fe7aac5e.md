@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-02T03:41:36Z.
+**Capture time:** 2026-12-03T08:28:04Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/x/assets/download_csv.csv>)
 
-## In-scope entries (27)
+## In-scope entries (31)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -45,12 +45,16 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | cursor\.sh | URL | — | — | Bounty eligible |
 | Grok Bot Desktop | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
 | co\.anysphere\.sand | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
+| ai\.x\.grok\.bot | GOOGLE\_PLAY\_APP\_ID | — | — | Bounty eligible |
+| Grok Build Desktop | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
+| co\.anysphere\.cursor | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
+| spacexsi\.com | URL | — | — | Bounty eligible |
 
 ## Out-of-scope entries (2)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
-| grok-build | DOWNLOADABLE\_EXECUTABLES | — | — | Not bounty eligible |
+| grok-build-cli | DOWNLOADABLE\_EXECUTABLES | — | — | Not bounty eligible |
 | authenticator\.cursor\.sh | URL | — | — | Not bounty eligible |
 
 **Limits**

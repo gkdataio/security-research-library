@@ -10,9 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-18T16:01:28Z.
-
-**Latest refresh failed (2026-12-02T03:14:14Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Capture time:** 2026-12-03T08:00:37Z.
 
 **Directory category:** Bug Bounty.
 
@@ -20,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Technology.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/internetbrands-public/changelog/a063cf43-0c33-4844-b8ac-cf7107ff27eb.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/internetbrands-public/changelog/279f71cc-7386-4ca4-be55-36d72f5c030d.json>)
 
 ## In-scope entries (24)
 

@@ -16207,6 +16207,474 @@
           ]
         }
       ]
+    },
+    {
+      "id": "476d503df37566674fb843cfd15deeb97e3a29caf50225060965918519a9a6cf",
+      "recorded_at": "2026-12-03T08:34:27Z",
+      "baseline_commit": "1652e2f988b45f1c34c149364cdfc58d72dec8e2",
+      "baseline_digest": "d77b1c97e16cc131e6c664eb77dd53098a1e0167e28cbcb0b0b9bf1ea390170e",
+      "current_digest": "4dfc50a184805f5ee530f4a0058c40c98a52e1c8383b2c157d867b93176cbf4e",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-65fd0d2e30008d52",
+          "name": "Internet Brands Public",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/internetbrands-public",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-22T16:14:48.523Z",
+              "after": "2026-12-02T21:34:19.783Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/internetbrands-public/changelog/a063cf43-0c33-4844-b8ac-cf7107ff27eb.json",
+              "after": "https://bugcrowd.com/engagements/internetbrands-public/changelog/279f71cc-7386-4ca4-be55-36d72f5c030d.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-6e1a96cd94993d4f",
+          "name": "Soteri Marketplace Bug Bounty",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/soteri",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-05-05T14:16:58.152Z",
+              "after": "2026-12-02T21:05:07.543Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/soteri/changelog/0dff46a7-7de9-42b0-998e-6818732b52c5.json",
+              "after": "https://bugcrowd.com/engagements/soteri/changelog/4858226c-f827-4a9a-ae8a-18300627066f.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-78e9b168b036d683",
+          "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-17T12:50:52.792Z",
+              "after": "2026-12-02T16:49:03.963Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og/changelog/e815baf1-ffee-40e7-a341-36eedf3aaa92.json",
+              "after": "https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og/changelog/7df02399-3f97-47ee-95e8-77db58850496.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-801fed70d571ca5b",
+          "name": "CoStar Vulnerability Disclosure Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/costar-vdp-pro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.allhomes.com.au",
+                  "name": "AllHomes",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.bidtracker.com.au",
+                  "name": "Bid tracker",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.campaigntrack.com",
+                  "name": "CampaignTrack",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.commercialrealestate.com.au",
+                  "name": "Commercial Realestate",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.commercialview.com.au",
+                  "name": "Commercial View",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.domain.com.au",
+                  "name": "Domain",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.jobtrackstudio.com",
+                  "name": "Domain Job Track",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.pricefinder.com.au",
+                  "name": "PriceFinder",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.realbase.io",
+                  "name": "Realbase",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.realhub.com.au",
+                  "name": "RealHub",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.realhubapp.com",
+                  "name": "Real Hub App",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://*.realtimeagent.com.au",
+                  "name": "Realtime Agent",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://developer.domain.com.au/",
+                  "name": "Domain Developer",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://skylight.domain.com.au/",
+                  "name": "Skylight",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://users.domain.com.au/",
+                  "name": "Domain Users",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "api",
+                  "group": "Out-of-Scope",
+                  "location": "https://www.domain.com.au/phoenix/api/simple-enquiry",
+                  "name": "https://www.domain.com.au/phoenix/api/simple-enquiry",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out-of-Scope",
+                  "location": "https://agent.domain.com.au/contact-us/",
+                  "name": "https://agent.domain.com.au/contact-us/",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out-of-Scope",
+                  "location": "https://agent.domain.com.au/wp-admin/admin-ajax.php",
+                  "name": "https://agent.domain.com.au/wp-admin/admin-ajax.php",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out-of-Scope",
+                  "location": "https://www.allhomes.com.au/wsvc/listing/sale/*/contact",
+                  "name": "https://www.allhomes.com.au/wsvc/listing/sale/*/contact",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out-of-Scope",
+                  "location": "https://www.realtimeagent.com.au/wp-admin/admin-ajax.php",
+                  "name": "https://www.realtimeagent.com.au/wp-admin/admin-ajax.php",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-30T12:20:32.269Z",
+              "after": "2026-12-03T02:12:05.498Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/costar-vdp-pro/changelog/2f5c51c8-e0ee-4239-abfd-278f88f97644.json",
+              "after": "https://bugcrowd.com/engagements/costar-vdp-pro/changelog/988bf23e-a360-435f-a366-4c876934dafc.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-872c27a03a553259",
+          "name": "Octopus",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/octopus-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "other",
+                  "group": "Out of scope targets",
+                  "location": null,
+                  "name": "portal.octopus.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-09-07T08:41:14.292Z",
+              "after": "2026-12-03T03:52:00.390Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/octopus-og/changelog/b99d1ef0-f64e-463b-9c35-e2a080e7ee8d.json",
+              "after": "https://bugcrowd.com/engagements/octopus-og/changelog/dd683651-4da1-47dc-9e71-bcfe4a903337.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-e1b6b9e178643936",
+          "name": "JLL Vulnerability Disclosure Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/jll-vdp-pro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-06-02T15:07:43.588Z",
+              "after": "2026-12-02T16:17:29.123Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/jll-vdp-pro/changelog/8b189f30-aa6b-47a4-b050-f6e9c588de1c.json",
+              "after": "https://bugcrowd.com/engagements/jll-vdp-pro/changelog/309dfa57-4326-4c30-8c8a-f14a055be7b9.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-fa9b0872ef612eaf",
+          "name": "Shuffle Vulnerability Disclosure Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/shuffle-vdp-pro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope",
+                  "location": null,
+                  "name": "Payment & Wallet Systems",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-17T05:11:05.758Z",
+              "after": "2026-12-03T03:02:48.767Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/shuffle-vdp-pro/changelog/75306841-cccc-459c-9227-8555e893c76e.json",
+              "after": "https://bugcrowd.com/engagements/shuffle-vdp-pro/changelog/df74b582-05b5-43d0-8b41-208632c9846a.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-077a226296df271f",
+          "name": "d-you App & German EUDI Wallet Ecosystem",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/common_codes?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://pid-provider.bundesdruckerei.de/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://pidp-tsl.pid-provider.bundesdruckerei.de/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://preprod.pid-provider.bundesdruckerei.de/",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "OOS: All domains from [*.]bundesdruckerei.de",
+                  "scope": "out"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "OOS: All domains from [*.]eid-service.de",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "API",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "OOS: All other domains from [*.]bundesdruckerei.de",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-441cfdf2fe7aac5e",
+          "name": "X / xAI",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/x?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "APPLE_STORE_APP_ID",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "co.anysphere.cursor",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Grok Build Desktop",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "GOOGLE_PLAY_APP_ID",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "ai.x.grok.bot",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "spacexsi.com",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "grok-build",
+                  "scope": "out"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "grok-build-cli",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-02T03:44:21Z.
+**Capture time:** 2026-12-03T08:30:48Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/liferay/liferaydxp/detail>)
 
