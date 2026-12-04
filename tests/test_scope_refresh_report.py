@@ -117,6 +117,46 @@ class ScopeGateTests(unittest.TestCase):
                 self.assertEqual(self.gate_cli(audit).returncode, 1)
 
 
+class DiscoveryGateTests(unittest.TestCase):
+    def gate_cli(self, audit, run_attempt='2'):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'audit.json'
+            path.write_text(json.dumps(audit))
+            before = path.read_bytes()
+            result = subprocess.run(COMMAND + ['--check-discovery', str(path)],
+                                    capture_output=True, text=True, check=False,
+                                    env={**os.environ, 'GITHUB_RUN_ID': '123',
+                                         'GITHUB_RUN_ATTEMPT': run_attempt})
+            self.assertEqual(path.read_bytes(), before)
+            self.assertNotIn('Traceback', result.stderr)
+            return result
+
+    def test_zero_and_partial_observations_are_not_green(self):
+        for count in (0, 2):
+            with self.subTest(count=count):
+                audit = discovery()
+                for row in audit['platforms'][:count]:
+                    row.update(status='complete_visible_listing', new_count=0, observed_count=1)
+                audit['counts']['platforms_completed'] = count
+                result = self.gate_cli(audit)
+                self.assertEqual(result.returncode, 1)
+                self.assertIn(f'{count}/3 platforms', result.stdout)
+                self.assertIn('unknown, not zero', result.stdout)
+
+    def test_complete_observations_require_the_current_attempt(self):
+        audit = discovery()
+        for row in audit['platforms']:
+            row.update(status='complete_visible_listing', new_count=0, observed_count=1)
+        audit.update(status='complete_visible_listings')
+        audit['counts'].update(platforms_completed=3, new_programs=0)
+        self.assertEqual(self.gate_cli(audit).returncode, 0)
+        stale = self.gate_cli(audit, run_attempt='3')
+        self.assertEqual(stale.returncode, 1)
+        self.assertIn('not from this run', stale.stdout)
+        audit['counts']['new_programs'] = 1
+        self.assertEqual(self.gate_cli(audit).returncode, 1)
+
+
 class OutcomeReportTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -304,6 +344,11 @@ class OutcomeReportTests(unittest.TestCase):
         self.assertLess(workflow.index('- name: Summarize collection, publication and coverage'),
                         workflow.index('- name: Upload run evidence'))
         self.assertIn('--step coverage=${{ steps.coverage.outcome }}', workflow)
+        gate = workflow.split('- name: Require verified directory observations')[1].split('- name:')[0]
+        self.assertIn("always() && steps.freshness.outputs.due == 'true' && steps.publication.outcome == 'success'", gate)
+        self.assertIn('--check-discovery data/program-discovery-status.json', gate)
+        self.assertLess(workflow.index('- name: Publish validated snapshots and audit'),
+                        workflow.index('- name: Require verified directory observations'))
 
 
 if __name__ == '__main__':

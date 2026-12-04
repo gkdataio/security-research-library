@@ -174,7 +174,8 @@ def render(report):
              f"Run: {report['workflow_run_id'] or 'unknown'}; attempt: {report['workflow_run_attempt'] or 'unknown'}.", '',
              f"Collection pipeline: **{report['operational_status']}**.", '',
              '| Step | Outcome |', '| --- | --- |']
-    lines += [f'| {step} | {outcome} |' for step, outcome in report['steps'].items()]
+    labels = {'discovery': 'directory observation audit (offline)'}
+    lines += [f'| {labels.get(step, step)} | {outcome} |' for step, outcome in report['steps'].items()]
     lines += ['', 'Process success does not mean all records were refreshed. Publication is a separate step;',
               'an artifact alone does not prove publication. Hard runner termination may prevent this report.', '']
     scope = report['scope']
@@ -200,7 +201,10 @@ def render(report):
         lines += ['## New-program discovery: unknown', '', 'No verified current-run discovery audit is available.', '']
     else:
         new = 'unknown (not zero)' if discovery['new_programs'] is None else str(discovery['new_programs'])
-        lines += [f"## New-program discovery: {discovery['status']}", '',
+        display_status = discovery['status']
+        if discovery['platforms_completed'] == 0:
+            display_status = 'not verified (no complete platform observations)'
+        lines += [f"## New-program discovery: {display_status}", '',
                   f"Audit completed: {discovery['completed_at']}.", '',
                   f"Complete visible listings: {discovery['platforms_completed']}/{discovery['platforms_total']}; "
                   f"new programs absent from the historical baseline: {new}.", '',
@@ -220,6 +224,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--check-coverage', type=Path, help='Offline gate for a newly generated scope audit')
+    mode.add_argument('--check-discovery', type=Path, help='Offline gate for a newly generated discovery audit')
     mode.add_argument('--directory', type=Path, help='Completed current-run evidence directory')
     args = parser.parse_args()
     if args.check_coverage:
@@ -238,6 +243,23 @@ def main():
         return 0
     identity = {key: os.environ.get(env, '') for key, env in
                 (('workflow_run_id', 'GITHUB_RUN_ID'), ('workflow_run_attempt', 'GITHUB_RUN_ATTEMPT'))}
+    if args.check_discovery is not None:
+        try:
+            audit = json.loads(args.check_discovery.read_text(encoding='utf-8'))
+            if any(not valid_workflow_id(value) or audit.get(key) != value
+                   for key, value in identity.items()):
+                raise ValueError('stale or unattributed discovery audit')
+            summary = discovery_summary(audit)
+        except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
+            print('::error::Discovery audit invalid or not from this run; discovery is unverified.')
+            return 1
+        if summary['status'] != 'complete_visible_listings':
+            print(f"::error::Discovery unverified: {summary['platforms_completed']}/"
+                  f"{summary['platforms_total']} platforms supplied complete observations. "
+                  "New-program count is unknown, not zero. Scope publication is independent.")
+            return 1
+        print('Current-run directory observations validated for all three platforms and recorded filters.')
+        return 0
     report = build_report(args.directory, identity)
     markdown = render(report)
     args.directory.mkdir(parents=True, exist_ok=True)
