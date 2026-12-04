@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-02T23:42:32Z",
+  "latest_reviewed_at": "2026-12-03T14:10:37Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -2388,7 +2388,8 @@
       "defensive_takeaways": [
         "Validate derived lengths against destination capacity before copying data.",
         "Review extension permissions and least-privilege database process identities.",
-        "Use vendor release evidence to verify remediation rather than replaying an exploit."
+        "Use vendor release evidence to verify remediation rather than replaying an exploit.",
+        "Use the latest supported minor release for your PostgreSQL branch. The February 12, 2026 fixes first shipped in 18.2, 17.8, 16.12, 15.16, and 14.21."
       ],
       "reward": {
         "amount": 30000,
@@ -2476,7 +2477,7 @@
           "title": "CVE-2026-2005: PostgreSQL pgcrypto heap buffer overflow leading to RCE",
           "type": "researcher",
           "author": "Team Xint Code / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "root_cause",
@@ -2491,7 +2492,7 @@
           "title": "ZeroDay.cloud 2025 individual competition results",
           "type": "competition_organizer",
           "author": "Nir Ohfeld / Wiz Research",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward",
             "dates"
@@ -2503,7 +2504,7 @@
           "title": "ZeroDay.cloud vulnerability tracker",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "cve"
@@ -2515,7 +2516,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar denomination",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward"
           ]
@@ -2526,7 +2527,7 @@
           "title": "PostgreSQL CVE-2026-2005 security advisory",
           "type": "vendor",
           "author": "PostgreSQL",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "root_cause",
@@ -2541,7 +2542,7 @@
           "title": "CVE-2026-2005 CNA record",
           "type": "vendor",
           "author": "PostgreSQL CNA / CVE Program",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "impact",
@@ -2553,8 +2554,8 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T18:12:00Z",
-        "method": "Read the named researcher report, organizer CVE tracker and per-entry award result; cross-checked vendor advisories and CNA records. Currency context is explicitly distinguished from award evidence. No vulnerability testing performed.",
+        "reviewed_at": "2026-12-03T14:10:37Z",
+        "method": "Matched Team Xint Code's single PostgreSQL award in the organizer's recap to CVE-2026-2005 in the event tracker. Rechecked the prerequisites, bounded impact, and fixed branch releases in PostgreSQL's advisory. Checked the publication timeline separately from the event and award, and verified that the currency-context rules refer to the 2026 contest. No testing performed.",
         "limitations": [
           "The event demonstration is distinct from the February 12, 2026 vendor advisory and May research article.",
           "The source identifies Team Xint Code; no allocation to named individual recipients is established.",
@@ -2597,7 +2598,8 @@
       "defensive_takeaways": [
         "Validate encoding contracts at every trusted extension boundary.",
         "Avoid relying on unverified text invariants for memory-length calculations.",
-        "Apply supported vendor fixes and retain regression coverage."
+        "Apply supported vendor fixes and retain regression coverage.",
+        "Use the latest supported minor release for your PostgreSQL branch. The February 12, 2026 fixes first shipped in 18.2, 17.8, 16.12, 15.16, and 14.21."
       ],
       "reward": {
         "amount": 30000,
@@ -2661,7 +2663,7 @@
           "precision": "day",
           "basis": "inferred",
           "source_id": "source-3",
-          "note": "On-stage demonstration and vendor disclosure are explicitly December 11, 2025. Organizer payout recap was published December 16; cash transfer date is not stated. Detailed researcher article is dated May 4, with year contextualized by its 2026 fix timeline."
+          "note": "The tracker dates the competition entry to December 11, 2025; the organizer recap followed on December 16. The research article shows May 4, with the year inferred from the 2026 remediation timeline. Cash transfer date is not stated."
         },
         "public_disclosure": {
           "value": "2025-12-11",
@@ -2685,7 +2687,7 @@
           "title": "PostgreSQL text-encoding invariant failure caused memory corruption",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T03:54:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward",
             "dates"
@@ -2697,7 +2699,7 @@
           "title": "Supporting primary disclosure source",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T03:54:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "cve",
             "dates"
@@ -2709,7 +2711,7 @@
           "title": "Supporting primary disclosure source",
           "type": "researcher",
           "author": "Paul Gerste, Moritz Sanft, Team Bugz Bunnies",
-          "retrieved_at": "2026-10-02T03:54:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "root_cause",
             "impact",
@@ -2724,7 +2726,7 @@
           "title": "PostgreSQL CVE-2026-2006 vendor advisory",
           "type": "vendor",
           "author": "PostgreSQL Global Development Group",
-          "retrieved_at": "2026-10-02T03:54:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "cve",
             "root_cause",
@@ -2739,7 +2741,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar context for the 2026 contest",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-06T04:19:11Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward"
           ]
@@ -2748,14 +2750,14 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T03:54:00Z",
-        "method": "Initial primary-source review at the recorded reviewed_at time; reward distinguished from maximums and aggregates. The later currency-context addition is qualified below. Historical defensive summary only; no vulnerability testing performed.",
+        "reviewed_at": "2026-12-03T14:10:37Z",
+        "method": "Matched Team Bugz Bunnies's single PostgreSQL award in the organizer's recap to CVE-2026-2006 in the event tracker. Rechecked the prerequisites, bounded impact, and fixed branch releases in PostgreSQL's advisory. Checked the publication timeline separately from the event and award, and verified that the currency-context rules refer to the 2026 contest. No testing performed.",
         "limitations": [
           "This is a per-finding competition award, not a traditional vendor bounty; keep award_type visible",
           "Do not count the team's $40,000 combined Grafana and PostgreSQL earnings as this finding's reward",
           "Actual funds-transfer date not published",
           "Current rules Section 4 supplies US-dollar context, but Section 2 dates the contest to December 9-10, 2026. This is not an archived 2025 rules snapshot or evidence of this individual award's denomination or cash settlement.",
-          "The reviewed_at timestamp covers the initial 2026-10-02 review, not the currency-context supplement (ZeroDay.cloud current 2026 rules), retrieved at 2026-10-06T04:19:11Z and added to this record on October 6. The exact supplemental review time was not recorded. This metadata correction does not represent a new source review."
+          "The initial 2026-10-02 review (2026-10-02T03:54:00Z) did not cover the currency-context supplement. That source was first retrieved for the supplement at 2026-10-06T04:19:11Z; the exact supplemental review time was not recorded. The supplement does not represent a new source review. The later complete source review rechecked the advisory and currency context."
         ]
       },
       "content_scope": "historical_defensive_summary"
@@ -3636,7 +3638,8 @@
       "defensive_takeaways": [
         "Validate input types at extension boundaries before applying native-code assumptions.",
         "Review extension installation and object-creation privileges together; either permission in isolation can hide the relevant trust boundary.",
-        "Verify the vendor’s fixed releases and keep the database process identity limited to necessary resources."
+        "Verify the vendor’s fixed releases and keep the database process identity limited to necessary resources.",
+        "Use the latest supported minor release for your PostgreSQL branch. The February 12, 2026 fixes first shipped in 18.2, 17.8, 16.12, 15.16, and 14.21."
       ],
       "reward": {
         "amount": 30000,
@@ -3724,7 +3727,7 @@
           "title": "ZeroDay.cloud 2025 individual competition results",
           "type": "competition_organizer",
           "author": "Nir Ohfeld / Wiz Research",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward",
             "dates"
@@ -3736,7 +3739,7 @@
           "title": "ZeroDay.cloud vulnerability tracker",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "cve"
@@ -3748,7 +3751,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar denomination",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "reward"
           ]
@@ -3759,7 +3762,7 @@
           "title": "PostgreSQL CVE-2026-2004 security advisory",
           "type": "vendor",
           "author": "PostgreSQL",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "root_cause",
@@ -3774,7 +3777,7 @@
           "title": "CVE-2026-2004 PostgreSQL CNA record",
           "type": "vendor",
           "author": "PostgreSQL CNA / CVE Program",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-03T14:10:37Z",
           "supports": [
             "dates",
             "root_cause",
@@ -3787,8 +3790,8 @@
       "primary_source_id": "vendor-advisory",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T19:21:00Z",
-        "method": "Matched the organizer’s named PostgreSQL award to the tracker’s exact CVE, then checked the vendor advisory and CNA prerequisites. Summary remains within the published technical evidence.",
+        "reviewed_at": "2026-12-03T14:10:37Z",
+        "method": "Matched Daniel Firer's single PostgreSQL award in the organizer's recap to CVE-2026-2004 in the event tracker. Rechecked the prerequisites, bounded impact, and fixed branch releases in PostgreSQL's advisory. Checked the publication timeline separately from the event and award, and verified that the currency-context rules refer to the 2026 contest. No testing performed.",
         "limitations": [
           "The technical basis is the vendor advisory, not a detailed researcher walkthrough; discovery reasoning beyond that evidence is unknown.",
           "The December competition demonstration, February advisory publication, award announcement and unknown payment date are distinct events.",
