@@ -16675,6 +16675,238 @@
           ]
         }
       ]
+    },
+    {
+      "id": "53e5a08ad47fed0948a1348768fd2e773604ec7cbc9037dea3e4df42b47c7eaf",
+      "recorded_at": "2026-12-04T07:56:05Z",
+      "baseline_commit": "78c9908354fb8c6a888cec77b74249ea80cb5fc1",
+      "baseline_digest": "4dfc50a184805f5ee530f4a0058c40c98a52e1c8383b2c157d867b93176cbf4e",
+      "current_digest": "8aa0e7d3f15496c4a636ce761ea690c9a64924be988d6083c5d4d6f867a8b8df",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-65fd0d2e30008d52",
+          "name": "Internet Brands Public",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/internetbrands-public",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-02T21:34:19.783Z",
+              "after": "2026-12-03T21:30:07.381Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/internetbrands-public/changelog/279f71cc-7386-4ca4-be55-36d72f5c030d.json",
+              "after": "https://bugcrowd.com/engagements/internetbrands-public/changelog/639b5d86-7109-41b0-9d90-9e4a1bb087f0.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-6a819e4aafe414d2",
+          "name": "Northwestern Mutual - Public Bug Bounty",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/northwestern-mutual-mbb-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "❌ Out of Scope - Known Third Party",
+                  "location": null,
+                  "name": "m3.nml.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-01T15:33:26.210Z",
+              "after": "2026-12-03T18:33:52.174Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/northwestern-mutual-mbb-og/changelog/023b04b9-26c1-48eb-8fe2-142a83ebc901.json",
+              "after": "https://bugcrowd.com/engagements/northwestern-mutual-mbb-og/changelog/7b7d4364-868f-4a91-84d0-b50111cad65f.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-872c27a03a553259",
+          "name": "Octopus",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/octopus-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "other",
+                  "group": "Out of scope targets",
+                  "location": null,
+                  "name": "*.dev.octopus.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "other",
+                  "group": "Out of scope targets",
+                  "location": null,
+                  "name": "learning.octopus.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-03T03:52:00.390Z",
+              "after": "2026-12-04T05:39:43.734Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/octopus-og/changelog/dd683651-4da1-47dc-9e71-bcfe4a903337.json",
+              "after": "https://bugcrowd.com/engagements/octopus-og/changelog/e53d9f42-af68-411e-85d9-107c3b365f0c.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-a02702a2a9a9b7db",
+          "name": "Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/tyler-tech-data-insights",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-08-26T18:41:33.999Z",
+              "after": "2026-12-03T18:22:29.851Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/tyler-tech-data-insights/changelog/3cb4c110-060e-46e4-a7f0-bb26ea3507c1.json",
+              "after": "https://bugcrowd.com/engagements/tyler-tech-data-insights/changelog/b00c8501-0d73-41bd-8fe9-a095bd485718.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-b347db983f855b21",
+          "name": "DICK'S Sporting Goods",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/dickssportinggoods",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-04-13T23:06:43.414Z",
+              "after": "2026-12-03T19:38:35.055Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/dickssportinggoods/changelog/4e9b49f1-c360-400d-9767-430168605f8b.json",
+              "after": "https://bugcrowd.com/engagements/dickssportinggoods/changelog/d013ba94-5633-4e22-9da3-175e498ff5a0.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-095c6b08f13df04b",
+          "name": "Ripio",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/ripio?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://platform.ripio.com/",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-441cfdf2fe7aac5e",
+          "name": "X / xAI",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/x?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "grok-build-cli",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "DOWNLOADABLE_EXECUTABLES",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "grok-build-cli",
+                  "scope": "out"
+                }
+              ],
+              "added": []
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-828a6d2b7d8511ec",
+          "name": "DigitalOcean",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/digitalocean/digitalocean",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "Source code",
+                  "group": "No bounty",
+                  "location": "https://github.com/digitalocean/terraform-provider-digitalocean",
+                  "name": "https://github.com/digitalocean/terraform-provider-digitalocean",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "Source code",
+                  "group": null,
+                  "location": "https://github.com/digitalocean/terraform-provider-digitalocean",
+                  "name": "https://github.com/digitalocean/terraform-provider-digitalocean",
+                  "scope": "out"
+                }
+              ],
+              "added": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

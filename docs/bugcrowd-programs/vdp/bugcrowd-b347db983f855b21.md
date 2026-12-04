@@ -10,9 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-11-23T18:35:28Z.
-
-**Latest refresh failed (2026-12-03T07:55:33Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Capture time:** 2026-12-04T07:17:24Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -20,7 +18,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/dickssportinggoods/changelog/4e9b49f1-c360-400d-9767-430168605f8b.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/dickssportinggoods/changelog/d013ba94-5633-4e22-9da3-175e498ff5a0.json>)
 
 ## In-scope entries (17)
 

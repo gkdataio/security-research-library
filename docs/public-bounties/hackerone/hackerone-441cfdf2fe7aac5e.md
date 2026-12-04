@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:28:04Z.
+**Capture time:** 2026-12-04T07:49:42Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/x/assets/download_csv.csv>)
 
-## In-scope entries (31)
+## In-scope entries (32)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | X Pixel Helper \(Chrome Extension\) | OTHER | — | — | Bounty eligible |
 | pscp\.tv | URL | — | — | Bounty eligible |
 | x\.ai | URL | — | — | Bounty eligible |
+| grok-build-cli | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
 | cursor\.com | URL | — | — | Bounty eligible |
 | cursor\.sh | URL | — | — | Bounty eligible |
 | Grok Bot Desktop | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
@@ -50,11 +51,10 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | co\.anysphere\.cursor | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
 | spacexsi\.com | URL | — | — | Bounty eligible |
 
-## Out-of-scope entries (2)
+## Out-of-scope entries (1)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
-| grok-build-cli | DOWNLOADABLE\_EXECUTABLES | — | — | Not bounty eligible |
 | authenticator\.cursor\.sh | URL | — | — | Not bounty eligible |
 
 **Limits**

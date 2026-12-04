@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:29:36Z.
+**Capture time:** 2026-12-04T07:51:14Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/digitalocean/digitalocean/detail>)
 
-## In-scope entries (19)
+## In-scope entries (20)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -37,8 +37,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://github\.com/digitalocean/do-agent | Source code | https://github\.com/digitalocean/do-agent | No bounty | — |
 | https://github\.com/digitalocean/droplet-agent | Source code | https://github\.com/digitalocean/droplet-agent | No bounty | — |
 | https://github\.com/digitalocean/doctl | Source code | https://github\.com/digitalocean/doctl | No bounty | — |
+| https://github\.com/digitalocean/terraform-provider-digitalocean | Source code | https://github\.com/digitalocean/terraform-provider-digitalocean | No bounty | — |
 
-## Out-of-scope entries (41)
+## Out-of-scope entries (40)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -46,7 +47,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://github\.com/digitalocean/action-doctl | Source code | https://github\.com/digitalocean/action-doctl | — | — |
 | https://github\.com/digitalocean/godo | Source code | https://github\.com/digitalocean/godo | — | — |
 | https://github\.com/digitalocean/pydo | Source code | https://github\.com/digitalocean/pydo | — | — |
-| https://github\.com/digitalocean/terraform-provider-digitalocean | Source code | https://github\.com/digitalocean/terraform-provider-digitalocean | — | — |
 | https://github\.com/digitalocean/go-nbd | Source code | https://github\.com/digitalocean/go-nbd | — | — |
 | https://github\.com/digitalocean/do-markdownit | Source code | https://github\.com/digitalocean/do-markdownit | — | — |
 | anchor\.digitalocean\.com | URL | http://anchor\.digitalocean\.com | — | — |

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:26:16Z.
+**Capture time:** 2026-12-04T07:47:56Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/rockstargames/assets/download_csv.csv>)
 

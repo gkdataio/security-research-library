@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:02:33Z.
+**Capture time:** 2026-12-04T07:24:20Z.
 
 **Directory category:** Vulnerability Disclosure.
 

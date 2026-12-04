@@ -12,7 +12,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Capture time:** 2026-11-10T21:17:32Z.
 
-**Latest refresh failed (2026-12-03T07:56:13Z):** More than half of prior asset identities disappeared; manual review required. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Latest refresh failed (2026-12-04T07:18:00Z):** More than half of prior asset identities disappeared; manual review required. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
 
 **Directory category:** Bug Bounty.
 

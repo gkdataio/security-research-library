@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:31:22Z.
+**Capture time:** 2026-12-04T07:52:59Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/ripencc/ripencc/detail>)
 

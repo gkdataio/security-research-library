@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:27:44Z.
+**Capture time:** 2026-12-04T07:49:22Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/vodafone_oman/assets/download_csv.csv>)
 

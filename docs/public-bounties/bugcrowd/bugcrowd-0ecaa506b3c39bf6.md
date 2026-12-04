@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T07:54:33Z.
+**Capture time:** 2026-12-04T07:16:20Z.
 
 **Directory category:** Bug Bounty.
 

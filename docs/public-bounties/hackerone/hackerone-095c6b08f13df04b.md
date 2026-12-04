@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:26:10Z.
+**Capture time:** 2026-12-04T07:47:50Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/ripio/assets/download_csv.csv>)
 
-## In-scope entries (24)
+## In-scope entries (25)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://worldscan\.org/address/0xDe7Ec97CFDeE9F20f9d256F4a0A0d694479fa2E0 | SMART\_CONTRACT | — | — | Bounty eligible |
 | https://bridge\.ripio\.com/ | URL | — | — | Bounty eligible |
 | Web3 - Smart Contracts Scope | OTHER | — | — | Bounty eligible |
+| https://platform\.ripio\.com/ | URL | — | — | Bounty eligible |
 
 ## Out-of-scope entries (0)
 

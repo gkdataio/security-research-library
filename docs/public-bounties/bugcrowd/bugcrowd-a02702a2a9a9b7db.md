@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:16:51Z.
+**Capture time:** 2026-12-04T07:38:38Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Computer Software.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/tyler-tech-data-insights/changelog/3cb4c110-060e-46e4-a7f0-bb26ea3507c1.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/tyler-tech-data-insights/changelog/b00c8501-0d73-41bd-8fe9-a095bd485718.json>)
 
 ## In-scope entries (2)
 

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-03T08:06:19Z.
+**Capture time:** 2026-12-04T07:28:06Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Insurance.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/northwestern-mutual-mbb-og/changelog/023b04b9-26c1-48eb-8fe2-142a83ebc901.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/northwestern-mutual-mbb-og/changelog/7b7d4364-868f-4a91-84d0-b50111cad65f.json>)
 
 ## In-scope entries (8)
 
@@ -33,7 +33,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | NM iOS Mobile App | ios | https://apps\.apple\.com/us/app/northwestern-mutual/id1132579006 | 🎯 In Scope - Public Facing Targets Owned by Northwestern Mutual | — |
 | Anything that Clearly Affects Northwestern Mutual But is Not Own by Northwestern Mutual | website | — | 🐞 In Scope - Other Public Targets \(Vulnerability Disclosure\) | — |
 
-## Out-of-scope entries (25)
+## Out-of-scope entries (26)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -54,9 +54,10 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | servicetest\.nmfn\.com/webforms/nmfnForms/\* | website | — | ❌ Temporary Rules | — |
 | calculator\.northwesternmutual\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | gbpwealth\.com | website | — | ❌ Out of Scope - Known Third Party | — |
-| mymhs\.nmfn\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | nmresearchlibrary\.nml\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | nwm\.com | website | — | ❌ Out of Scope - Known Third Party | — |
+| m3\.nml\.com | website | — | ❌ Out of Scope - Known Third Party | — |
+| mymhs\.nmfn\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | sparks-financial\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | theandersonfinancialgroupnm\.com | website | — | ❌ Out of Scope - Known Third Party | — |
 | themint\.org | website | — | ❌ Out of Scope - Known Third Party | — |
