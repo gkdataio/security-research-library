@@ -27,6 +27,7 @@ The PostgreSQL advisory confirms possible code execution under the database oper
 - Validate derived lengths against destination capacity before copying data\.
 - Review extension permissions and least-privilege database process identities\.
 - Use vendor release evidence to verify remediation rather than replaying an exploit\.
+- Use the latest supported minor release for your PostgreSQL branch\. The February 12, 2026 fixes first shipped in 18\.2, 17\.8, 16\.12, 15\.16, and 14\.21\.
 
 ## Award and evidence
 
@@ -51,7 +52,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T18:12:00Z. Read the named researcher report, organizer CVE tracker and per-entry award result; cross-checked vendor advisories and CNA records\. Currency context is explicitly distinguished from award evidence\. No vulnerability testing performed\.
+Reviewed: 2026-12-03T14:10:37Z. Matched Team Xint Code's single PostgreSQL award in the organizer's recap to CVE-2026-2005 in the event tracker\. Rechecked the prerequisites, bounded impact, and fixed branch releases in PostgreSQL's advisory\. Checked the publication timeline separately from the event and award, and verified that the currency-context rules refer to the 2026 contest\. No testing performed\.
 
 - The event demonstration is distinct from the February 12, 2026 vendor advisory and May research article\.
 - The source identifies Team Xint Code; no allocation to named individual recipients is established\.
@@ -61,11 +62,11 @@ Reviewed: 2026-10-02T18:12:00Z. Read the named researcher report, organizer CVE 
 
 ## Sources and attribution
 
-- [CVE-2026-2005: PostgreSQL pgcrypto heap buffer overflow leading to RCE](<https://www.zeroday.cloud/blog/postgres-xint>) — Team Xint Code / ZeroDay\.cloud; source ID: researcher-report; retrieved 2026-10-02T18:12:00Z.
-- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-10-02T18:12:00Z.
-- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-10-02T18:12:00Z.
-- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-10-02T18:12:00Z.
-- [PostgreSQL CVE-2026-2005 security advisory](<https://www.postgresql.org/support/security/CVE-2026-2005/>) — PostgreSQL; source ID: vendor-advisory; retrieved 2026-10-02T18:12:00Z.
-- [CVE-2026-2005 CNA record](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/2xxx/CVE-2026-2005.json>) — PostgreSQL CNA / CVE Program; source ID: vendor-cve; retrieved 2026-10-02T18:12:00Z.
+- [CVE-2026-2005: PostgreSQL pgcrypto heap buffer overflow leading to RCE](<https://www.zeroday.cloud/blog/postgres-xint>) — Team Xint Code / ZeroDay\.cloud; source ID: researcher-report; retrieved 2026-12-03T14:10:37Z.
+- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-12-03T14:10:37Z.
+- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-12-03T14:10:37Z.
+- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-12-03T14:10:37Z.
+- [PostgreSQL CVE-2026-2005 security advisory](<https://www.postgresql.org/support/security/CVE-2026-2005/>) — PostgreSQL; source ID: vendor-advisory; retrieved 2026-12-03T14:10:37Z.
+- [CVE-2026-2005 CNA record](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/2xxx/CVE-2026-2005.json>) — PostgreSQL CNA / CVE Program; source ID: vendor-cve; retrieved 2026-12-03T14:10:37Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

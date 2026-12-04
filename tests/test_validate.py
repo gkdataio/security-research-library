@@ -98,14 +98,22 @@ class InventoryTests(unittest.TestCase):
     def test_historical_supplement_does_not_invent_review_time(self):
         pg = next(r for r in build_export(ROOT)['reports']
                   if r['id'] == 'postgresql-multibyte-validation-cve-2026-2006')
-        self.assertEqual(pg['verification']['reviewed_at'], '2026-10-02T03:54:00Z')
+        initial_review = '2026-10-02T03:54:00Z'
+        supplement_retrieved = '2026-10-06T04:19:11Z'
+        reviewed_at = pg['verification']['reviewed_at']
         sources = {source['id']: source for source in pg['sources']}
-        self.assertEqual(sources['currency-context']['retrieved_at'], '2026-10-06T04:19:11Z')
+        # A currency note alone is not a source review. A later full review
+        # must have fresh receipts for the official advisory and currency context.
+        if reviewed_at == initial_review:
+            self.assertEqual(sources['currency-context']['retrieved_at'], supplement_retrieved)
+        else:
+            self.assertGreater(reviewed_at, supplement_retrieved)
+            for source_id in ('source-4', 'currency-context'):
+                self.assertEqual(sources[source_id]['retrieved_at'], reviewed_at)
         self.assertEqual(sources['currency-context']['url'], 'https://www.zeroday.cloud/rules')
         self.assertEqual(pg['recency']['as_of'], '2026-10-03')
-        self.assertIn('Initial primary-source review', pg['verification']['method'])
         limitations = ' '.join(pg['verification']['limitations'])
-        for qualification in ('initial 2026-10-02 review', 'currency-context supplement',
+        for qualification in ('initial 2026-10-02 review', initial_review, 'currency-context supplement',
                               '2026-10-06T04:19:11Z',
                               'exact supplemental review time was not recorded',
                               'does not represent a new source review'):

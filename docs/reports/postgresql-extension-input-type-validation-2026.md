@@ -27,6 +27,7 @@ The vendor confirms possible code execution as the database operating-system acc
 - Validate input types at extension boundaries before applying native-code assumptions\.
 - Review extension installation and object-creation privileges together; either permission in isolation can hide the relevant trust boundary\.
 - Verify the vendor’s fixed releases and keep the database process identity limited to necessary resources\.
+- Use the latest supported minor release for your PostgreSQL branch\. The February 12, 2026 fixes first shipped in 18\.2, 17\.8, 16\.12, 15\.16, and 14\.21\.
 
 ## Award and evidence
 
@@ -51,7 +52,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T19:21:00Z. Matched the organizer’s named PostgreSQL award to the tracker’s exact CVE, then checked the vendor advisory and CNA prerequisites\. Summary remains within the published technical evidence\.
+Reviewed: 2026-12-03T14:10:37Z. Matched Daniel Firer's single PostgreSQL award in the organizer's recap to CVE-2026-2004 in the event tracker\. Rechecked the prerequisites, bounded impact, and fixed branch releases in PostgreSQL's advisory\. Checked the publication timeline separately from the event and award, and verified that the currency-context rules refer to the 2026 contest\. No testing performed\.
 
 - The technical basis is the vendor advisory, not a detailed researcher walkthrough; discovery reasoning beyond that evidence is unknown\.
 - The December competition demonstration, February advisory publication, award announcement and unknown payment date are distinct events\.
@@ -59,10 +60,10 @@ Reviewed: 2026-10-02T19:21:00Z. Matched the organizer’s named PostgreSQL award
 
 ## Sources and attribution
 
-- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-10-02T19:21:00Z.
-- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-10-02T19:21:00Z.
-- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-10-02T19:21:00Z.
-- [PostgreSQL CVE-2026-2004 security advisory](<https://www.postgresql.org/support/security/CVE-2026-2004/>) — PostgreSQL; source ID: vendor-advisory; retrieved 2026-10-02T19:21:00Z.
-- [CVE-2026-2004 PostgreSQL CNA record](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/2xxx/CVE-2026-2004.json>) — PostgreSQL CNA / CVE Program; source ID: vendor-cve; retrieved 2026-10-02T19:21:00Z.
+- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-12-03T14:10:37Z.
+- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-12-03T14:10:37Z.
+- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-12-03T14:10:37Z.
+- [PostgreSQL CVE-2026-2004 security advisory](<https://www.postgresql.org/support/security/CVE-2026-2004/>) — PostgreSQL; source ID: vendor-advisory; retrieved 2026-12-03T14:10:37Z.
+- [CVE-2026-2004 PostgreSQL CNA record](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/2xxx/CVE-2026-2004.json>) — PostgreSQL CNA / CVE Program; source ID: vendor-cve; retrieved 2026-12-03T14:10:37Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
