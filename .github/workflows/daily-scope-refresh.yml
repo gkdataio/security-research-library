@@ -33,7 +33,7 @@ jobs:
         if: steps.freshness.outputs.due == 'true'
         id: tests
         run: python -m unittest discover -s tests -v
-      - name: Report new-program discovery coverage
+      - name: Write offline directory-observation audit
         if: steps.freshness.outputs.due == 'true'
         id: discovery
         run: python scripts/discover_programs.py
@@ -92,6 +92,9 @@ jobs:
         if: steps.freshness.outputs.due == 'true'
         id: coverage
         run: python scripts/scope_refresh_report.py --check-coverage data/scope-refresh-status.json
+      - name: Require verified directory observations
+        if: always() && steps.freshness.outputs.due == 'true' && steps.publication.outcome == 'success'
+        run: python scripts/scope_refresh_report.py --check-discovery data/program-discovery-status.json
       - name: Finish run evidence manifest even on failure
         if: always() && steps.freshness.outputs.due == 'true'
         run: |

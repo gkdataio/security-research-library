@@ -154,7 +154,7 @@ class DailyRefreshDueTests(unittest.TestCase):
         workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/daily-scope-refresh.yml').read_text()
         self.assertIn("cron: '23 6,10,14 * * *'", workflow)
         self.assertIn('cancel-in-progress: false', workflow)
-        for step in ('Report new-program discovery coverage', 'Refresh supported public scope tables',
+        for step in ('Write offline directory-observation audit', 'Refresh supported public scope tables',
                      'Record workflow identity', 'Regenerate and validate',
                      'Publish validated snapshots and audit', 'Surface incomplete supported coverage'):
             self.assertIn(f"- name: {step}\n        if: steps.freshness.outputs.due == 'true'", workflow)
