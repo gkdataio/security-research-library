@@ -12,6 +12,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Capture time:** 2026-12-04T07:49:42Z.
 
+**Latest refresh failed (2026-12-05T16:25:39Z):** HTTP 404; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+
 **Scope source:** [Official source 1](<https://hackerone.com/teams/x/assets/download_csv.csv>)
 
 ## In-scope entries (32)

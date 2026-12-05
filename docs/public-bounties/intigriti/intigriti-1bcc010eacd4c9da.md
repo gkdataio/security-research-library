@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-04T07:53:39Z.
+**Capture time:** 2026-12-05T16:29:38Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail>)
 

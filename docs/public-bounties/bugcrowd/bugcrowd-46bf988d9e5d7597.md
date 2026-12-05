@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-04T07:11:18Z.
+**Capture time:** 2026-12-05T15:47:02Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,9 +18,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Computer Software.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/balsamiq/changelog/e2cac3cb-e4fc-408e-ace8-d7ed657dcdbf.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/balsamiq/changelog/fe8e3c24-1a5a-4afd-9353-b90e4d795a6b.json>)
 
-## In-scope entries (4)
+## In-scope entries (6)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://marketplace\.atlassian\.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&amp;tab=overview | In Scope Targets | — |
 | https://marketplace\.atlassian\.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&amp;tab=overview | In Scope Targets | — |
 | https://marketplace\.atlassian\.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&amp;tab=overview | In Scope Targets | — |
+| https://marketplace\.atlassian\.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&amp;tab=overview | In Scope Targets | — |
+| https://marketplace\.atlassian\.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&amp;tab=overview | In Scope Targets | — |
 
 ## Out-of-scope entries (0)
 
