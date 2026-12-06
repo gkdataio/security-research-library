@@ -51,7 +51,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T20:00:00Z. Matched the individual award to the exact tracker CVE, researcher article and vendor credit\. Cross-checked configuration prerequisites, CNA classification and the official release date\.
+Reviewed: 2026-12-04T14:25:32Z. Matched Yoni Sherez’s $30,000 entry and demonstration date to the organizer’s results and tracker\. Rechecked the authenticated exposure in Redis’s advisory, the writable-replica limit in its product guidance, and the fix in its 8\.6\.3 release\. The 2026 rules give currency context only\.
 
 - The tracker spells the researcher’s surname Sharez; the matching CVE, vendor credit and researcher article identify Yoni Sherez\.
 - The advisory’s structured affected field starts at 7\.0\.0 and says patched versions TBD, while its prose is broader; vendor guidance and the official release identify corrected versions\. No universal version range is inferred\.
@@ -61,13 +61,13 @@ Reviewed: 2026-10-02T20:00:00Z. Matched the individual award to the exact tracke
 
 ## Sources and attribution
 
-- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-10-02T20:00:00Z.
-- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-10-02T20:00:00Z.
-- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-10-02T19:21:00Z.
-- [DarkReplica \(CVE-2026-23631\): Redis Use-After-Free Leads to Post-Auth RCE](<https://www.zeroday.cloud/blog/redis-cve-2026-23631-dark-replica>) — Yoni Sherez / ZeroDay\.cloud; source ID: researcher-report; retrieved 2026-10-02T20:00:00Z.
-- [Redis Lua lifetime advisory GHSA-8ghh-qpmp-7826](<https://github.com/redis/redis/security/advisories/GHSA-8ghh-qpmp-7826>) — Redis; source ID: vendor-advisory; retrieved 2026-10-02T20:00:00Z.
+- [ZeroDay\.cloud 2025 individual competition results](<https://www.wiz.io/blog/wiz-zeroday-cloud-hacking-competition-behind-the-scenes>) — Nir Ohfeld / Wiz Research; source ID: competition-results; retrieved 2026-12-04T14:25:32Z.
+- [ZeroDay\.cloud vulnerability tracker](<https://www.zeroday.cloud/vulnerability-tracker>) — Wiz / ZeroDay\.cloud; source ID: competition-tracker; retrieved 2026-12-04T14:25:32Z.
+- [ZeroDay\.cloud current rules: US-dollar denomination](<https://www.zeroday.cloud/rules>) — Wiz; source ID: currency-context; retrieved 2026-12-04T14:25:32Z.
+- [DarkReplica \(CVE-2026-23631\): Redis Use-After-Free Leads to Post-Auth RCE](<https://www.zeroday.cloud/blog/redis-cve-2026-23631-dark-replica>) — Yoni Sherez / ZeroDay\.cloud; source ID: researcher-report; retrieved 2026-12-04T14:25:32Z.
+- [Redis Lua lifetime advisory GHSA-8ghh-qpmp-7826](<https://github.com/redis/redis/security/advisories/GHSA-8ghh-qpmp-7826>) — Redis; source ID: vendor-advisory; retrieved 2026-12-04T14:25:32Z.
 - [CVE-2026-23631 CNA record](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23631.json>) — Redis / GitHub CNA; source ID: vendor-cve; retrieved 2026-10-02T20:00:00Z.
-- [Redis 8\.6\.3 security release](<https://github.com/redis/redis/releases/tag/8.6.3>) — Redis; source ID: vendor-release; retrieved 2026-10-02T20:00:00Z.
-- [Redis May 2026 security advisory and product remediation table](<https://redis.io/blog/security-advisory-cve202623479-cve202625243-cve-2026-25588-cve202625589-cve-2026-23631/>) — Riaz Lakhani / Redis; source ID: vendor-product-guidance; retrieved 2026-10-02T20:00:00Z.
+- [Redis 8\.6\.3 security release](<https://github.com/redis/redis/releases/tag/8.6.3>) — Redis; source ID: vendor-release; retrieved 2026-12-04T14:25:32Z.
+- [Redis May 2026 security advisory and product remediation table](<https://redis.io/blog/security-advisory-cve202623479-cve202625243-cve-2026-25588-cve202625589-cve-2026-23631/>) — Riaz Lakhani / Redis; source ID: vendor-product-guidance; retrieved 2026-12-04T14:25:32Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

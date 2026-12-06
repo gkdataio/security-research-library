@@ -26,7 +26,7 @@ The vendor confirms possible native code execution by an authenticated user able
 
 - Review object-lifetime invariants across embedded interpreters and native components\.
 - Grant scripting access only where needed and retain least-privilege service execution\.
-- Check corrected vendor release guidance instead of relying on an early fixed-version summary\.
+- For self-managed Redis, use the corrected vendor table for your product\. Redis Software 7\.22\.2-20 replaces earlier incorrect fixed-version labels; OSS, Community Edition, and Stack have separate fixed versions\. Redis reports patching affected Redis Cloud subscriptions\.
 
 ## Award and evidence
 
@@ -51,7 +51,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T17:39:00Z. Read the researcher’s explicit CVE-to-Pwn2Own submission timeline and matched its date, product and named researchers to the organizer’s individual-entry award; corroborated CVE and scope with vendor guidance\. Official rules establish USD denomination\.
+Reviewed: 2026-12-06T14:57:36Z. Rechecked the researcher’s timeline, the organizer’s USD 40,000 entry and rules, and Redis’s corrected, product-specific remediation table\.
 
 - Single competition-entry award; individual recipient splits and cash-transfer date are unknown\.
 - The October 6 article is the primary research publication; May demonstration and October 3 vendor advisory are distinct events\.
@@ -67,6 +67,6 @@ Reviewed: 2026-10-02T17:39:00Z. Read the researcher’s explicit CVE-to-Pwn2Own 
 - [Pwn2Own Berlin 2025 daily results](<https://www.zerodayinitiative.com/blog/2025/5/16/pwn2own-berlin-2025-day-two-results>) — Dustin Childs / Zero Day Initiative; source ID: competition-results; retrieved 2026-10-02T17:39:00Z.
 - [Pwn2Own Berlin 2025 rules](<https://www.zerodayinitiative.com/Pwn2OwnBerlin2025Rules.html>) — Trend Micro Zero Day Initiative; source ID: competition-rules; retrieved 2026-10-02T17:39:00Z.
 - [Redis Lua Use-After-Free security advisory](<https://github.com/redis/redis/security/advisories/GHSA-4789-qfc9-5f9q>) — Redis maintainers; source ID: vendor-advisory; retrieved 2026-10-02T17:39:00Z.
-- [Redis CVE-2025-49844 remediation guidance and corrections](<https://redis.io/blog/security-advisory-cve-2025-49844/>) — Riaz Lakhani / Redis; source ID: vendor-guidance; retrieved 2026-10-02T17:39:00Z.
+- [Redis CVE-2025-49844 remediation guidance and corrections](<https://redis.io/blog/security-advisory-cve-2025-49844/>) — Riaz Lakhani / Redis; source ID: vendor-guidance; retrieved 2026-12-06T14:57:36Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

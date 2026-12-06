@@ -33,7 +33,7 @@
   "impact": "An untrusted container image could lead to code execution with elevated host permissions. Scope depends on runtime configuration; NVIDIA explicitly excludes systems using crun from this CVE.",
   "defensive_takeaways": [
     "Keep privileged runtime initialization independent of workload-controlled configuration.",
-    "Use layered tenant isolation and verify vendor-specific runtime applicability before remediation."
+    "NVIDIA lists Container Toolkit 1.17.8 and GPU Operator 25.3.2 as updates in its bulletin. Kubernetes Device Plugin and MIG Manager have separate version and configuration requirements; follow the bulletin for the components you run."
   ],
   "reward": {
     "amount": 30000,
@@ -160,7 +160,7 @@
       "title": "NVIDIA Container Toolkit security bulletin, July 2025",
       "type": "vendor",
       "author": "NVIDIA PSIRT",
-      "retrieved_at": "2026-10-02T17:39:00Z",
+      "retrieved_at": "2026-12-06T14:57:36Z",
       "supports": [
         "dates",
         "root_cause",
@@ -188,8 +188,8 @@
   "primary_source_id": "researcher-report",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T17:39:00Z",
-    "method": "Read the researcher’s explicit CVE-to-Pwn2Own submission timeline and matched its date, product and named researchers to the organizer’s individual-entry award; corroborated CVE and scope with vendor guidance. Official rules establish USD denomination.",
+    "reviewed_at": "2026-12-06T14:57:36Z",
+    "method": "Rechecked the researcher’s demonstration and disclosure dates, the organizer’s USD 30,000 entry and rules, and NVIDIA’s revised product-specific remediation table.",
     "limitations": [
       "Historical technical publication, outside the preferred twelve-month window.",
       "One awarded competition entry shared by two named researchers; recipient splits and cash-transfer date are unknown.",
