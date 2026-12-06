@@ -12,7 +12,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Capture time:** 2026-10-03T16:03:15Z.
 
-**Latest refresh deferred (2026-12-05T16:32:04Z):** Source access excluded; no request made; current scope unknown; last-good data retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Latest refresh deferred (2026-12-06T16:33:33Z):** Source access excluded; no request made; current scope unknown; last-good data retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
 
 **Directory category:** Public Bug Bounty.
 

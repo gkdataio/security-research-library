@@ -16974,6 +16974,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "c27fb9fc57ac22d57fc732f8eee5fd546220fc2a62bc69addf82146cc586cf4e",
+      "recorded_at": "2026-12-06T16:33:38Z",
+      "baseline_commit": "2ff1abc051cd7f5ada35cebbe724efcc3497f2aa",
+      "baseline_digest": "b55420a778d622f71903c53f88bf930ed5573a6042edbbf2448b55b3db790f8a",
+      "current_digest": "8082d16a244632bd93dde40e3cfbd73dce9178854a80cafe42a1404b35c0bd65",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-bed722d3874ee39a",
+          "name": "Savignano Software Solutions Marketplace Bug Bounty Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/savignano",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-05T10:45:48.449Z",
+              "after": "2026-12-06T11:27:57.785Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/savignano/changelog/7aa8ce44-b30d-45a1-9dc3-65ad40496a62.json",
+              "after": "https://bugcrowd.com/engagements/savignano/changelog/7cf3581d-18f2-41f8-85d6-9e6f6b1c6125.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

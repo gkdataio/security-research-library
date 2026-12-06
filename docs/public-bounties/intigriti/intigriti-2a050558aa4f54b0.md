@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-05T16:29:11Z.
+**Capture time:** 2026-12-06T16:30:36Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail>)
 

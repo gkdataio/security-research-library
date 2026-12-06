@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-05T16:26:44Z.
+**Capture time:** 2026-12-06T16:28:10Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/bmw/bmwgroup/detail>)
 
