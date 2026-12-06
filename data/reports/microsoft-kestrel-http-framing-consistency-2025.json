@@ -27,7 +27,7 @@
   "impact": "Security controls could be bypassed in affected deployments. Consequences depended on the complete proxy/application architecture, not merely the presence of Kestrel.",
   "defensive_takeaways": [
     "Define consistent message-boundary contracts across intermediaries and application servers; reject ambiguous framing.",
-    "Apply the vendor updates to deployed runtimes. Microsoft also requires affected self-contained applications to be rebuilt and redeployed with the corrected runtime."
+    "Microsoft listed ASP.NET Core 8.0.21, 9.0.10, and 10.0.0-rc.2.25502.107 as the first patched releases on their respective tracks. Use a current supported patched runtime, and rebuild and redeploy self-contained applications with that runtime."
   ],
   "reward": {
     "amount": 10000,
@@ -131,7 +131,7 @@
       "title": "Microsoft Security Advisory CVE-2025-55315",
       "type": "vendor",
       "author": "Microsoft .NET security team",
-      "retrieved_at": "2026-10-02T16:20:00Z",
+      "retrieved_at": "2026-12-05T14:41:16Z",
       "supports": [
         "dates",
         "root_cause",
@@ -155,8 +155,8 @@
   "primary_source_id": "researcher-writeup",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T16:21:00Z",
-    "method": "Read the primary researcher article and timeline, vendor advisory and July 2025 official USD-denominated program announcement.",
+    "reviewed_at": "2026-12-05T14:41:16Z",
+    "method": "Rechecked the researcher’s dated award and disclosure timeline, Microsoft’s October 14 advisory and patched versions, and the official USD program context.",
     "limitations": [
       "The award and its date are researcher-reported, not independently vendor-confirmed.",
       "Impact varies with deployment architecture; generic consequences are not evidence of actual victim compromise.",

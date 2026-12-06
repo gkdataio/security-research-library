@@ -25,7 +25,7 @@ Security controls could be bypassed in affected deployments\. Consequences depen
 ## Defensive lessons
 
 - Define consistent message-boundary contracts across intermediaries and application servers; reject ambiguous framing\.
-- Apply the vendor updates to deployed runtimes\. Microsoft also requires affected self-contained applications to be rebuilt and redeployed with the corrected runtime\.
+- Microsoft listed ASP\.NET Core 8\.0\.21, 9\.0\.10, and 10\.0\.0-rc\.2\.25502\.107 as the first patched releases on their respective tracks\. Use a current supported patched runtime, and rebuild and redeploy self-contained applications with that runtime\.
 
 ## Award and evidence
 
@@ -50,7 +50,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T16:21:00Z. Read the primary researcher article and timeline, vendor advisory and July 2025 official USD-denominated program announcement\.
+Reviewed: 2026-12-05T14:41:16Z. Rechecked the researcher’s dated award and disclosure timeline, Microsoft’s October 14 advisory and patched versions, and the official USD program context\.
 
 - The award and its date are researcher-reported, not independently vendor-confirmed\.
 - Impact varies with deployment architecture; generic consequences are not evidence of actual victim compromise\.
@@ -59,7 +59,7 @@ Reviewed: 2026-10-02T16:21:00Z. Read the primary researcher article and timeline
 ## Sources and attribution
 
 - [ASP\.NET Core CVE-2025-55315 disclosure and award timeline](<https://www.praetorian.com/blog/how-i-found-the-worst-asp-net-vulnerability-a-10k-bug-cve-2025-55315/>) — Siddhant Kalgutkar / Praetorian; source ID: researcher-writeup; retrieved 2026-10-02T16:20:00Z.
-- [Microsoft Security Advisory CVE-2025-55315](<https://github.com/dotnet/aspnetcore/security/advisories/GHSA-5rrx-jjjq-q2r5>) — Microsoft \.NET security team; source ID: vendor-advisory; retrieved 2026-10-02T16:20:00Z.
+- [Microsoft Security Advisory CVE-2025-55315](<https://github.com/dotnet/aspnetcore/security/advisories/GHSA-5rrx-jjjq-q2r5>) — Microsoft \.NET security team; source ID: vendor-advisory; retrieved 2026-12-05T14:41:16Z.
 - [\.NET Bounty Program update, July 31, 2025](<https://www.microsoft.com/en-us/msrc/blog/2025/07/net-bounty-program-now-offers-up-to-40000-in-awards>) — Madeline Eckert and Barry Dorrans / Microsoft; source ID: currency-context; retrieved 2026-10-02T16:21:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

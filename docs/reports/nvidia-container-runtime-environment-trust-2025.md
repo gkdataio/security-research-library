@@ -25,7 +25,7 @@ An untrusted container image could lead to code execution with elevated host per
 ## Defensive lessons
 
 - Keep privileged runtime initialization independent of workload-controlled configuration\.
-- Use layered tenant isolation and verify vendor-specific runtime applicability before remediation\.
+- NVIDIA lists Container Toolkit 1\.17\.8 and GPU Operator 25\.3\.2 as updates in its bulletin\. Kubernetes Device Plugin and MIG Manager have separate version and configuration requirements; follow the bulletin for the components you run\.
 
 ## Award and evidence
 
@@ -50,7 +50,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T17:39:00Z. Read the researcher’s explicit CVE-to-Pwn2Own submission timeline and matched its date, product and named researchers to the organizer’s individual-entry award; corroborated CVE and scope with vendor guidance\. Official rules establish USD denomination\.
+Reviewed: 2026-12-06T14:57:36Z. Rechecked the researcher’s demonstration and disclosure dates, the organizer’s USD 30,000 entry and rules, and NVIDIA’s revised product-specific remediation table\.
 
 - Historical technical publication, outside the preferred twelve-month window\.
 - One awarded competition entry shared by two named researchers; recipient splits and cash-transfer date are unknown\.
@@ -62,7 +62,7 @@ Reviewed: 2026-10-02T17:39:00Z. Read the researcher’s explicit CVE-to-Pwn2Own 
 - [NVIDIAScape: NVIDIA Container Toolkit CVE-2025-23266](<https://www.wiz.io/blog/nvidia-ai-vulnerability-cve-2025-23266-nvidiascape>) — Nir Ohfeld and Shir Tamari / Wiz Research; source ID: researcher-report; retrieved 2026-10-02T17:39:00Z.
 - [Pwn2Own Berlin 2025 daily results](<https://www.zerodayinitiative.com/blog/2025/5/17/pwn2own-berlin-2025-day-three-results>) — Dustin Childs / Zero Day Initiative; source ID: competition-results; retrieved 2026-10-02T17:39:00Z.
 - [Pwn2Own Berlin 2025 rules](<https://www.zerodayinitiative.com/Pwn2OwnBerlin2025Rules.html>) — Trend Micro Zero Day Initiative; source ID: competition-rules; retrieved 2026-10-02T17:39:00Z.
-- [NVIDIA Container Toolkit security bulletin, July 2025](<https://nvidia.custhelp.com/app/answers/detail/a_id/5659>) — NVIDIA PSIRT; source ID: vendor-advisory; retrieved 2026-10-02T17:39:00Z.
+- [NVIDIA Container Toolkit security bulletin, July 2025](<https://nvidia.custhelp.com/app/answers/detail/a_id/5659>) — NVIDIA PSIRT; source ID: vendor-advisory; retrieved 2026-12-06T14:57:36Z.
 - [ZDI-25-626 NVIDIA Container Toolkit advisory](<https://www.zerodayinitiative.com/advisories/ZDI-25-626/>) — Zero Day Initiative; source ID: zdi-advisory; retrieved 2026-10-02T17:39:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

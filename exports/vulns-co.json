@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-03T14:10:37Z",
+  "latest_reviewed_at": "2026-12-06T14:57:36Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -1697,7 +1697,7 @@
           "title": "ZeroDay.cloud 2025 individual competition results",
           "type": "competition_organizer",
           "author": "Nir Ohfeld / Wiz Research",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward",
             "dates"
@@ -1709,7 +1709,7 @@
           "title": "ZeroDay.cloud vulnerability tracker",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "cve"
@@ -1721,7 +1721,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar denomination",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward"
           ]
@@ -1732,7 +1732,7 @@
           "title": "DarkReplica (CVE-2026-23631): Redis Use-After-Free Leads to Post-Auth RCE",
           "type": "researcher",
           "author": "Yoni Sherez / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1747,7 +1747,7 @@
           "title": "Redis Lua lifetime advisory GHSA-8ghh-qpmp-7826",
           "type": "vendor",
           "author": "Redis",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1777,7 +1777,7 @@
           "title": "Redis 8.6.3 security release",
           "type": "vendor",
           "author": "Redis",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "remediation",
@@ -1790,7 +1790,7 @@
           "title": "Redis May 2026 security advisory and product remediation table",
           "type": "vendor",
           "author": "Riaz Lakhani / Redis",
-          "retrieved_at": "2026-10-02T20:00:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "impact",
@@ -1802,8 +1802,8 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T20:00:00Z",
-        "method": "Matched the individual award to the exact tracker CVE, researcher article and vendor credit. Cross-checked configuration prerequisites, CNA classification and the official release date.",
+        "reviewed_at": "2026-12-04T14:25:32Z",
+        "method": "Matched Yoni Sherez’s $30,000 entry and demonstration date to the organizer’s results and tracker. Rechecked the authenticated exposure in Redis’s advisory, the writable-replica limit in its product guidance, and the fix in its 8.6.3 release. The 2026 rules give currency context only.",
         "limitations": [
           "The tracker spells the researcher’s surname Sharez; the matching CVE, vendor credit and researcher article identify Yoni Sherez.",
           "The advisory’s structured affected field starts at 7.0.0 and says patched versions TBD, while its prose is broader; vendor guidance and the official release identify corrected versions. No universal version range is inferred.",
@@ -1938,7 +1938,7 @@
           "title": "ZeroDay.cloud 2025 individual competition results",
           "type": "competition_organizer",
           "author": "Nir Ohfeld / Wiz Research",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward",
             "dates"
@@ -1950,7 +1950,7 @@
           "title": "ZeroDay.cloud vulnerability tracker",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "cve"
@@ -1962,7 +1962,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar denomination",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward"
           ]
@@ -1973,7 +1973,7 @@
           "title": "CVE-2026-25243: Two Redis RESTORE Bugs Leading to RCE",
           "type": "researcher",
           "author": "Emil Lerner / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1988,7 +1988,7 @@
           "title": "Redis serialized-value validation advisory GHSA-c8h9-259x-jff4",
           "type": "vendor",
           "author": "Redis",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -2018,9 +2018,21 @@
           "title": "Redis 8.6.3 security release",
           "type": "vendor",
           "author": "Redis",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
+            "remediation",
+            "cve"
+          ]
+        },
+        {
+          "id": "vendor-product-guidance",
+          "url": "https://redis.io/blog/security-advisory-cve202623479-cve202625243-cve-2026-25588-cve202625589-cve-2026-23631/",
+          "title": "Redis publishes corrected versions by product",
+          "type": "vendor",
+          "author": "Redis",
+          "retrieved_at": "2026-12-04T14:25:32Z",
+          "supports": [
             "remediation",
             "cve"
           ]
@@ -2029,14 +2041,15 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T19:21:00Z",
-        "method": "Matched the individual award, exact CVE tracker row, named researcher explanation and vendor advisory. Checked release metadata for the fix date and kept two defects inside the single awarded entry.",
+        "reviewed_at": "2026-12-04T14:25:32Z",
+        "method": "Matched Emil Lerner’s $30,000 entry and demonstration date to the organizer’s results and tracker. Redis’s advisory confirms the authenticated import prerequisite, and its release notes list the fix. Redis’s product guidance confirms the corrected builds by product. The 2026 rules give currency context only.",
         "limitations": [
           "The vendor advisory also credits Joseph Surin; the reviewed award names Emil Lerner only, so no reward allocation to the additional credited researcher is inferred.",
           "The advisory’s patched-version field still says TBD, while the official 8.6.3 release explicitly lists the CVE as fixed; the CNA affected range also excludes 8.6.3.",
           "The researcher explains double-free mechanisms, while the CNA supplies CWE-122; neither classification is silently substituted for the other.",
           "Original vendor-report, award decision and settlement dates remain unknown; June 2 publication year is inferred.",
-          "Current rules provide explicit USD context but are not the archived 2025 rules."
+          "Current rules provide explicit USD context but are not the archived 2025 rules.",
+          "Redis lists fixed OSS/CE releases 6.2.22, 7.2.14, 7.4.9, 8.2.6, 8.4.3 and 8.6.3. Redis Software has separate fixed builds; the vendor reported Redis Cloud patched at publication."
         ]
       },
       "content_scope": "historical_defensive_summary"
@@ -2886,7 +2899,7 @@
           "title": "CVE-2026-32710: MariaDB JSON_SCHEMA_VALID heap buffer overflow leading to RCE",
           "type": "researcher",
           "author": "Team Xint Code / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -2901,7 +2914,7 @@
           "title": "ZeroDay.cloud 2025 individual competition results",
           "type": "competition_organizer",
           "author": "Nir Ohfeld / Wiz Research",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward",
             "dates"
@@ -2913,7 +2926,7 @@
           "title": "ZeroDay.cloud vulnerability tracker",
           "type": "competition_organizer",
           "author": "Wiz / ZeroDay.cloud",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "cve"
@@ -2925,7 +2938,7 @@
           "title": "ZeroDay.cloud current rules: US-dollar denomination",
           "type": "competition_organizer",
           "author": "Wiz",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "reward"
           ]
@@ -2936,7 +2949,7 @@
           "title": "MariaDB heap-based buffer overflow in JSON_SCHEMA_VALID",
           "type": "vendor",
           "author": "MariaDB",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -2951,7 +2964,7 @@
           "title": "CVE-2026-32710 CNA record",
           "type": "vendor",
           "author": "GitHub CNA, MariaDB advisory / CVE Program",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "impact",
@@ -2965,7 +2978,7 @@
           "title": "MariaDB 11.4.10 release notes",
           "type": "vendor",
           "author": "MariaDB",
-          "retrieved_at": "2026-10-02T18:12:00Z",
+          "retrieved_at": "2026-12-04T14:25:32Z",
           "supports": [
             "dates",
             "remediation",
@@ -2976,8 +2989,8 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T18:12:00Z",
-        "method": "Read the named researcher report, organizer CVE tracker and per-entry award result; cross-checked vendor advisories and CNA records. Currency context is explicitly distinguished from award evidence. No vulnerability testing performed.",
+        "reviewed_at": "2026-12-04T14:25:32Z",
+        "method": "Matched Team Xint Code’s $30,000 MariaDB entry and demonstration date to the organizer’s results and tracker. The vendor advisory and CVE record distinguish an authenticated crash from code execution under controlled conditions. The vendor release notes confirm the 11.4.10 release date. The 2026 rules give currency context only.",
         "limitations": [
           "Vendor CVE wording conditions code execution on tight memory control generally obtainable in a lab; do not infer reliable production-wide compromise.",
           "Vendor advisory also lists patched 12.2.2, beyond the two release series emphasized in the research article. The February 4 fix date refers to the reviewed 11.4.10 release.",
@@ -3996,7 +4009,7 @@
       "impact": "Security controls could be bypassed in affected deployments. Consequences depended on the complete proxy/application architecture, not merely the presence of Kestrel.",
       "defensive_takeaways": [
         "Define consistent message-boundary contracts across intermediaries and application servers; reject ambiguous framing.",
-        "Apply the vendor updates to deployed runtimes. Microsoft also requires affected self-contained applications to be rebuilt and redeployed with the corrected runtime."
+        "Microsoft listed ASP.NET Core 8.0.21, 9.0.10, and 10.0.0-rc.2.25502.107 as the first patched releases on their respective tracks. Use a current supported patched runtime, and rebuild and redeploy self-contained applications with that runtime."
       ],
       "reward": {
         "amount": 10000,
@@ -4100,7 +4113,7 @@
           "title": "Microsoft Security Advisory CVE-2025-55315",
           "type": "vendor",
           "author": "Microsoft .NET security team",
-          "retrieved_at": "2026-10-02T16:20:00Z",
+          "retrieved_at": "2026-12-05T14:41:16Z",
           "supports": [
             "dates",
             "root_cause",
@@ -4124,8 +4137,8 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T16:21:00Z",
-        "method": "Read the primary researcher article and timeline, vendor advisory and July 2025 official USD-denominated program announcement.",
+        "reviewed_at": "2026-12-05T14:41:16Z",
+        "method": "Rechecked the researcher’s dated award and disclosure timeline, Microsoft’s October 14 advisory and patched versions, and the official USD program context.",
         "limitations": [
           "The award and its date are researcher-reported, not independently vendor-confirmed.",
           "Impact varies with deployment architecture; generic consequences are not evidence of actual victim compromise.",
@@ -4457,7 +4470,7 @@
       "defensive_takeaways": [
         "Review object-lifetime invariants across embedded interpreters and native components.",
         "Grant scripting access only where needed and retain least-privilege service execution.",
-        "Check corrected vendor release guidance instead of relying on an early fixed-version summary."
+        "For self-managed Redis, use the corrected vendor table for your product. Redis Software 7.22.2-20 replaces earlier incorrect fixed-version labels; OSS, Community Edition, and Stack have separate fixed versions. Redis reports patching affected Redis Cloud subscriptions."
       ],
       "reward": {
         "amount": 40000,
@@ -4599,7 +4612,7 @@
           "title": "Redis CVE-2025-49844 remediation guidance and corrections",
           "type": "vendor",
           "author": "Riaz Lakhani / Redis",
-          "retrieved_at": "2026-10-02T17:39:00Z",
+          "retrieved_at": "2026-12-06T14:57:36Z",
           "supports": [
             "dates",
             "impact",
@@ -4611,8 +4624,8 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T17:39:00Z",
-        "method": "Read the researcher’s explicit CVE-to-Pwn2Own submission timeline and matched its date, product and named researchers to the organizer’s individual-entry award; corroborated CVE and scope with vendor guidance. Official rules establish USD denomination.",
+        "reviewed_at": "2026-12-06T14:57:36Z",
+        "method": "Rechecked the researcher’s timeline, the organizer’s USD 40,000 entry and rules, and Redis’s corrected, product-specific remediation table.",
         "limitations": [
           "Single competition-entry award; individual recipient splits and cash-transfer date are unknown.",
           "The October 6 article is the primary research publication; May demonstration and October 3 vendor advisory are distinct events.",
@@ -5152,7 +5165,7 @@
       "impact": "An untrusted container image could lead to code execution with elevated host permissions. Scope depends on runtime configuration; NVIDIA explicitly excludes systems using crun from this CVE.",
       "defensive_takeaways": [
         "Keep privileged runtime initialization independent of workload-controlled configuration.",
-        "Use layered tenant isolation and verify vendor-specific runtime applicability before remediation."
+        "NVIDIA lists Container Toolkit 1.17.8 and GPU Operator 25.3.2 as updates in its bulletin. Kubernetes Device Plugin and MIG Manager have separate version and configuration requirements; follow the bulletin for the components you run."
       ],
       "reward": {
         "amount": 30000,
@@ -5279,7 +5292,7 @@
           "title": "NVIDIA Container Toolkit security bulletin, July 2025",
           "type": "vendor",
           "author": "NVIDIA PSIRT",
-          "retrieved_at": "2026-10-02T17:39:00Z",
+          "retrieved_at": "2026-12-06T14:57:36Z",
           "supports": [
             "dates",
             "root_cause",
@@ -5307,8 +5320,8 @@
       "primary_source_id": "researcher-report",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T17:39:00Z",
-        "method": "Read the researcher’s explicit CVE-to-Pwn2Own submission timeline and matched its date, product and named researchers to the organizer’s individual-entry award; corroborated CVE and scope with vendor guidance. Official rules establish USD denomination.",
+        "reviewed_at": "2026-12-06T14:57:36Z",
+        "method": "Rechecked the researcher’s demonstration and disclosure dates, the organizer’s USD 30,000 entry and rules, and NVIDIA’s revised product-specific remediation table.",
         "limitations": [
           "Historical technical publication, outside the preferred twelve-month window.",
           "One awarded competition entry shared by two named researchers; recipient splits and cash-transfer date are unknown.",

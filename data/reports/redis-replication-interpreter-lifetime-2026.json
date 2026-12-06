@@ -123,7 +123,7 @@
       "title": "ZeroDay.cloud 2025 individual competition results",
       "type": "competition_organizer",
       "author": "Nir Ohfeld / Wiz Research",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "reward",
         "dates"
@@ -135,7 +135,7 @@
       "title": "ZeroDay.cloud vulnerability tracker",
       "type": "competition_organizer",
       "author": "Wiz / ZeroDay.cloud",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "dates",
         "cve"
@@ -147,7 +147,7 @@
       "title": "ZeroDay.cloud current rules: US-dollar denomination",
       "type": "competition_organizer",
       "author": "Wiz",
-      "retrieved_at": "2026-10-02T19:21:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "reward"
       ]
@@ -158,7 +158,7 @@
       "title": "DarkReplica (CVE-2026-23631): Redis Use-After-Free Leads to Post-Auth RCE",
       "type": "researcher",
       "author": "Yoni Sherez / ZeroDay.cloud",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "dates",
         "root_cause",
@@ -173,7 +173,7 @@
       "title": "Redis Lua lifetime advisory GHSA-8ghh-qpmp-7826",
       "type": "vendor",
       "author": "Redis",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "dates",
         "root_cause",
@@ -203,7 +203,7 @@
       "title": "Redis 8.6.3 security release",
       "type": "vendor",
       "author": "Redis",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "dates",
         "remediation",
@@ -216,7 +216,7 @@
       "title": "Redis May 2026 security advisory and product remediation table",
       "type": "vendor",
       "author": "Riaz Lakhani / Redis",
-      "retrieved_at": "2026-10-02T20:00:00Z",
+      "retrieved_at": "2026-12-04T14:25:32Z",
       "supports": [
         "dates",
         "impact",
@@ -228,8 +228,8 @@
   "primary_source_id": "researcher-report",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T20:00:00Z",
-    "method": "Matched the individual award to the exact tracker CVE, researcher article and vendor credit. Cross-checked configuration prerequisites, CNA classification and the official release date.",
+    "reviewed_at": "2026-12-04T14:25:32Z",
+    "method": "Matched Yoni Sherez’s $30,000 entry and demonstration date to the organizer’s results and tracker. Rechecked the authenticated exposure in Redis’s advisory, the writable-replica limit in its product guidance, and the fix in its 8.6.3 release. The 2026 rules give currency context only.",
     "limitations": [
       "The tracker spells the researcher’s surname Sharez; the matching CVE, vendor credit and researcher article identify Yoni Sherez.",
       "The advisory’s structured affected field starts at 7.0.0 and says patched versions TBD, while its prose is broader; vendor guidance and the official release identify corrected versions. No universal version range is inferred.",
