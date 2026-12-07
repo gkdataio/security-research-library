@@ -12,7 +12,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Capture time:** 2026-11-29T16:26:21Z.
 
-**Latest refresh failed (2026-12-06T16:31:49Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Latest refresh failed (2026-12-07T20:38:01Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
 
 **Directory category:** Bug Bounty.
 

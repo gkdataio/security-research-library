@@ -12,6 +12,8 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Capture time:** 2026-12-06T15:51:39Z.
 
+**Latest refresh failed (2026-12-07T19:57:45Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+
 **Directory category:** Vulnerability Disclosure.
 
 **Industry:** Retail.

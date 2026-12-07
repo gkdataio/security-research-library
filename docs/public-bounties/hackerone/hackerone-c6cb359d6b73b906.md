@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:22:23Z.
+**Capture time:** 2026-12-07T20:28:35Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/files/assets/download_csv.csv>)
 
@@ -29,7 +29,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | Files\.com On-Premise Agent | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
 | your-assigned-subdomain\.hosted-by-files\.com | URL | — | — | Bounty eligible |
 
-## Out-of-scope entries (4)
+## Out-of-scope entries (7)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -37,6 +37,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | status\.files\.com | URL | — | — | Not bounty eligible |
 | mail\.files\.com | URL | — | — | Not bounty eligible |
 | In-App AI Assistant | OTHER | — | — | Not bounty eligible |
+| ExaVault \(exavault\.com and all ExaVault software\) | OTHER | — | — | Not bounty eligible |
+| ExpanDrive \(expandrive\.com and the ExpanDrive app\) | OTHER | — | — | Not bounty eligible |
+| Mover \(mover\.files\.com\) | OTHER | — | — | Not bounty eligible |
 
 **Limits**
 

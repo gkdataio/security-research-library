@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:13:23Z.
+**Capture time:** 2026-12-07T20:19:33Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Computer Software.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/soteri/changelog/4858226c-f827-4a9a-ae8a-18300627066f.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/soteri/changelog/f136e6b8-9549-4bff-91f7-d3ac9cb8e241.json>)
 
 ## In-scope entries (5)
 

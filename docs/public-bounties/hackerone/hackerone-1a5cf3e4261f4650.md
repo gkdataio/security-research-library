@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:21:05Z.
+**Capture time:** 2026-12-07T20:27:15Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/circle-bbp/assets/download_csv.csv>)
 
-## In-scope entries (22)
+## In-scope entries (27)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://github\.com/circlefin/solana-gateway-contracts | SMART\_CONTRACT | — | — | Bounty eligible |
 | https://github\.com/circlefin/stablecoin-xlm | SOURCE\_CODE | — | — | Bounty eligible |
 | https://github\.com/circlefin/stellar-cctp | URL | — | — | Bounty eligible |
+| https://github\.com/circlefin/stablecoin-canton | SMART\_CONTRACT | — | — | Bounty eligible |
+| https://github\.com/circlefin/sponsored-cctp-extension-contracts | SMART\_CONTRACT | — | — | Bounty eligible |
+| https://github\.com/circlefin/fee-orchestrator-contracts | SMART\_CONTRACT | — | — | Bounty eligible |
+| https://github\.com/circlefin/seizure-registry-contracts | SMART\_CONTRACT | — | — | Bounty eligible |
+| https://github\.com/circlefin/hyperevm-circle-contracts | SMART\_CONTRACT | — | — | Bounty eligible |
 
 ## Out-of-scope entries (0)
 

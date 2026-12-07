@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:26:32Z.
+**Capture time:** 2026-12-07T20:32:43Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/urbancompany/assets/download_csv.csv>)
 
-## In-scope entries (6)
+## In-scope entries (12)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,12 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | 1032480595 | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
 | 982922982 | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
 | www\.urbanclap\.com | URL | — | — | Bounty eligible |
+| partner\.urbancompany\.com | URL | — | — | Bounty eligible |
+| Native: Urban Company smart appliances \(smart locks, RO water purifiers, smart ACs\) | OTHER | — | — | Bounty eligible |
+|  Other Urban Company properties and passive findings on non-production hosts | OTHER | — | — | Bounty eligible |
+| Tier 1 | OTHER | — | — | Bounty eligible |
+| Tier 2 | OTHER | — | — | Bounty eligible |
+| Tier 3 | OTHER | — | — | Bounty eligible |
 
 ## Out-of-scope entries (1)
 

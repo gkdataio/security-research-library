@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T15:50:53Z.
+**Capture time:** 2026-12-07T19:57:03Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -18,7 +18,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/candid-vdppro/changelog/5ffbe74f-77e2-4589-8a6b-edb4f05112d7.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/candid-vdppro/changelog/00369a47-c77f-47f3-8b08-f9e872012b99.json>)
 
 ## In-scope entries (3)
 

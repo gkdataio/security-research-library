@@ -14,7 +14,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Redacted scope:** Every captured asset identifier is redacted\. These historical rows do not provide usable public asset identifiers; row counts must not be read as usable scope coverage\.
 
-**Latest refresh failed (2026-12-06T16:19:44Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Latest refresh failed (2026-12-07T20:25:53Z):** Public scope rows contain only redacted identifiers; no usable public asset identifiers verified; last-good scope retained. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
 
 **Directory category:** Vulnerability Disclosure.
 

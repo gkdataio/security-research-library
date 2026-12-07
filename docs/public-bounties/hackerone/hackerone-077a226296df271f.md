@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:21:17Z.
+**Capture time:** 2026-12-07T20:27:29Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/common_codes/assets/download_csv.csv>)
 
-## In-scope entries (11)
+## In-scope entries (12)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://pidp-tsl\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
 | https://pidp-tsl\.preprod\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
 | https://preprod\.pid-provider\.bundesdruckerei\.de/ | API | — | — | Bounty eligible |
+| eudi-hub\.gov\.de | URL | — | — | Bounty eligible |
 
 ## Out-of-scope entries (3)
 

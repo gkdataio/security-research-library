@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-06T16:23:57Z.
+**Capture time:** 2026-12-07T20:30:09Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/mongodb/assets/download_csv.csv>)
 
-## In-scope entries (30)
+## In-scope entries (29)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | MongoDB Atlas | OTHER | — | — | Bounty eligible |
 | MongoDB Server | OTHER | — | — | Bounty eligible |
 | Database Tools | DOWNLOADABLE\_EXECUTABLES | — | — | Bounty eligible |
-| MongoDB IntelliJ Plugin | OTHER | — | — | Bounty eligible |
 | MongoDB Partner Integrations | OTHER | — | — | Bounty eligible |
 | MongoDB MCP Server | OTHER | — | — | Bounty eligible |
 | MongoDB Assistant | OTHER | — | — | Bounty eligible |
@@ -49,9 +48,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | MongoDB Atlas Agent Engine CLI and First Party Libraries | OTHER | — | — | Bounty eligible |
 | Atlas Infinite | OTHER | — | — | Bounty eligible |
 
-## Out-of-scope entries (0)
+## Out-of-scope entries (1)
 
-No explicit asset rows were captured in this category. The policy may still impose exclusions.
+| Asset | Type | Location | Group | Qualification |
+| --- | --- | --- | --- | --- |
+| MongoDB IntelliJ Plugin | OTHER | — | — | Not bounty eligible |
 
 **Limits**
 

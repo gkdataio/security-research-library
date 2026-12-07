@@ -17002,6 +17002,319 @@
           ]
         }
       ]
+    },
+    {
+      "id": "03a5bc80927bfcdf35b968e4289246f396e38d4a134aaae7a24551e3659e658a",
+      "recorded_at": "2026-12-07T20:39:55Z",
+      "baseline_commit": "79dcfb0ff600714ef4438bdb466b68e5e9837464",
+      "baseline_digest": "8082d16a244632bd93dde40e3cfbd73dce9178854a80cafe42a1404b35c0bd65",
+      "current_digest": "976354fdac1b08df5a1047d1e991c915ff75909a2f3a16f50d36c9eabab21bc9",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-070bd2d57ac040bf",
+          "name": "Candid VDP Pro Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/candid-vdppro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-09-22T18:00:00.689Z",
+              "after": "2026-12-07T09:11:32.609Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/candid-vdppro/changelog/5ffbe74f-77e2-4589-8a6b-edb4f05112d7.json",
+              "after": "https://bugcrowd.com/engagements/candid-vdppro/changelog/00369a47-c77f-47f3-8b08-f9e872012b99.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-6e1a96cd94993d4f",
+          "name": "Soteri Marketplace Bug Bounty",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/soteri",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-02T21:05:07.543Z",
+              "after": "2026-12-07T18:52:26.454Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/soteri/changelog/4858226c-f827-4a9a-ae8a-18300627066f.json",
+              "after": "https://bugcrowd.com/engagements/soteri/changelog/f136e6b8-9549-4bff-91f7-d3ac9cb8e241.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-b64daeba96f57b22",
+          "name": "HPE Networking Product Public Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/hpe-networking-product-public",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-18T21:44:06.881Z",
+              "after": "2026-12-07T18:01:11.085Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/a0345513-83c1-47b3-b930-39c813a5beef.json",
+              "after": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/5d8a1fe5-e043-4eb8-a662-ff8b122cc0e5.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-077a226296df271f",
+          "name": "d-you App & German EUDI Wallet Ecosystem",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/common_codes?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "eudi-hub.gov.de",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-1a5cf3e4261f4650",
+          "name": "Circle",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/circle-bbp?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://github.com/circlefin/fee-orchestrator-contracts",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://github.com/circlefin/hyperevm-circle-contracts",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://github.com/circlefin/seizure-registry-contracts",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://github.com/circlefin/sponsored-cctp-extension-contracts",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://github.com/circlefin/stablecoin-canton",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-a69ab289f68ae3eb",
+          "name": "MongoDB",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/mongodb?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "MongoDB IntelliJ Plugin",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "MongoDB IntelliJ Plugin",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-c6cb359d6b73b906",
+          "name": "Files.com",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/files?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "ExaVault (exavault.com and all ExaVault software)",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "ExpanDrive (expandrive.com and the ExpanDrive app)",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "Mover (mover.files.com)",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-d3b51dae0c3f0eb6",
+          "name": "Urban Company",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/urbancompany?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": " Other Urban Company properties and passive findings on non-production hosts",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Tier 1",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Tier 2",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Tier 3",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "partner.urbancompany.com",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-d346f2c3e002e82e",
+          "name": "Ninja Kiwi Games Bug Bounty program",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/ninjakiwigames/ninjakiwigames",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "URL",
+                  "group": "No bounty",
+                  "location": "http://ninjakiwi.com",
+                  "name": "ninjakiwi.com",
+                  "scope": "in"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 2",
+                  "location": "http://ninjakiwi.com",
+                  "name": "ninjakiwi.com",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
