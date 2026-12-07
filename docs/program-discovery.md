@@ -4,7 +4,9 @@
 
 Directory observations alone are not verified policies or testing authorization. Linked scope-table captures have separate dates and do not establish complete rules, current submission availability or bounty eligibility. Counts identify distinct platform program pages, not deduplicated organizations.
 
-**1156 distinct program-page listings**; 33 link to an existing verified policy record, 33 of those have reviewed asset-scope snapshots, 785 additional listings have published scope tables captured, and 1123 await full policy review. These counts must not be added to verified-policy counts without removing overlap.
+**1,156 historical program-page listings.** 33 link to a verified policy, and 33 of those have a reviewed asset-scope snapshot. 1,123 await full policy review. Across all listings, 785 have a captured public scope table. A table capture is counted separately from policy review and does not replace it.
+
+See the [latest discovery audit](../data/program-discovery-status.json) for which directories were checked in the latest attempt.
 
 ## Coverage and continuation
 

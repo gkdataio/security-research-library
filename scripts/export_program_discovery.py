@@ -107,7 +107,14 @@ def build(root=ROOT):
     counts['by_submission_status']=dict(sorted(Counter(r['submission_status'] for r in records).items()))
     counts['possible_identity_review_groups']=len(groups)
     export={'schema_version':'1.0.0','notice':'Directory observations alone are not verified policies or testing authorization. Linked scope-table captures have separate dates and do not establish complete rules, current submission availability or bounty eligibility. Counts identify distinct platform program pages, not deduplicated organizations.', 'counts':counts,'possible_identity_review_groups':groups,'deduplication':'Exact normalized program URLs deduplicate observations; HackerOne type=team is display-only. Similar names are review leads, not evidence that distinct programs should merge.','batches':[{k:v for k,v in b.items() if k!='entries'} for b in batches],'listings':records}
-    lines=['# Official program discovery queue','','[Library home](../README.md) · [Verified policies and asset scope](programs.md) · [Public bounty scopes](public-bounties.md)','',export['notice'],'',f'**{counts["unique_program_page_listings"]} distinct program-page listings**; {counts["already_has_verified_policy"]} link to an existing verified policy record, {counts["verified_with_asset_scope"]} of those have reviewed asset-scope snapshots, {counts["public_scope_tables_captured"]} additional listings have published scope tables captured, and {counts["awaiting_policy_review"]} await full policy review. These counts must not be added to verified-policy counts without removing overlap.','','## Coverage and continuation','']
+    lines=['# Official program discovery queue','','[Library home](../README.md) · [Verified policies and asset scope](programs.md) · [Public bounty scopes](public-bounties.md)','',export['notice'],'',f'**{counts["unique_program_page_listings"]:,} historical program-page listings.** '
+           f'{counts["already_has_verified_policy"]:,} link to a verified policy, and '
+           f'{counts["verified_with_asset_scope"]:,} of those have a reviewed asset-scope snapshot. '
+           f'{counts["awaiting_policy_review"]:,} await full policy review. '
+           f'Across all listings, {counts["public_scope_tables_captured"]:,} have a captured public scope table. '
+           'A table capture is counted separately from policy review and does not replace it.',
+           '', 'See the [latest discovery audit](../data/program-discovery-status.json) for which directories were checked in the latest attempt.',
+           '', '## Coverage and continuation','']
     for batch in batches:
         c=batch['coverage'];lines += ['### '+text(batch['platform']), '',text(c['filters']), '',text(c['pagination_note']), '', '**Next review:** '+text(c['continuation_note']), '']
         lines += ['- '+text(x) for x in c['limitations']]
