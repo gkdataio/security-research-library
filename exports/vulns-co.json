@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-06T14:57:36Z",
+  "latest_reviewed_at": "2026-12-07T14:23:33Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -6616,6 +6616,7 @@
         "Constrain dynamic operation selection to an explicit permitted set, with authorization for the selected operation rather than relying only on the caller's authenticated role.",
         "Minimize secrets available to each process and define narrow response-data contracts so an unexpected internal result cannot disclose ambient credentials.",
         "Treat credential exposure as requiring coordinated rotation and dependency review; design recovery procedures that limit disruption.",
+        "GitHub shipped the first Enterprise Server patches on January 16, 2024: 3.8.13, 3.9.8, 3.10.5 and 3.11.3. Those builds are historical fix evidence; for an upgrade today, use a currently supported patched release.",
         "For 2026 framework reviews, assess input-to-operation authority separately from input format and keep hosted-service observations distinct from self-managed deployment impact."
       ],
       "reward": {
@@ -6719,7 +6720,7 @@
           "title": "10 years of the GitHub Security Bug Bounty Program",
           "type": "vendor",
           "author": "Jill Moné-Corallo / GitHub",
-          "retrieved_at": "2026-10-04T23:30:54Z",
+          "retrieved_at": "2026-12-07T14:23:33Z",
           "supports": [
             "reward",
             "dates"
@@ -6731,7 +6732,7 @@
           "title": "Rotating credentials for GitHub.com and new GHES patches",
           "type": "vendor",
           "author": "Jacob DePriest / GitHub",
-          "retrieved_at": "2026-10-04T23:31:32Z",
+          "retrieved_at": "2026-12-07T14:23:33Z",
           "supports": [
             "dates",
             "impact",
@@ -6744,7 +6745,7 @@
           "title": "GitHub Enterprise Server 3.11.3 release notes",
           "type": "vendor",
           "author": "GitHub",
-          "retrieved_at": "2026-10-04T23:32:32Z",
+          "retrieved_at": "2026-12-07T14:23:33Z",
           "supports": [
             "dates",
             "root_cause",
@@ -6759,7 +6760,7 @@
           "title": "Bug Bounty anniversary promotion: bigger bounties in January and February",
           "type": "vendor",
           "author": "Neil Matatall / GitHub",
-          "retrieved_at": "2026-10-04T23:32:32Z",
+          "retrieved_at": "2026-12-07T14:23:33Z",
           "supports": [
             "reward"
           ]
@@ -6770,7 +6771,7 @@
           "title": "Vulnerability Disclosure Guidelines (Vulnerability Disclosure Standards)",
           "type": "platform",
           "author": "HackerOne",
-          "retrieved_at": "2026-10-04T23:32:47Z",
+          "retrieved_at": "2026-12-07T14:23:33Z",
           "supports": [
             "reward"
           ]
@@ -6779,8 +6780,8 @@
       "primary_source_id": "researcher",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-04T23:34:10Z",
-        "method": "Read six public primary sources. Followed the vendor retrospective's single-reward link to the incident notice, reconciled its researcher credit with the linked researcher account and GHES advisory, and separately checked contextual denomination evidence. Promoted the prior 'GitHub highest single award in 2023' candidate after resolving technical attribution and contextual-currency gaps. No target interaction or exploit reproduction.",
+        "reviewed_at": "2026-12-07T14:23:33Z",
+        "method": "Rechecked GitHub’s link from the $75,000 reward to the incident notice, the December 26 hosted fix and the January 16 Enterprise Server patches. Matched the researcher’s dated disclosure, the credit in GitHub’s notice and the CVE in the Enterprise Server release notes. The later platform policy and older program terms give USD context only.",
         "limitations": [
           "Payment is vendor-reported, not an independently audited bank transfer. Exact award-decision and payment days are unknown.",
           "USD denomination is contextual inference from non-contemporaneous official evidence; neither currency-context source establishes the individual amount or settlement.",
