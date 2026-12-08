@@ -26,7 +26,8 @@
   "impact": "Unauthenticated users could obtain administrator privileges on affected installations. The advisory identifies an operating-system limitation, so plugin installation totals do not establish affected-site counts.",
   "defensive_takeaways": [
     "Use cryptographically secure token generation, explicit authorization, context binding and limited lifetimes.",
-    "Treat impersonation and user-simulation features as privileged authentication boundaries."
+    "Treat impersonation and user-simulation features as privileged authentication boundaries.",
+    "Update affected installations to a current supported release. Version 6.4 was the first release with this fix."
   ],
   "reward": {
     "amount": 14400,
@@ -40,7 +41,7 @@
     "evidence_quote": "Patchstack Zero Day program has awarded the researcher $14,400 USD in cash.",
     "evidence_location": "Opening advisory paragraphs.",
     "usd_equivalent": null,
-    "notes": "Records the explicitly isolated Zero Day component. Later platform sources report USD 16,400 paid for this single finding; the USD 2,000 difference is not apportioned or counted separately. The researcher acknowledges receiving payment; exact component settlement dates are unknown."
+    "notes": "The original advisory names a USD 14,400 Zero Day award. Patchstack later reports $16,400 paid for the same finding. Do not add the two figures; the sources do not break down the difference or give an exact payment date."
   },
   "dates": {
     "published": {
@@ -76,7 +77,7 @@
       "precision": "day",
       "basis": "explicit",
       "source_id": "platform-advisory",
-      "note": "Release of version 6.4."
+      "note": "Version 6.4 shipped the fix to the WordPress plugin directory on August 13. This is the first patched version for this CVE, not a recommendation to install that historical version today."
     },
     "paid": {
       "value": null,
@@ -114,7 +115,7 @@
       "title": "LiteSpeed Cache CVE-2024-28000 coordinated advisory",
       "type": "platform",
       "author": "Rafie Muhammad / Patchstack",
-      "retrieved_at": "2026-10-02T16:42:07Z",
+      "retrieved_at": "2026-12-08T14:36:56Z",
       "supports": [
         "reward",
         "dates",
@@ -130,7 +131,7 @@
       "title": "Interview with John Blackbourn",
       "type": "platform",
       "author": "Maciek Palmowski / Patchstack",
-      "retrieved_at": "2026-10-02T16:42:07Z",
+      "retrieved_at": "2026-12-08T14:36:56Z",
       "supports": [
         "reward",
         "dates"
@@ -142,7 +143,7 @@
       "title": "State of WordPress Security 2025",
       "type": "platform",
       "author": "Patchstack",
-      "retrieved_at": "2026-10-02T16:42:07Z",
+      "retrieved_at": "2026-12-08T14:36:56Z",
       "supports": [
         "reward"
       ]
@@ -151,8 +152,8 @@
   "primary_source_id": "platform-advisory",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T16:42:07Z",
-    "method": "Read platform advisory, coordinated timeline, researcher interview and later platform retrospective.",
+    "reviewed_at": "2026-12-08T14:36:56Z",
+    "method": "Rechecked Patchstack’s coordinated advisory, researcher interview and annual retrospective. LiteSpeed independently confirmed the first patched release; the two published bounty figures describe different scopes, not two payouts.",
     "limitations": [
       "Exact award and payment dates are absent. The recorded component is not the later reported total.",
       "The advisory describes Windows-specific limitations.",
