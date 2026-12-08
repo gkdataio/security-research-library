@@ -9,7 +9,7 @@ Counts cover dated public directory snapshots and published scope rows. A visibl
 | Measure | Count |
 | --- | ---: |
 | Separately reviewed policy records | 40 |
-| Reviewed policy in-scope / out-of-scope rows | 480 / 197 |
+| Reviewed policy in-scope / out-of-scope rows | 481 / 197 |
 | Discovery program-page listings | 1156 |
 | Discovery listings linked to reviewed policies | 33 |
 | Discovery listings with captured public scope tables | 785 |
@@ -17,17 +17,17 @@ Counts cover dated public directory snapshots and published scope rows. A visibl
 | Bugcrowd public listings | 516 |
 | Bugcrowd published scope captured | 507 |
 | Bugcrowd scope gaps | 9 |
-| Bugcrowd in-scope / out-of-scope rows | 5591 / 1453 |
+| Bugcrowd in-scope / out-of-scope rows | 5588 / 1453 |
 | Cross-platform bounty candidates | 627 |
 | Bounty published scope captured | 591 |
 | Bounty scope gaps | 36 |
-| Bounty in-scope / out-of-scope rows | 9239 / 3220 |
+| Bounty in-scope / out-of-scope rows | 9236 / 3222 |
 | Overlapping Bugcrowd bounty listings | 293 |
 | Distinct programs across both catalogs | 850 |
 | Distinct programs with captured scope rows | 808 |
 | Distinct unresolved scope gaps | 42 |
-| Distinct in-scope rows | 11885 |
-| Distinct out-of-scope rows | 3534 |
+| Distinct in-scope rows | 11882 |
+| Distinct out-of-scope rows | 3536 |
 | Repeated source rows collapsed | 77 |
 
 The 293 overlapping Bugcrowd bounty pages are counted once in the distinct totals. The 40 separately reviewed policies include 23 bounty-catalog records; they are not added again. The October 3 Bugcrowd snapshot is paired with the earlier HackerOne and Intigriti directory observations.

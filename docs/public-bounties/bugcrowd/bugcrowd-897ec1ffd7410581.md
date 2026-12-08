@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:05:09Z.
+**Capture time:** 2026-12-08T18:57:02Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Games.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/hypixel-studios-mbb-og/changelog/59063ac2-273f-4c96-a0bf-2619aa6494d3.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/hypixel-studios-mbb-og/changelog/07afdd33-b8b3-49c7-b311-49e41a3361eb.json>)
 
 ## In-scope entries (10)
 
@@ -33,7 +33,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://hytale\.com/ | website | https://hytale\.com/ | In Scope  | — |
 | 3rd Party Integrations \(Hytale-side issues only\) | website | — | In Scope  | — |
 | https://hytale\.dev/ | website | https://hytale\.dev/ | In Scope  | — |
-| http://arcanitegames\.ca/ | website | http://arcanitegames\.ca/ | In Scope  | — |
+| http://hytale\.dev | website | http://hytale\.dev | In Scope  | — |
 
 ## Out-of-scope entries (0)
 

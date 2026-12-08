@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:26:51Z.
+**Capture time:** 2026-12-08T19:18:44Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/bookingcom/assets/download_csv.csv>)
 
@@ -68,7 +68,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://play\.google\.com/store/apps/details?id=com\.booking\.hotelmanager&amp;hl=en | GOOGLE\_PLAY\_APP\_ID | — | — | Bounty eligible |
 | https://apps\.apple\.com/us/app/pulse-for-booking-com-partners/id992795726 | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
 
-## Out-of-scope entries (28)
+## Out-of-scope entries (29)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -93,6 +93,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | awscpasslab\.booking\.com | URL | — | — | Not bounty eligible |
 | ams\.merchandise\.booking\.com | URL | — | — | Not bounty eligible |
 | medialibrary\.booking\.com | URL | — | — | Not bounty eligible |
+| cruises\.booking\.com | URL | — | — | Not bounty eligible |
 | www\.sustainability\.booking\.com | URL | — | — | Not bounty eligible |
 | procurement\.booking\.com | URL | — | — | Not bounty eligible |
 | workforce\.booking\.com | URL | — | — | Not bounty eligible |

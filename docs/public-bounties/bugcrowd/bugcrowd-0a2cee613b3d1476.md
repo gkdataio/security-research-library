@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:06:37Z.
+**Capture time:** 2026-12-08T18:58:30Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,9 +18,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Corporate Services.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/kantega/changelog/3db521bc-ae7a-47bc-a42a-9642958b9f66.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/kantega/changelog/3953d48d-ceec-42cd-86c3-5eeafad43a01.json>)
 
-## In-scope entries (7)
+## In-scope entries (4)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -28,9 +28,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | K-SSO SAML SSO OAuth Kerberos User Management for Bitbucket - Data Center - https://marketplace\.atlassian\.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter | other | https://marketplace\.atlassian\.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter | In Scope Targets | — |
 | K-SSO SAML SSO OAuth Kerberos User Management for Confluence - Data Center - https://marketplace\.atlassian\.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&amp;tab=overview | In Scope Targets | — |
 | K-SSO SAML SSO OAuth Kerberos User Management for Jira - Data Center - https://marketplace\.atlassian\.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&amp;tab=overview | other | https://marketplace\.atlassian\.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&amp;tab=overview | In Scope Targets | — |
-| Kantega User Management &amp; License Optimizer for Confluence - Cloud - https://marketplace\.atlassian\.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&amp;tab=overview | website | https://marketplace\.atlassian\.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&amp;tab=overview | In Scope Targets | — |
-| Kantega User Management &amp; License Optimizer for Jira - Cloud - https://marketplace\.atlassian\.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&amp;tab=overview | website | https://marketplace\.atlassian\.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&amp;tab=overview | In Scope Targets | — |
-| Issue/Work Item Summary &amp; Description Templates for Jira - Cloud - https://marketplace\.atlassian\.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&amp;tab=overview | website | https://marketplace\.atlassian\.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&amp;tab=overview | In Scope Targets | — |
 
 ## Out-of-scope entries (0)
 

@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:26:20Z.
+**Capture time:** 2026-12-08T19:18:15Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/airbnb/assets/download_csv.csv>)
 
-## In-scope entries (27)
+## In-scope entries (26)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | \*\.muscache\.com | URL | — | — | Bounty eligible |
 | \*\.airbnb-aws\.com | URL | — | — | Bounty eligible |
 | \*\.luxuryretreats\.com | URL | — | — | Bounty eligible |
-| com\.luxuryretreats\.ios | APPLE\_STORE\_APP\_ID | — | — | Bounty eligible |
 | \*\.hoteltonight-test\.com | URL | — | — | Bounty eligible |
 | www\.hoteltonight\.com | URL | — | — | Bounty eligible |
 | \*\.hoteltonight\.com | WILDCARD | — | — | Bounty eligible |
@@ -46,10 +45,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | \*\.musta\.ch | WILDCARD | — | — | Bounty eligible |
 | \*\.airbnbpayments\.com | WILDCARD | — | — | Bounty eligible |
 
-## Out-of-scope entries (8)
+## Out-of-scope entries (9)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
+| com\.luxuryretreats\.ios | APPLE\_STORE\_APP\_ID | — | — | Not bounty eligible |
 | luckeyhomes\.com | URL | — | — | Not bounty eligible |
 | luckey\.fr | URL | — | — | Not bounty eligible |
 | luckey\.app | URL | — | — | Not bounty eligible |

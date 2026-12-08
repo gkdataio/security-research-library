@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:08:57Z.
+**Capture time:** 2026-12-08T19:00:50Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,9 +18,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Retail.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/majidalfuttaim-loyalty/changelog/067b7fea-d3e7-4ed3-b566-865374e0b609.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/majidalfuttaim-loyalty/changelog/85e52fc3-7532-4b92-aa43-5d2b8fe8a785.json>)
 
-## In-scope entries (40)
+## In-scope entries (41)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | City Centre Me'aisem | website | https://www\.citycentremalls\.com/en-ae/city-centre-meaisem | MPASS Targets | — |
 | Mall of the Emirates \(iOS\) | ios | https://apps\.apple\.com/app/mall-of-the-emirates-moe/id1449578693 | MPASS Targets | — |
 | Mall of the Emirates \(Android\) | android | https://play\.google\.com/store/search?q=mall\+of\+emirates&amp;c=apps&amp;hl=en\_IN | MPASS Targets | — |
+| https://play\.google\.com/store/apps/details?id=com\.belongi\.moe | android | https://play\.google\.com/store/apps/details?id=com\.belongi\.moe | MPASS Targets | — |
 
 ## Out-of-scope entries (0)
 

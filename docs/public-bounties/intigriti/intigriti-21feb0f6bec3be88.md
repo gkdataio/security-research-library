@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-07T20:34:29Z.
+**Capture time:** 2026-12-08T19:26:24Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/cmcom/cmcom/detail>)
 
