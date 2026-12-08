@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
@@ -90,6 +91,21 @@ class InventoryTests(unittest.TestCase):
             with self.assertRaises(Invalid):validate_library(root)
     def test_export_deterministic(self):
         self.assertEqual(build_export(ROOT),build_export(ROOT))
+    def test_export_latest_review_compares_instants_and_preserves_source_timestamps(self):
+        reviews = {'a': '2026-12-08T16:00:00Z', 'b': '2026-12-08T12:00:00.123456-06:00'}
+        records = [
+            {'id': case_id, 'verification': {'reviewed_at': reviewed_at},
+             'dates': {'published': {'value': '2026-10-01'}},
+             'recency': {'as_of': '2026-10-03', 'within_preferred_window': True},
+             'reward': {'type': 'bug_bounty'}}
+            for case_id, reviewed_at in reviews.items()
+        ]
+        with patch('export.validate_library', return_value=(records, {})):
+            out = build_export()
+        self.assertEqual(out['latest_reviewed_at'], reviews['b'])
+        self.assertEqual(out['as_of'], '2026-10-03')
+        self.assertEqual({r['id']: r['verification']['reviewed_at'] for r in out['reports']}, reviews)
+
     def test_competition_type_preserved(self):
         out=build_export(ROOT)
         pg=next(r for r in out['reports'] if r['id']=='postgresql-multibyte-validation-cve-2026-2006')

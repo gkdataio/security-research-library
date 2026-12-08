@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Create a deterministic, offline JSON export for future downstream adapters."""
 import argparse
+import datetime as dt
 import json
 from pathlib import Path
 from validate import ROOT, validate_library
@@ -12,7 +13,10 @@ def build_export(root=ROOT):
         'schema_version': '1.2.0',
         'dataset': 'security-research-library',
         'as_of': max(r['recency']['as_of'] for r in records),
-        'latest_reviewed_at': max(r['verification']['reviewed_at'] for r in records),
+        'latest_reviewed_at': max(
+            (r['verification']['reviewed_at'] for r in records),
+            key=lambda stamp: dt.datetime.fromisoformat(stamp.replace('Z', '+00:00')),
+        ),
         'purpose': 'Historical public-disclosure research and defensive skill development for authorized reviews',
         'inclusion_policy': {
             'minimum_individual_award': 10000,
