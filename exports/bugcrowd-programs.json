@@ -62,8 +62,8 @@
       "fetch_failed": 2,
       "no_published_assets": 7
     },
-    "in_scope_entries": 5588,
-    "out_of_scope_entries": 1453,
+    "in_scope_entries": 5593,
+    "out_of_scope_entries": 1454,
     "duplicate_source_rows_removed": 76
   },
   "programs": [
@@ -89,7 +89,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:00Z",
+      "scope_captured_at": "2026-12-09T21:48:46Z",
       "scope_published_at": "2026-08-28T14:33:24.441Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -269,7 +269,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:46Z",
+      "scope_captured_at": "2026-12-09T21:29:32Z",
       "scope_published_at": "2026-07-08T20:13:41.061Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -389,7 +389,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:56Z",
+      "scope_captured_at": "2026-12-09T22:04:40Z",
       "scope_published_at": "2026-11-17T17:12:26.556Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -532,7 +532,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:08Z",
+      "scope_captured_at": "2026-12-09T22:04:52Z",
       "scope_published_at": "2026-08-13T03:52:36.373Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -707,7 +707,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:20Z",
+      "scope_captured_at": "2026-12-09T22:05:04Z",
       "scope_published_at": "2026-09-23T18:07:00.338Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -754,7 +754,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:16Z",
+      "scope_captured_at": "2026-12-09T22:05:00Z",
       "scope_published_at": "2026-08-05T14:57:42.187Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -843,7 +843,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:24Z",
+      "scope_captured_at": "2026-12-09T22:05:08Z",
       "scope_published_at": "2026-07-14T01:16:46.707Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -944,7 +944,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:56Z",
+      "scope_captured_at": "2026-12-09T22:05:40Z",
       "scope_published_at": "2026-10-11T01:09:05.359Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -1244,7 +1244,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:28Z",
+      "scope_captured_at": "2026-12-09T22:05:12Z",
       "scope_published_at": "2026-09-28T20:46:08.739Z",
       "scope_group_count": 8,
       "capture_error": null,
@@ -1472,7 +1472,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:32Z",
+      "scope_captured_at": "2026-12-09T22:05:16Z",
       "scope_published_at": "2026-09-03T00:42:32.024Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -1603,7 +1603,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:44Z",
+      "scope_captured_at": "2026-12-09T22:06:28Z",
       "scope_published_at": "2026-02-19T01:08:33.157Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -1674,7 +1674,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:46:48Z",
+      "scope_captured_at": "2026-12-09T21:21:34Z",
       "scope_published_at": "2023-02-28T20:27:23.074Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -1751,7 +1751,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:52Z",
+      "scope_captured_at": "2026-12-09T22:05:36Z",
       "scope_published_at": "2026-08-29T18:07:12.334Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -1835,7 +1835,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:00Z",
+      "scope_captured_at": "2026-12-09T22:05:44Z",
       "scope_published_at": "2026-06-18T05:14:32.053Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -1900,7 +1900,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:10Z",
+      "scope_captured_at": "2026-12-09T21:28:56Z",
       "scope_published_at": "2026-09-03T00:34:38.916Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -1947,7 +1947,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:08Z",
+      "scope_captured_at": "2026-12-09T22:05:52Z",
       "scope_published_at": "2026-07-21T17:16:56.332Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -2223,7 +2223,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:20Z",
+      "scope_captured_at": "2026-12-09T22:06:04Z",
       "scope_published_at": "2026-02-03T18:26:16.895Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -2361,7 +2361,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:28Z",
+      "scope_captured_at": "2026-12-09T22:06:12Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -2971,7 +2971,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:32Z",
+      "scope_captured_at": "2026-12-09T22:06:16Z",
       "scope_published_at": "2026-09-16T18:48:27.359Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -3763,7 +3763,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:36Z",
+      "scope_captured_at": "2026-12-09T22:06:20Z",
       "scope_published_at": "2026-08-26T12:16:39.908Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -3847,7 +3847,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:40Z",
+      "scope_captured_at": "2026-12-09T22:06:24Z",
       "scope_published_at": "2026-10-05T16:19:08.112Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -4158,7 +4158,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:46:40Z",
+      "scope_captured_at": "2026-12-09T22:06:36Z",
       "scope_published_at": "2026-10-15T00:30:42.897Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -4253,7 +4253,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:46:44Z",
+      "scope_captured_at": "2026-12-09T21:21:30Z",
       "scope_published_at": "2026-12-04T07:48:55.623Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -4330,7 +4330,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:12Z",
+      "scope_captured_at": "2026-12-09T21:21:58Z",
       "scope_published_at": "2026-11-15T07:04:59.344Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -4558,7 +4558,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:16Z",
+      "scope_captured_at": "2026-12-09T21:22:02Z",
       "scope_published_at": "2026-11-27T10:09:24.868Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -4774,7 +4774,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:20Z",
+      "scope_captured_at": "2026-12-09T21:22:06Z",
       "scope_published_at": "2020-02-13T00:32:33.727Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -4840,7 +4840,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:28Z",
+      "scope_captured_at": "2026-12-09T21:22:14Z",
       "scope_published_at": "2026-06-17T18:53:57.489Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -4911,7 +4911,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:32Z",
+      "scope_captured_at": "2026-12-09T21:22:18Z",
       "scope_published_at": "2026-08-12T18:16:23.068Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -4983,7 +4983,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:36Z",
+      "scope_captured_at": "2026-12-09T21:22:22Z",
       "scope_published_at": "2026-11-10T09:01:09.765Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -5139,7 +5139,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:40Z",
+      "scope_captured_at": "2026-12-09T21:22:26Z",
       "scope_published_at": "2026-11-13T23:08:34.371Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -5427,7 +5427,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:52Z",
+      "scope_captured_at": "2026-12-09T21:22:38Z",
       "scope_published_at": "2026-01-22T10:38:26.679Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -5498,7 +5498,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:00Z",
+      "scope_captured_at": "2026-12-09T21:22:46Z",
       "scope_published_at": "2026-07-01T14:46:54.301Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -5581,7 +5581,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:04Z",
+      "scope_captured_at": "2026-12-09T21:22:50Z",
       "scope_published_at": "2026-10-01T06:08:13.892Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -5724,7 +5724,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:12Z",
+      "scope_captured_at": "2026-12-09T21:22:58Z",
       "scope_published_at": "2026-11-24T16:39:55.922Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -5795,7 +5795,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:16Z",
+      "scope_captured_at": "2026-12-09T21:23:02Z",
       "scope_published_at": "2026-10-13T13:51:51.791Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -5915,7 +5915,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:24Z",
+      "scope_captured_at": "2026-12-09T21:23:10Z",
       "scope_published_at": "2026-08-27T02:26:22.820Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -5992,7 +5992,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:28Z",
+      "scope_captured_at": "2026-12-09T21:23:14Z",
       "scope_published_at": "2026-06-11T00:39:26.957Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -6093,7 +6093,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:32Z",
+      "scope_captured_at": "2026-12-09T21:23:18Z",
       "scope_published_at": "2026-08-19T23:43:34.549Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -6158,7 +6158,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:36Z",
+      "scope_captured_at": "2026-12-09T21:23:22Z",
       "scope_published_at": "2026-05-27T08:26:41.022Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -6332,7 +6332,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:44Z",
+      "scope_captured_at": "2026-12-09T21:23:30Z",
       "scope_published_at": "2025-04-09T13:04:09.187Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -6392,7 +6392,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:40Z",
+      "scope_captured_at": "2026-12-09T21:23:26Z",
       "scope_published_at": "2024-09-06T12:42:45.162Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -6458,7 +6458,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:52Z",
+      "scope_captured_at": "2026-12-09T21:23:38Z",
       "scope_published_at": "2026-10-09T09:10:14.829Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -6559,7 +6559,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:00Z",
+      "scope_captured_at": "2026-12-09T21:23:46Z",
       "scope_published_at": "2026-08-13T06:17:29.490Z",
       "scope_group_count": 8,
       "capture_error": null,
@@ -6708,7 +6708,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:04Z",
+      "scope_captured_at": "2026-12-09T21:23:50Z",
       "scope_published_at": "2026-09-12T18:47:57.071Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -6827,7 +6827,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:16Z",
+      "scope_captured_at": "2026-12-09T21:24:02Z",
       "scope_published_at": "2026-09-10T18:04:25.210Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -6916,7 +6916,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:24Z",
+      "scope_captured_at": "2026-12-09T21:24:10Z",
       "scope_published_at": "2026-05-06T18:16:42.649Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -7097,7 +7097,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:54Z",
+      "scope_captured_at": "2026-12-09T21:29:40Z",
       "scope_published_at": "2025-02-12T16:17:22.340Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -7157,7 +7157,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:46Z",
+      "scope_captured_at": "2026-12-09T21:24:32Z",
       "scope_published_at": "2026-11-02T21:54:19.300Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -7331,7 +7331,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:50Z",
+      "scope_captured_at": "2026-12-09T21:24:36Z",
       "scope_published_at": "2025-08-20T18:01:35.296Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -7408,7 +7408,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:10Z",
+      "scope_captured_at": "2026-12-09T21:24:56Z",
       "scope_published_at": "2026-09-15T21:12:19.217Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -7588,7 +7588,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:18Z",
+      "scope_captured_at": "2026-12-09T21:48:04Z",
       "scope_published_at": "2026-01-16T19:17:29.168Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -7672,7 +7672,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:20Z",
+      "scope_captured_at": "2026-12-09T21:25:06Z",
       "scope_published_at": "2026-11-09T17:15:04.013Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -7924,7 +7924,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:25Z",
+      "scope_captured_at": "2026-12-09T21:25:10Z",
       "scope_published_at": "2026-02-05T23:53:36.468Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -8068,7 +8068,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:28Z",
+      "scope_captured_at": "2026-12-09T21:25:14Z",
       "scope_published_at": "2026-08-24T06:02:00.354Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -8158,7 +8158,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:32Z",
+      "scope_captured_at": "2026-12-09T21:25:18Z",
       "scope_published_at": "2025-01-27T10:06:11.007Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -8242,7 +8242,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:56Z",
+      "scope_captured_at": "2026-12-09T21:25:42Z",
       "scope_published_at": "2026-08-27T21:52:58.145Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -8308,7 +8308,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:44Z",
+      "scope_captured_at": "2026-12-09T21:25:30Z",
       "scope_published_at": "2026-09-10T17:21:09.930Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -8355,7 +8355,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:48Z",
+      "scope_captured_at": "2026-12-09T21:25:34Z",
       "scope_published_at": "2026-12-07T21:22:45.900Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -8426,7 +8426,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:52Z",
+      "scope_captured_at": "2026-12-09T21:25:38Z",
       "scope_published_at": "2024-10-31T09:01:34.489Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -8563,7 +8563,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:32Z",
+      "scope_captured_at": "2026-12-09T22:04:16Z",
       "scope_published_at": "2025-06-13T19:14:15.367Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -8659,7 +8659,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:04Z",
+      "scope_captured_at": "2026-12-09T21:25:50Z",
       "scope_published_at": "2025-03-26T13:35:59.703Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -8712,7 +8712,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:00Z",
+      "scope_captured_at": "2026-12-09T21:25:46Z",
       "scope_published_at": "2025-06-16T16:56:07.512Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -8820,7 +8820,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:12Z",
+      "scope_captured_at": "2026-12-09T21:25:58Z",
       "scope_published_at": "2026-04-16T05:28:33.130Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -9037,7 +9037,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:20Z",
+      "scope_captured_at": "2026-12-09T21:26:06Z",
       "scope_published_at": "2026-08-10T19:35:03.297Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -9121,7 +9121,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:28Z",
+      "scope_captured_at": "2026-12-09T21:26:14Z",
       "scope_published_at": "2026-05-21T18:59:04.876Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -9308,7 +9308,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:46Z",
+      "scope_captured_at": "2026-12-09T21:26:32Z",
       "scope_published_at": "2022-03-21T01:23:46.706Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -9367,7 +9367,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:50Z",
+      "scope_captured_at": "2026-12-09T21:26:36Z",
       "scope_published_at": "2026-09-10T16:27:31.564Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -9438,7 +9438,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:06Z",
+      "scope_captured_at": "2026-12-09T21:26:52Z",
       "scope_published_at": "2024-03-11T14:09:05.800Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -9800,7 +9800,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:22Z",
+      "scope_captured_at": "2026-12-09T21:27:08Z",
       "scope_published_at": "2026-10-28T20:14:40.904Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -9859,7 +9859,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:26Z",
+      "scope_captured_at": "2026-12-09T21:27:12Z",
       "scope_published_at": "2026-09-23T17:38:04.230Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -9906,7 +9906,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:30Z",
+      "scope_captured_at": "2026-12-09T21:27:16Z",
       "scope_published_at": "2026-11-13T23:31:35.229Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10049,7 +10049,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:34Z",
+      "scope_captured_at": "2026-12-09T21:27:20Z",
       "scope_published_at": "2026-08-19T23:47:50.206Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10186,7 +10186,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:54Z",
+      "scope_captured_at": "2026-12-09T21:27:40Z",
       "scope_published_at": "2026-09-21T04:17:45.595Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10324,7 +10324,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:22Z",
+      "scope_captured_at": "2026-12-09T21:28:08Z",
       "scope_published_at": "2026-06-11T00:39:44.948Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10442,7 +10442,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:34Z",
+      "scope_captured_at": "2026-12-09T21:28:20Z",
       "scope_published_at": "2026-03-25T11:18:52.328Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10513,7 +10513,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:38Z",
+      "scope_captured_at": "2026-12-09T21:34:24Z",
       "scope_published_at": "2026-11-26T15:32:39.075Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10566,7 +10566,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:58Z",
+      "scope_captured_at": "2026-12-09T21:45:44Z",
       "scope_published_at": "2026-11-26T15:36:12.151Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10625,7 +10625,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:42Z",
+      "scope_captured_at": "2026-12-09T21:28:28Z",
       "scope_published_at": "2026-03-25T14:59:06.412Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10714,7 +10714,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:46Z",
+      "scope_captured_at": "2026-12-09T21:28:32Z",
       "scope_published_at": "2026-05-14T05:36:54.518Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10876,7 +10876,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:54Z",
+      "scope_captured_at": "2026-12-09T21:28:40Z",
       "scope_published_at": "2026-08-20T22:49:55.583Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -10953,7 +10953,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:58Z",
+      "scope_captured_at": "2026-12-09T21:28:44Z",
       "scope_published_at": "2025-04-22T12:00:31.213Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -11066,7 +11066,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:06Z",
+      "scope_captured_at": "2026-12-09T21:28:52Z",
       "scope_published_at": "2026-08-26T12:28:52.496Z",
       "scope_group_count": 9,
       "capture_error": null,
@@ -11413,7 +11413,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:18Z",
+      "scope_captured_at": "2026-12-09T21:29:04Z",
       "scope_published_at": "2026-04-20T21:12:50.730Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -11569,7 +11569,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:38Z",
+      "scope_captured_at": "2026-12-09T21:29:24Z",
       "scope_published_at": "2026-12-01T22:45:17.664Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -11622,7 +11622,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:36Z",
+      "scope_captured_at": "2026-12-09T22:04:20Z",
       "scope_published_at": "2026-10-01T17:24:06.479Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -11669,7 +11669,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:02Z",
+      "scope_captured_at": "2026-12-09T21:29:48Z",
       "scope_published_at": "2026-09-23T14:00:10.673Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -11716,7 +11716,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:58Z",
+      "scope_captured_at": "2026-12-09T21:29:44Z",
       "scope_published_at": "2026-02-12T13:49:31.665Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -11775,7 +11775,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:06Z",
+      "scope_captured_at": "2026-12-09T21:29:52Z",
       "scope_published_at": "2026-10-29T15:36:17.396Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -11835,7 +11835,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:10Z",
+      "scope_captured_at": "2026-12-09T21:29:56Z",
       "scope_published_at": "2026-11-06T17:55:12.957Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -11955,7 +11955,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:14Z",
+      "scope_captured_at": "2026-12-09T21:30:00Z",
       "scope_published_at": "2026-09-09T03:58:28.681Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -12039,7 +12039,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:52Z",
+      "scope_captured_at": "2026-12-09T21:30:38Z",
       "scope_published_at": "2026-08-26T14:31:25.204Z",
       "scope_group_count": 6,
       "capture_error": null,
@@ -12165,7 +12165,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:01Z",
+      "scope_captured_at": "2026-12-09T21:30:46Z",
       "scope_published_at": "2026-10-30T16:52:27.062Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -12315,7 +12315,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:04Z",
+      "scope_captured_at": "2026-12-09T21:30:50Z",
       "scope_published_at": "2026-02-05T15:30:17.011Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -12386,7 +12386,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:08Z",
+      "scope_captured_at": "2026-12-09T21:30:54Z",
       "scope_published_at": "2026-07-20T19:38:13.790Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -12439,7 +12439,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:30Z",
+      "scope_captured_at": "2026-12-09T21:31:16Z",
       "scope_published_at": "2026-09-23T17:34:47.418Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -12522,7 +12522,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:38Z",
+      "scope_captured_at": "2026-12-09T21:31:24Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -12619,7 +12619,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:42Z",
+      "scope_captured_at": "2026-12-09T21:31:28Z",
       "scope_published_at": "2026-10-14T02:19:23.086Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -12697,14 +12697,14 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:50Z",
-      "scope_published_at": "2026-12-07T18:01:11.085Z",
+      "scope_captured_at": "2026-12-09T21:31:36Z",
+      "scope_published_at": "2026-12-09T21:13:07.583Z",
       "scope_group_count": 5,
       "capture_error": null,
       "scope_source_duplicate_rows": 0,
       "gap_review": null,
       "scope_source_urls": [
-        "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/5d8a1fe5-e043-4eb8-a662-ff8b122cc0e5.json"
+        "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/6200d3f5-e4e5-4804-82e6-bc6f1b629654.json"
       ],
       "in_scope": [
         {
@@ -12871,7 +12871,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:02Z",
+      "scope_captured_at": "2026-12-09T21:31:48Z",
       "scope_published_at": "2026-12-08T15:06:00.728Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -12972,7 +12972,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:18Z",
+      "scope_captured_at": "2026-12-09T21:32:04Z",
       "scope_published_at": "2026-04-10T21:01:59.887Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -13134,7 +13134,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:22Z",
+      "scope_captured_at": "2026-12-09T21:32:08Z",
       "scope_published_at": "2026-03-06T11:41:56.668Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -13350,7 +13350,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:26Z",
+      "scope_captured_at": "2026-12-09T21:32:12Z",
       "scope_published_at": "2026-10-15T00:14:55.764Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -13482,7 +13482,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:30Z",
+      "scope_captured_at": "2026-12-09T21:32:16Z",
       "scope_published_at": "2026-11-19T16:22:40.447Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -13547,7 +13547,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:34Z",
+      "scope_captured_at": "2026-12-09T21:32:20Z",
       "scope_published_at": "2026-11-16T15:56:00.223Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -13690,7 +13690,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:58Z",
+      "scope_captured_at": "2026-12-09T21:47:44Z",
       "scope_published_at": "2025-12-23T20:06:15.104Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -13761,7 +13761,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:38Z",
+      "scope_captured_at": "2026-12-09T21:32:24Z",
       "scope_published_at": "2026-06-03T22:09:27.578Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -13808,7 +13808,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:46Z",
+      "scope_captured_at": "2026-12-09T21:32:32Z",
       "scope_published_at": "2026-03-12T09:57:02.002Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -13921,7 +13921,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:50Z",
+      "scope_captured_at": "2026-12-09T21:32:36Z",
       "scope_published_at": "2026-12-03T21:30:07.381Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -14131,7 +14131,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:58Z",
+      "scope_captured_at": "2026-12-09T21:32:44Z",
       "scope_published_at": "2026-10-29T14:31:06.923Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -14341,7 +14341,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:02Z",
+      "scope_captured_at": "2026-12-09T21:32:48Z",
       "scope_published_at": "2026-03-27T10:35:08.089Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -14436,7 +14436,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:06Z",
+      "scope_captured_at": "2026-12-09T21:32:52Z",
       "scope_published_at": "2026-06-11T00:40:02.442Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -14483,7 +14483,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:44Z",
+      "scope_captured_at": "2026-12-09T22:04:28Z",
       "scope_published_at": "2026-06-18T05:17:46.896Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -14548,7 +14548,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:14Z",
+      "scope_captured_at": "2026-12-09T21:33:00Z",
       "scope_published_at": "2026-09-29T05:50:01.933Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -14620,7 +14620,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:18Z",
+      "scope_captured_at": "2026-12-09T21:33:04Z",
       "scope_published_at": "2026-08-24T12:49:47.136Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -14842,7 +14842,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:22Z",
+      "scope_captured_at": "2026-12-09T21:33:08Z",
       "scope_published_at": "2026-11-11T07:30:41.953Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -15028,7 +15028,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:26Z",
+      "scope_captured_at": "2026-12-09T21:33:12Z",
       "scope_published_at": "2026-09-09T01:30:05.802Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -15093,7 +15093,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:30Z",
+      "scope_captured_at": "2026-12-09T21:33:16Z",
       "scope_published_at": "2026-12-08T09:00:07.573Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -15158,7 +15158,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:34Z",
+      "scope_captured_at": "2026-12-09T21:33:20Z",
       "scope_published_at": "2026-05-19T01:37:38.093Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -15386,7 +15386,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:54Z",
+      "scope_captured_at": "2026-12-09T21:33:40Z",
       "scope_published_at": "2026-10-20T19:26:27.330Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -15733,7 +15733,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:02Z",
+      "scope_captured_at": "2026-12-09T21:33:48Z",
       "scope_published_at": "2025-09-26T22:38:27.277Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -15973,7 +15973,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:10Z",
+      "scope_captured_at": "2026-12-09T21:33:56Z",
       "scope_published_at": "2025-11-20T13:51:18.385Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -16093,7 +16093,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:18Z",
+      "scope_captured_at": "2026-12-09T21:34:04Z",
       "scope_published_at": "2026-03-11T12:13:59.447Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -16507,7 +16507,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:30Z",
+      "scope_captured_at": "2026-12-09T21:34:16Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -16658,7 +16658,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:50Z",
+      "scope_captured_at": "2026-12-09T21:34:36Z",
       "scope_published_at": "2026-11-30T03:44:24.292Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -16730,7 +16730,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:54Z",
+      "scope_captured_at": "2026-12-09T21:34:40Z",
       "scope_published_at": "2026-11-30T03:47:52.212Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -16862,7 +16862,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:58Z",
+      "scope_captured_at": "2026-12-09T21:34:44Z",
       "scope_published_at": "2026-01-29T15:13:16.289Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -17060,7 +17060,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:02Z",
+      "scope_captured_at": "2026-12-09T21:34:48Z",
       "scope_published_at": "2026-10-12T03:26:07.459Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -17240,7 +17240,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:06Z",
+      "scope_captured_at": "2026-12-09T21:34:52Z",
       "scope_published_at": "2026-09-09T08:47:33.296Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -17293,7 +17293,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:22Z",
+      "scope_captured_at": "2026-12-09T21:35:08Z",
       "scope_published_at": "2026-09-22T21:12:08.291Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -17467,7 +17467,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:30Z",
+      "scope_captured_at": "2026-12-09T21:35:16Z",
       "scope_published_at": "2026-10-28T11:30:01.968Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -17550,7 +17550,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:42Z",
+      "scope_captured_at": "2026-12-09T21:35:28Z",
       "scope_published_at": "2026-10-13T13:57:15.480Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -17663,7 +17663,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:50Z",
+      "scope_captured_at": "2026-12-09T21:35:36Z",
       "scope_published_at": "2026-12-08T06:02:09.713Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -17950,7 +17950,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:32Z",
+      "scope_captured_at": "2026-12-09T21:51:18Z",
       "scope_published_at": "2026-11-19T09:28:16.691Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -18028,7 +18028,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:38Z",
+      "scope_captured_at": "2026-12-09T21:35:24Z",
       "scope_published_at": "2026-11-19T09:28:59.451Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -18154,7 +18154,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:54Z",
+      "scope_captured_at": "2026-12-09T21:35:40Z",
       "scope_published_at": "2026-12-08T05:57:49.510Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -18303,7 +18303,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:08Z",
+      "scope_captured_at": "2026-12-09T21:23:54Z",
       "scope_published_at": "2026-11-19T09:42:38.264Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -18375,7 +18375,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:58Z",
+      "scope_captured_at": "2026-12-09T21:35:44Z",
       "scope_published_at": "2026-08-13T04:38:05.097Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -18446,7 +18446,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:10Z",
+      "scope_captured_at": "2026-12-09T21:35:56Z",
       "scope_published_at": "2026-06-24T04:49:56.769Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -18517,7 +18517,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:18Z",
+      "scope_captured_at": "2026-12-09T21:36:04Z",
       "scope_published_at": "2026-10-27T14:07:35.967Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -18684,7 +18684,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:22Z",
+      "scope_captured_at": "2026-12-09T21:36:08Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -18735,7 +18735,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:26Z",
+      "scope_captured_at": "2026-12-09T21:36:12Z",
       "scope_published_at": "2026-11-26T10:46:21.399Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -18921,7 +18921,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:42Z",
+      "scope_captured_at": "2026-12-09T21:36:28Z",
       "scope_published_at": "2026-10-01T06:06:54.923Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -18981,7 +18981,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:46Z",
+      "scope_captured_at": "2026-12-09T21:36:32Z",
       "scope_published_at": "2026-09-07T14:34:23.190Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -19064,7 +19064,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:50Z",
+      "scope_captured_at": "2026-12-09T21:36:36Z",
       "scope_published_at": "2026-04-23T07:08:29.356Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -19196,7 +19196,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:58Z",
+      "scope_captured_at": "2026-12-09T21:36:44Z",
       "scope_published_at": "2026-08-13T04:42:16.453Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -19327,7 +19327,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:06Z",
+      "scope_captured_at": "2026-12-09T21:36:52Z",
       "scope_published_at": "2026-09-01T22:14:37.600Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -19656,7 +19656,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:10Z",
+      "scope_captured_at": "2026-12-09T21:36:56Z",
       "scope_published_at": "2026-11-12T01:42:03.915Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -19794,7 +19794,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:14Z",
+      "scope_captured_at": "2026-12-09T21:37:00Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -19900,7 +19900,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:18Z",
+      "scope_captured_at": "2026-12-09T21:37:04Z",
       "scope_published_at": "2025-04-24T16:07:03.936Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -19954,7 +19954,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:26Z",
+      "scope_captured_at": "2026-12-09T21:37:12Z",
       "scope_published_at": "2026-08-19T23:36:43.857Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -20061,33 +20061,45 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:30Z",
-      "scope_published_at": "2025-09-24T19:40:03.554Z",
-      "scope_group_count": 3,
+      "scope_captured_at": "2026-12-09T21:37:16Z",
+      "scope_published_at": "2026-12-09T17:26:04.505Z",
+      "scope_group_count": 4,
       "capture_error": null,
       "scope_source_duplicate_rows": 0,
       "gap_review": null,
       "scope_source_urls": [
-        "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/51bde1a9-f3e2-44b2-ba5b-55af984be7f2.json"
+        "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/040aa6f8-1c31-4421-bf7d-798b13a2bc72.json"
       ],
       "in_scope": [
         {
           "name": "com.myfitnesspal.android",
           "asset_type": "android",
           "location": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
-          "group": "Mobile application (High priority targets)"
+          "group": "Mobile applications"
         },
         {
           "name": "iOS App",
           "asset_type": "ios",
           "location": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
-          "group": "Mobile application (High priority targets)"
+          "group": "Mobile applications"
+        },
+        {
+          "name": "Blog",
+          "asset_type": "website",
+          "location": "https://blog.myfitnesspal.com",
+          "group": "Non-Hosted Web Applications"
+        },
+        {
+          "name": "News",
+          "asset_type": "website",
+          "location": "https://news.myfitnesspal.com",
+          "group": "Non-Hosted Web Applications"
         },
         {
           "name": "*.myfitnesspal.com",
           "asset_type": "website",
           "location": null,
-          "group": "In Scope Targets (Regular)"
+          "group": "MyFitnessPal Hosts, Website & APIs"
         }
       ],
       "out_of_scope": [
@@ -20095,13 +20107,13 @@
           "name": "community.myfitnesspal.com",
           "asset_type": "website",
           "location": "https://community.myfitnesspal.com",
-          "group": "Out of Scope"
+          "group": "Out of Scope (DO NOT TEST THESE TARGETS)"
         },
         {
           "name": "community-stage.myfitnesspal.com",
           "asset_type": "website",
           "location": "https://community-stage.myfitnesspal.com",
-          "group": "Out of Scope"
+          "group": "Out of Scope (DO NOT TEST THESE TARGETS)"
         }
       ],
       "policy_review_state": "scope_table_only",
@@ -20133,7 +20145,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:46Z",
+      "scope_captured_at": "2026-12-09T21:37:32Z",
       "scope_published_at": "2026-04-30T16:37:58.170Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -20187,7 +20199,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:50Z",
+      "scope_captured_at": "2026-12-09T21:37:36Z",
       "scope_published_at": "2026-08-27T02:23:12.613Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -20234,7 +20246,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:56Z",
+      "scope_captured_at": "2026-12-09T21:37:42Z",
       "scope_published_at": "2026-10-05T09:08:19.618Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -20287,7 +20299,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:00Z",
+      "scope_captured_at": "2026-12-09T21:37:46Z",
       "scope_published_at": "2025-12-24T14:31:19.232Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -20430,7 +20442,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:28Z",
+      "scope_captured_at": "2026-12-09T21:51:14Z",
       "scope_published_at": "2026-12-02T16:49:03.963Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -20597,7 +20609,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:08Z",
+      "scope_captured_at": "2026-12-09T21:37:54Z",
       "scope_published_at": "2026-10-15T15:38:41.617Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -20819,7 +20831,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:32Z",
+      "scope_captured_at": "2026-12-09T21:38:18Z",
       "scope_published_at": "2026-12-03T18:33:52.174Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -21065,7 +21077,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:52Z",
+      "scope_captured_at": "2026-12-09T21:38:38Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -21225,7 +21237,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:00Z",
+      "scope_captured_at": "2026-12-09T21:38:46Z",
       "scope_published_at": "2026-12-04T05:39:43.734Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -21375,7 +21387,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:56Z",
+      "scope_captured_at": "2026-12-09T21:38:42Z",
       "scope_published_at": "2025-10-28T02:04:41.378Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -21476,7 +21488,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:12Z",
+      "scope_captured_at": "2026-12-09T21:38:58Z",
       "scope_published_at": "2026-11-21T00:56:52.882Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -21523,7 +21535,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:16Z",
+      "scope_captured_at": "2026-12-09T21:39:02Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -21917,7 +21929,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:24Z",
+      "scope_captured_at": "2026-12-09T21:39:10Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -22203,7 +22215,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:32Z",
+      "scope_captured_at": "2026-12-09T21:39:18Z",
       "scope_published_at": "2026-08-13T03:55:15.625Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -22262,7 +22274,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:36Z",
+      "scope_captured_at": "2026-12-09T21:39:22Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -22421,7 +22433,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:48Z",
+      "scope_captured_at": "2026-12-09T21:39:34Z",
       "scope_published_at": "2026-11-20T20:46:15.977Z",
       "scope_group_count": 11,
       "capture_error": null,
@@ -22534,7 +22546,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:52Z",
+      "scope_captured_at": "2026-12-09T21:39:38Z",
       "scope_published_at": "2026-05-11T10:02:25.561Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -23242,7 +23254,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:00Z",
+      "scope_captured_at": "2026-12-09T21:39:46Z",
       "scope_published_at": "2026-04-07T21:21:19.663Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -23326,7 +23338,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:04Z",
+      "scope_captured_at": "2026-12-09T21:39:50Z",
       "scope_published_at": "2026-09-30T19:31:29.243Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -23464,7 +23476,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:08Z",
+      "scope_captured_at": "2026-12-09T21:39:54Z",
       "scope_published_at": "2026-11-12T03:47:12.712Z",
       "scope_group_count": 7,
       "capture_error": null,
@@ -24910,7 +24922,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:16Z",
+      "scope_captured_at": "2026-12-09T21:40:02Z",
       "scope_published_at": "2026-07-08T21:07:20.275Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25095,7 +25107,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:28Z",
+      "scope_captured_at": "2026-12-09T21:40:14Z",
       "scope_published_at": "2026-08-10T08:13:09.092Z",
       "scope_group_count": 10,
       "capture_error": null,
@@ -25377,7 +25389,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:32Z",
+      "scope_captured_at": "2026-12-09T21:40:18Z",
       "scope_published_at": "2026-03-31T15:59:29.712Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -25449,7 +25461,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:40Z",
+      "scope_captured_at": "2026-12-09T21:40:26Z",
       "scope_published_at": "2026-08-19T23:41:24.254Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25514,7 +25526,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:08Z",
+      "scope_captured_at": "2026-12-09T21:40:54Z",
       "scope_published_at": "2026-01-28T02:35:02.851Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25561,7 +25573,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:28Z",
+      "scope_captured_at": "2026-12-09T21:41:14Z",
       "scope_published_at": "2026-09-09T04:06:43.452Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25608,7 +25620,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:36Z",
+      "scope_captured_at": "2026-12-09T21:41:22Z",
       "scope_published_at": "2025-11-04T14:51:44.478Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25727,7 +25739,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:40Z",
+      "scope_captured_at": "2026-12-09T21:41:26Z",
       "scope_published_at": "2024-12-13T17:28:32.921Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25774,7 +25786,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:44Z",
+      "scope_captured_at": "2026-12-09T21:41:30Z",
       "scope_published_at": "2026-11-12T16:09:24.588Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -25845,7 +25857,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:52Z",
+      "scope_captured_at": "2026-12-09T21:41:38Z",
       "scope_published_at": "2025-10-30T22:52:33.905Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -26183,7 +26195,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:12Z",
+      "scope_captured_at": "2026-12-09T21:41:58Z",
       "scope_published_at": "2026-09-23T17:32:36.696Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26284,7 +26296,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:16Z",
+      "scope_captured_at": "2026-12-09T21:42:02Z",
       "scope_published_at": "2026-11-04T05:07:05.219Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26361,7 +26373,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:32Z",
+      "scope_captured_at": "2026-12-09T21:42:18Z",
       "scope_published_at": "2026-03-12T14:53:12.123Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26408,7 +26420,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:36Z",
+      "scope_captured_at": "2026-12-09T21:42:22Z",
       "scope_published_at": "2024-09-03T13:51:53.678Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -26509,7 +26521,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:44Z",
+      "scope_captured_at": "2026-12-09T21:42:30Z",
       "scope_published_at": "2026-04-28T20:50:51.109Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26610,7 +26622,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:48Z",
+      "scope_captured_at": "2026-12-09T21:42:34Z",
       "scope_published_at": "2026-05-06T18:18:23.011Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26663,7 +26675,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:56Z",
+      "scope_captured_at": "2026-12-09T21:42:42Z",
       "scope_published_at": "2025-10-13T20:28:10.156Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -26747,7 +26759,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:04Z",
+      "scope_captured_at": "2026-12-09T21:42:50Z",
       "scope_published_at": "2026-08-19T23:53:13.846Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26812,7 +26824,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:08Z",
+      "scope_captured_at": "2026-12-09T21:42:54Z",
       "scope_published_at": "2026-09-10T16:09:46.393Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -26884,7 +26896,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:16Z",
+      "scope_captured_at": "2026-12-09T21:43:02Z",
       "scope_published_at": "2026-10-23T17:21:20.036Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -26931,7 +26943,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:20Z",
+      "scope_captured_at": "2026-12-09T21:43:06Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -27163,7 +27175,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:24Z",
+      "scope_captured_at": "2026-12-09T21:43:10Z",
       "scope_published_at": "2026-07-27T00:27:49.052Z",
       "scope_group_count": 17,
       "capture_error": null,
@@ -28274,7 +28286,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:28Z",
+      "scope_captured_at": "2026-12-09T21:43:14Z",
       "scope_published_at": "2026-06-17T06:40:52.877Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -28435,7 +28447,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:37Z",
+      "scope_captured_at": "2026-12-09T21:43:22Z",
       "scope_published_at": "2026-07-30T23:27:10.503Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -28506,7 +28518,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:40Z",
+      "scope_captured_at": "2026-12-09T21:43:26Z",
       "scope_published_at": "2026-05-06T18:17:11.517Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -28595,7 +28607,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:44Z",
+      "scope_captured_at": "2026-12-09T21:43:30Z",
       "scope_published_at": "2026-06-03T22:08:57.737Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -28678,7 +28690,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:48Z",
+      "scope_captured_at": "2026-12-09T21:43:34Z",
       "scope_published_at": "2026-11-30T15:29:05.411Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -28786,7 +28798,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:52Z",
+      "scope_captured_at": "2026-12-09T21:43:38Z",
       "scope_published_at": "2026-11-04T15:45:40.510Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -29020,7 +29032,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:00Z",
+      "scope_captured_at": "2026-12-09T21:43:46Z",
       "scope_published_at": "2026-09-23T17:36:45.963Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29085,7 +29097,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:22Z",
+      "scope_captured_at": "2026-12-09T21:44:08Z",
       "scope_published_at": "2026-07-08T20:34:19.683Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29174,7 +29186,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:26Z",
+      "scope_captured_at": "2026-12-09T21:44:12Z",
       "scope_published_at": "2026-11-27T10:06:36.965Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29275,7 +29287,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:40Z",
+      "scope_captured_at": "2026-12-09T21:39:26Z",
       "scope_published_at": "2026-08-07T18:31:30.219Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -29347,7 +29359,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:38Z",
+      "scope_captured_at": "2026-12-09T21:44:24Z",
       "scope_published_at": "2026-07-06T08:44:07.947Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29538,7 +29550,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:42Z",
+      "scope_captured_at": "2026-12-09T21:44:28Z",
       "scope_published_at": "2026-12-06T11:27:57.785Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29597,7 +29609,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:26Z",
+      "scope_captured_at": "2026-12-09T21:30:12Z",
       "scope_published_at": "2026-11-09T16:53:42.469Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29656,7 +29668,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:58Z",
+      "scope_captured_at": "2026-12-09T21:44:44Z",
       "scope_published_at": "2026-04-08T18:24:52.236Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -29709,7 +29721,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:02Z",
+      "scope_captured_at": "2026-12-09T21:44:49Z",
       "scope_published_at": "2026-09-08T23:49:18.446Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -29955,7 +29967,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:18Z",
+      "scope_captured_at": "2026-12-09T21:45:04Z",
       "scope_published_at": "2026-09-03T00:38:29.583Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -30008,7 +30020,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:26Z",
+      "scope_captured_at": "2026-12-09T21:45:12Z",
       "scope_published_at": "2026-11-16T14:46:18.816Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -30236,7 +30248,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:34Z",
+      "scope_captured_at": "2026-12-09T21:45:20Z",
       "scope_published_at": "2026-11-02T11:50:41.585Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -30283,7 +30295,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:46Z",
+      "scope_captured_at": "2026-12-09T21:45:32Z",
       "scope_published_at": "2026-01-07T12:03:08.954Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -30367,7 +30379,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:42Z",
+      "scope_captured_at": "2026-12-09T21:45:28Z",
       "scope_published_at": "2026-01-08T15:31:56.624Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -30457,7 +30469,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:38Z",
+      "scope_captured_at": "2026-12-09T21:45:24Z",
       "scope_published_at": "2026-01-07T12:01:14.122Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -30541,7 +30553,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:54Z",
+      "scope_captured_at": "2026-12-09T21:45:40Z",
       "scope_published_at": "2026-10-30T17:33:34.918Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -30691,7 +30703,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:06Z",
+      "scope_captured_at": "2026-12-09T21:45:52Z",
       "scope_published_at": "2026-11-04T07:00:03.087Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -30738,7 +30750,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:10Z",
+      "scope_captured_at": "2026-12-09T21:45:56Z",
       "scope_published_at": "2026-04-24T06:22:22.654Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -30810,7 +30822,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:14Z",
+      "scope_captured_at": "2026-12-09T21:46:00Z",
       "scope_published_at": "2026-08-13T04:00:34.336Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -30899,7 +30911,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:22Z",
+      "scope_captured_at": "2026-12-09T21:46:08Z",
       "scope_published_at": "2025-12-04T10:00:53.560Z",
       "scope_group_count": 6,
       "capture_error": null,
@@ -31079,7 +31091,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:26Z",
+      "scope_captured_at": "2026-12-09T21:46:12Z",
       "scope_published_at": "2026-12-07T18:52:26.454Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -31150,7 +31162,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:30Z",
+      "scope_captured_at": "2026-12-09T21:46:16Z",
       "scope_published_at": "2026-12-01T17:14:25.620Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -31354,7 +31366,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:34Z",
+      "scope_captured_at": "2026-12-09T21:46:20Z",
       "scope_published_at": "2026-08-31T23:58:39.380Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -31541,7 +31553,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:54Z",
+      "scope_captured_at": "2026-12-09T21:46:40Z",
       "scope_published_at": "2026-07-14T01:10:27.939Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -31600,7 +31612,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:06Z",
+      "scope_captured_at": "2026-12-09T21:46:52Z",
       "scope_published_at": "2026-04-07T21:21:10.467Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -31653,7 +31665,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:14Z",
+      "scope_captured_at": "2026-12-09T21:47:00Z",
       "scope_published_at": "2026-11-24T10:14:34.463Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -31785,7 +31797,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:18Z",
+      "scope_captured_at": "2026-12-09T21:47:04Z",
       "scope_published_at": "2026-10-30T16:45:10.581Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -31929,7 +31941,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:34Z",
+      "scope_captured_at": "2026-12-09T21:47:20Z",
       "scope_published_at": "2026-08-13T03:56:46.720Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -31976,7 +31988,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:38Z",
+      "scope_captured_at": "2026-12-09T21:47:24Z",
       "scope_published_at": "2026-11-19T23:12:02.696Z",
       "scope_group_count": 7,
       "capture_error": null,
@@ -32528,7 +32540,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:42Z",
+      "scope_captured_at": "2026-12-09T21:47:28Z",
       "scope_published_at": "2025-08-18T07:05:30.607Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -32612,7 +32624,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:02Z",
+      "scope_captured_at": "2026-12-09T21:47:48Z",
       "scope_published_at": "2025-10-30T20:56:26.010Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -32804,7 +32816,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:58Z",
+      "scope_captured_at": "2026-12-09T21:31:44Z",
       "scope_published_at": "2026-10-15T07:17:48.082Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -32977,7 +32989,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:14Z",
+      "scope_captured_at": "2026-12-09T21:48:00Z",
       "scope_published_at": "2026-01-13T21:19:57.046Z",
       "scope_group_count": 5,
       "capture_error": null,
@@ -33337,7 +33349,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:10Z",
+      "scope_captured_at": "2026-12-09T21:47:56Z",
       "scope_published_at": "2026-07-08T11:51:29.717Z",
       "scope_group_count": 6,
       "capture_error": null,
@@ -33645,7 +33657,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:34Z",
+      "scope_captured_at": "2026-12-09T21:48:20Z",
       "scope_published_at": "2026-12-01T03:36:35.815Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -33692,7 +33704,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:42Z",
+      "scope_captured_at": "2026-12-09T21:48:28Z",
       "scope_published_at": "2026-04-07T21:21:13.219Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -33836,7 +33848,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:50Z",
+      "scope_captured_at": "2026-12-09T21:48:36Z",
       "scope_published_at": "2026-03-06T15:17:09.231Z",
       "scope_group_count": 7,
       "capture_error": null,
@@ -34196,7 +34208,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:54Z",
+      "scope_captured_at": "2026-12-09T21:48:40Z",
       "scope_published_at": "2026-08-28T22:24:00.113Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34249,7 +34261,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:05Z",
+      "scope_captured_at": "2026-12-09T21:48:50Z",
       "scope_published_at": "2026-12-03T18:22:29.851Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34302,7 +34314,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:18Z",
+      "scope_captured_at": "2026-12-09T21:49:04Z",
       "scope_published_at": "2025-09-01T13:39:45.892Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34355,7 +34367,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:22Z",
+      "scope_captured_at": "2026-12-09T21:49:08Z",
       "scope_published_at": "2025-07-31T12:32:55.108Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34408,7 +34420,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:14Z",
+      "scope_captured_at": "2026-12-09T21:49:00Z",
       "scope_published_at": "2025-06-30T12:14:33.558Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34473,7 +34485,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:26Z",
+      "scope_captured_at": "2026-12-09T21:49:12Z",
       "scope_published_at": "2025-09-30T12:45:14.709Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -34520,7 +34532,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:38Z",
+      "scope_captured_at": "2026-12-09T21:49:24Z",
       "scope_published_at": "2026-03-30T14:21:26.639Z",
       "scope_group_count": 7,
       "capture_error": null,
@@ -34778,7 +34790,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:34Z",
+      "scope_captured_at": "2026-12-09T21:49:20Z",
       "scope_published_at": "2025-12-01T17:11:34.405Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -34964,7 +34976,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:50Z",
+      "scope_captured_at": "2026-12-09T21:49:36Z",
       "scope_published_at": "2026-09-21T15:46:55.429Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -35017,7 +35029,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:02Z",
+      "scope_captured_at": "2026-12-09T21:49:48Z",
       "scope_published_at": "2026-06-29T09:34:55.969Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -35112,14 +35124,14 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:10Z",
-      "scope_published_at": "2025-07-31T19:48:19.946Z",
-      "scope_group_count": 3,
+      "scope_captured_at": "2026-12-09T21:49:56Z",
+      "scope_published_at": "2026-12-09T15:59:16.929Z",
+      "scope_group_count": 4,
       "capture_error": null,
       "scope_source_duplicate_rows": 0,
       "gap_review": null,
       "scope_source_urls": [
-        "https://bugcrowd.com/engagements/upwork/changelog/15e0c0da-a79e-40b3-8835-2feee7ec99be.json"
+        "https://bugcrowd.com/engagements/upwork/changelog/57710ba3-902b-469c-beaf-2990b8927b09.json"
       ],
       "in_scope": [
         {
@@ -35193,6 +35205,24 @@
           "asset_type": "api",
           "location": null,
           "group": "Non-Circumvention Controls Targets"
+        },
+        {
+          "name": "https://mcp.upwork.com/mcp",
+          "asset_type": "api",
+          "location": "https://mcp.upwork.com/mcp",
+          "group": "Upwork MCP server "
+        },
+        {
+          "name": "https://mcp.upwork.com/register",
+          "asset_type": "api",
+          "location": "https://mcp.upwork.com/register",
+          "group": "Upwork MCP server "
+        },
+        {
+          "name": "https://upwork.com/api/v3/oauth2/token",
+          "asset_type": "api",
+          "location": "https://upwork.com/api/v3/oauth2/token",
+          "group": "Upwork MCP server "
         }
       ],
       "out_of_scope": [
@@ -35310,7 +35340,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:14Z",
+      "scope_captured_at": "2026-12-09T21:50:00Z",
       "scope_published_at": "2026-03-05T20:12:45.742Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -35645,7 +35675,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:52Z",
+      "scope_captured_at": "2026-12-09T21:50:38Z",
       "scope_published_at": "2026-09-10T17:14:21.048Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -35734,7 +35764,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:56Z",
+      "scope_captured_at": "2026-12-09T21:50:42Z",
       "scope_published_at": "2026-05-27T13:33:00.969Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -35841,7 +35871,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:00Z",
+      "scope_captured_at": "2026-12-09T21:50:46Z",
       "scope_published_at": "2026-10-06T09:27:53.187Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -35997,7 +36027,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:04Z",
+      "scope_captured_at": "2026-12-09T21:50:50Z",
       "scope_published_at": "2026-09-23T18:10:19.254Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -36044,7 +36074,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:16Z",
+      "scope_captured_at": "2026-12-09T21:51:02Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -36230,7 +36260,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:24Z",
+      "scope_captured_at": "2026-12-09T21:51:10Z",
       "scope_published_at": "2026-10-15T08:11:51.479Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -36284,7 +36314,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:36Z",
+      "scope_captured_at": "2026-12-09T21:51:22Z",
       "scope_published_at": "2026-09-23T09:47:05.388Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -36331,7 +36361,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:44Z",
+      "scope_captured_at": "2026-12-09T21:51:30Z",
       "scope_published_at": null,
       "scope_group_count": null,
       "capture_error": null,
@@ -36464,7 +36494,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:40Z",
+      "scope_captured_at": "2026-12-09T21:51:26Z",
       "scope_published_at": "2026-09-08T15:09:13.846Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -36649,7 +36679,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:04Z",
+      "scope_captured_at": "2026-12-09T21:51:50Z",
       "scope_published_at": "2026-05-19T09:35:32.812Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -36877,7 +36907,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:12Z",
+      "scope_captured_at": "2026-12-09T21:51:58Z",
       "scope_published_at": "2026-09-24T16:46:53.166Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -37244,7 +37274,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:24Z",
+      "scope_captured_at": "2026-12-09T21:52:10Z",
       "scope_published_at": "2026-09-03T00:30:39.322Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -37291,7 +37321,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:28Z",
+      "scope_captured_at": "2026-12-09T21:52:14Z",
       "scope_published_at": "2026-03-05T21:41:59.525Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -37466,7 +37496,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:48Z",
+      "scope_captured_at": "2026-12-09T22:04:32Z",
       "scope_published_at": "2025-12-12T12:43:30.599Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -39661,7 +39691,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:52Z",
+      "scope_captured_at": "2026-12-09T22:04:36Z",
       "scope_published_at": "2026-07-22T14:37:29.710Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -39768,7 +39798,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:04Z",
+      "scope_captured_at": "2026-12-09T22:04:48Z",
       "scope_published_at": "2025-10-07T11:50:34.097Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -39827,7 +39857,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:36Z",
+      "scope_captured_at": "2026-12-09T22:05:20Z",
       "scope_published_at": "2024-09-18T18:00:24.626Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -40102,7 +40132,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:40Z",
+      "scope_captured_at": "2026-12-09T22:05:24Z",
       "scope_published_at": "2026-08-18T22:09:10.317Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -40149,7 +40179,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:44Z",
+      "scope_captured_at": "2026-12-09T22:05:28Z",
       "scope_published_at": "2026-05-07T05:33:09.091Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -40263,7 +40293,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:04Z",
+      "scope_captured_at": "2026-12-09T22:05:48Z",
       "scope_published_at": "2026-10-15T06:13:38.026Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -40364,7 +40394,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:16Z",
+      "scope_captured_at": "2026-12-09T22:06:00Z",
       "scope_published_at": "2026-04-02T14:25:44.250Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -40501,7 +40531,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:31:24Z",
+      "scope_captured_at": "2026-12-09T22:06:08Z",
       "scope_published_at": "2026-02-19T19:22:30.583Z",
       "scope_group_count": 10,
       "capture_error": null,
@@ -40764,7 +40794,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:46:52Z",
+      "scope_captured_at": "2026-12-09T21:21:38Z",
       "scope_published_at": "2026-07-13T20:36:08.256Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -40835,7 +40865,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:44Z",
+      "scope_captured_at": "2026-12-09T21:40:30Z",
       "scope_published_at": "2026-07-03T20:46:38.341Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -40931,7 +40961,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:46:56Z",
+      "scope_captured_at": "2026-12-09T21:21:42Z",
       "scope_published_at": "2025-10-09T22:33:22.641Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -41003,7 +41033,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:00Z",
+      "scope_captured_at": "2026-12-09T21:21:46Z",
       "scope_published_at": "2026-09-17T04:27:18.324Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -41241,7 +41271,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:44Z",
+      "scope_captured_at": "2026-12-09T21:22:30Z",
       "scope_published_at": "2025-12-11T17:22:35.859Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -41373,7 +41403,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:08Z",
+      "scope_captured_at": "2026-12-09T21:22:54Z",
       "scope_published_at": "2026-11-01T20:06:55.927Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41432,7 +41462,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:20Z",
+      "scope_captured_at": "2026-12-09T21:23:06Z",
       "scope_published_at": "2024-09-03T14:31:15.263Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41491,7 +41521,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:48Z",
+      "scope_captured_at": "2026-12-09T21:23:34Z",
       "scope_published_at": "2026-04-29T02:45:36.711Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41604,7 +41634,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:05Z",
+      "scope_captured_at": "2026-12-09T21:21:50Z",
       "scope_published_at": "2022-09-21T22:09:38.010Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41651,7 +41681,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:48Z",
+      "scope_captured_at": "2026-12-09T21:22:34Z",
       "scope_published_at": "2023-10-04T23:57:48.646Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41704,7 +41734,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:26Z",
+      "scope_captured_at": "2026-12-09T21:50:12Z",
       "scope_published_at": "2024-04-22T23:52:41.119Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41763,7 +41793,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:48:56Z",
+      "scope_captured_at": "2026-12-09T21:23:42Z",
       "scope_published_at": "2026-12-07T09:11:32.609Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -41822,7 +41852,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:28Z",
+      "scope_captured_at": "2026-12-09T21:24:14Z",
       "scope_published_at": "2026-05-07T19:06:30.145Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -42062,7 +42092,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:40Z",
+      "scope_captured_at": "2026-12-09T21:25:26Z",
       "scope_published_at": "2026-10-29T00:05:36.198Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -42302,7 +42332,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:54Z",
+      "scope_captured_at": "2026-12-09T21:24:40Z",
       "scope_published_at": "2023-03-14T18:43:02.620Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -42380,7 +42410,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:30:48Z",
+      "scope_captured_at": "2026-12-09T22:05:32Z",
       "scope_published_at": "2025-03-07T21:27:49.087Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -42452,7 +42482,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:02Z",
+      "scope_captured_at": "2026-12-09T21:24:48Z",
       "scope_published_at": "2024-03-26T16:37:26.166Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -42505,7 +42535,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:06Z",
+      "scope_captured_at": "2026-12-09T21:24:52Z",
       "scope_published_at": "2024-10-09T12:00:00.403Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -42618,7 +42648,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:22Z",
+      "scope_captured_at": "2026-12-09T21:48:08Z",
       "scope_published_at": "2024-11-18T21:32:47.180Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -42689,7 +42719,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:50:16Z",
+      "scope_captured_at": "2026-12-09T21:25:02Z",
       "scope_published_at": "2026-11-23T17:18:39.772Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -42899,7 +42929,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:24Z",
+      "scope_captured_at": "2026-12-09T21:26:10Z",
       "scope_published_at": "2026-11-19T15:06:13.957Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -43364,7 +43394,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:40Z",
+      "scope_captured_at": "2026-12-09T21:26:26Z",
       "scope_published_at": "2026-12-03T02:12:05.498Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -43910,7 +43940,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:58Z",
+      "scope_captured_at": "2026-12-09T21:24:44Z",
       "scope_published_at": "2023-12-22T20:33:01.834Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -43969,7 +43999,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:58Z",
+      "scope_captured_at": "2026-12-09T21:26:44Z",
       "scope_published_at": "2021-08-02T15:08:46.087Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -44022,7 +44052,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:06Z",
+      "scope_captured_at": "2026-12-09T21:27:52Z",
       "scope_published_at": "2024-12-12T17:19:11.551Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -44146,7 +44176,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:46Z",
+      "scope_captured_at": "2026-12-09T21:27:32Z",
       "scope_published_at": "2025-12-19T20:32:33.783Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -44446,7 +44476,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:10Z",
+      "scope_captured_at": "2026-12-09T21:27:56Z",
       "scope_published_at": "2023-10-24T23:10:33.787Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -44511,7 +44541,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:14Z",
+      "scope_captured_at": "2026-12-09T21:28:00Z",
       "scope_published_at": "2026-06-12T15:11:33.457Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -44864,7 +44894,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:38Z",
+      "scope_captured_at": "2026-12-09T21:48:24Z",
       "scope_published_at": "2025-02-24T18:22:56.958Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -45511,7 +45541,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:48Z",
+      "scope_captured_at": "2026-12-09T21:50:34Z",
       "scope_published_at": "2025-07-29T13:46:31.113Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -45600,7 +45630,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:14Z",
+      "scope_captured_at": "2026-12-09T21:27:00Z",
       "scope_published_at": "2026-04-28T12:00:00.093Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -45677,7 +45707,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:18Z",
+      "scope_captured_at": "2026-12-09T21:27:04Z",
       "scope_published_at": "2026-04-24T16:35:36.991Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -45731,7 +45761,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:50Z",
+      "scope_captured_at": "2026-12-09T21:27:36Z",
       "scope_published_at": "2026-12-03T19:38:35.055Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46132,7 +46162,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:03Z",
+      "scope_captured_at": "2026-12-09T21:27:48Z",
       "scope_published_at": "2025-10-14T16:15:16.453Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46251,7 +46281,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:50Z",
+      "scope_captured_at": "2026-12-09T21:28:36Z",
       "scope_published_at": "2025-03-04T11:03:44.530Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -46328,7 +46358,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:53:38Z",
+      "scope_captured_at": "2026-12-09T21:28:24Z",
       "scope_published_at": "2022-04-27T19:38:25.587Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46441,7 +46471,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:22Z",
+      "scope_captured_at": "2026-12-09T21:29:08Z",
       "scope_published_at": "2026-06-23T18:00:00.278Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46488,7 +46518,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:26Z",
+      "scope_captured_at": "2026-12-09T21:29:12Z",
       "scope_published_at": "2021-11-23T22:03:14.744Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46535,7 +46565,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:30Z",
+      "scope_captured_at": "2026-12-09T21:29:16Z",
       "scope_published_at": "2022-03-04T23:17:55.379Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46762,7 +46792,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:34Z",
+      "scope_captured_at": "2026-12-09T21:29:20Z",
       "scope_published_at": "2023-06-01T01:47:39.025Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -46827,7 +46857,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:42Z",
+      "scope_captured_at": "2026-12-09T21:29:28Z",
       "scope_published_at": "2024-05-07T04:58:28.041Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47057,7 +47087,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:32Z",
+      "scope_captured_at": "2026-12-09T21:30:18Z",
       "scope_published_at": "2026-02-04T18:36:10.912Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47182,7 +47212,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:50Z",
+      "scope_captured_at": "2026-12-09T21:29:36Z",
       "scope_published_at": "2026-11-09T21:32:31.075Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47253,7 +47283,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:22Z",
+      "scope_captured_at": "2026-12-09T21:30:08Z",
       "scope_published_at": "2026-02-16T02:22:54.213Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47342,7 +47372,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:40Z",
+      "scope_captured_at": "2026-12-09T21:30:26Z",
       "scope_published_at": "2025-07-24T14:34:40.574Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47540,7 +47570,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:48Z",
+      "scope_captured_at": "2026-12-09T21:30:34Z",
       "scope_published_at": "2026-09-03T17:16:18.010Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47587,7 +47617,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:29:40Z",
+      "scope_captured_at": "2026-12-09T22:04:24Z",
       "scope_published_at": "2026-06-30T18:59:38.197Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -47646,7 +47676,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:56Z",
+      "scope_captured_at": "2026-12-09T21:30:42Z",
       "scope_published_at": "2026-08-05T20:16:25.830Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -47826,7 +47856,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:14Z",
+      "scope_captured_at": "2026-12-09T21:31:00Z",
       "scope_published_at": "2025-12-23T19:53:29.799Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -47909,7 +47939,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:18Z",
+      "scope_captured_at": "2026-12-09T21:31:04Z",
       "scope_published_at": "2026-06-23T18:10:55.966Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -47993,7 +48023,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:22Z",
+      "scope_captured_at": "2026-12-09T21:31:08Z",
       "scope_published_at": "2020-02-13T00:33:03.013Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -48065,7 +48095,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:26Z",
+      "scope_captured_at": "2026-12-09T21:31:12Z",
       "scope_published_at": "2026-09-02T16:37:30.957Z",
       "scope_group_count": 9,
       "capture_error": null,
@@ -48263,7 +48293,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:34Z",
+      "scope_captured_at": "2026-12-09T21:31:20Z",
       "scope_published_at": "2026-10-29T16:37:03.176Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -48413,7 +48443,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:54Z",
+      "scope_captured_at": "2026-12-09T21:31:40Z",
       "scope_published_at": "2025-10-15T15:10:51.467Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -48467,7 +48497,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:14Z",
+      "scope_captured_at": "2026-12-09T21:32:00Z",
       "scope_published_at": "2026-05-08T13:51:53.897Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -48670,7 +48700,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:10Z",
+      "scope_captured_at": "2026-12-09T21:31:56Z",
       "scope_published_at": "2026-11-26T18:56:21.066Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -48729,7 +48759,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:42Z",
+      "scope_captured_at": "2026-12-09T21:32:28Z",
       "scope_published_at": "2026-11-24T03:41:08.345Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -48963,7 +48993,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:06Z",
+      "scope_captured_at": "2026-12-09T21:31:52Z",
       "scope_published_at": "2022-12-13T23:54:37.280Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49010,7 +49040,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:57:54Z",
+      "scope_captured_at": "2026-12-09T21:32:40Z",
       "scope_published_at": "2025-11-04T16:02:56.597Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49063,7 +49093,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:10Z",
+      "scope_captured_at": "2026-12-09T21:32:56Z",
       "scope_published_at": "2026-12-02T16:17:29.123Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49134,7 +49164,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:38Z",
+      "scope_captured_at": "2026-12-09T21:33:24Z",
       "scope_published_at": "2026-02-11T01:53:35.094Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49199,7 +49229,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:42Z",
+      "scope_captured_at": "2026-12-09T21:33:28Z",
       "scope_published_at": "2026-02-05T18:00:00.524Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49264,7 +49294,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:46Z",
+      "scope_captured_at": "2026-12-09T21:33:32Z",
       "scope_published_at": "2026-07-21T18:00:02.787Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -49336,7 +49366,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:58:58Z",
+      "scope_captured_at": "2026-12-09T21:33:44Z",
       "scope_published_at": "2026-09-16T05:58:32.674Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -49413,7 +49443,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:14Z",
+      "scope_captured_at": "2026-12-09T21:34:00Z",
       "scope_published_at": "2025-04-29T12:56:25.078Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49592,7 +49622,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:34Z",
+      "scope_captured_at": "2026-12-09T21:34:20Z",
       "scope_published_at": "2026-06-16T20:13:01.125Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49639,7 +49669,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:42Z",
+      "scope_captured_at": "2026-12-09T21:34:28Z",
       "scope_published_at": "2025-07-01T15:48:48.768Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49704,7 +49734,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:46Z",
+      "scope_captured_at": "2026-12-09T21:34:32Z",
       "scope_published_at": "2020-04-08T19:15:03.690Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49781,7 +49811,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:14Z",
+      "scope_captured_at": "2026-12-09T21:35:00Z",
       "scope_published_at": "2026-11-02T17:53:22.124Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -49858,7 +49888,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:18Z",
+      "scope_captured_at": "2026-12-09T21:35:04Z",
       "scope_published_at": "2026-01-20T01:28:44.767Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -49912,7 +49942,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:26Z",
+      "scope_captured_at": "2026-12-09T21:35:12Z",
       "scope_published_at": "2026-11-04T21:14:59.266Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -50044,7 +50074,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:34Z",
+      "scope_captured_at": "2026-12-09T21:35:20Z",
       "scope_published_at": "2026-11-12T12:50:44.521Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -50241,7 +50271,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:06Z",
+      "scope_captured_at": "2026-12-09T21:35:52Z",
       "scope_published_at": "2025-06-12T17:47:29.262Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -50307,7 +50337,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:34Z",
+      "scope_captured_at": "2026-12-09T21:36:20Z",
       "scope_published_at": "2026-10-26T11:53:56.954Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -50360,7 +50390,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:38Z",
+      "scope_captured_at": "2026-12-09T21:36:24Z",
       "scope_published_at": "2026-05-26T21:11:15.525Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -50834,7 +50864,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:30Z",
+      "scope_captured_at": "2026-12-09T21:36:16Z",
       "scope_published_at": "2021-09-03T04:13:10.427Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -50887,7 +50917,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:54Z",
+      "scope_captured_at": "2026-12-09T21:36:40Z",
       "scope_published_at": "2024-03-20T17:45:39.008Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51096,7 +51126,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:02Z",
+      "scope_captured_at": "2026-12-09T21:36:48Z",
       "scope_published_at": "2026-01-20T00:39:37.422Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -51167,7 +51197,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:38Z",
+      "scope_captured_at": "2026-12-09T21:37:24Z",
       "scope_published_at": "2025-03-18T07:20:03.887Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51304,7 +51334,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:34Z",
+      "scope_captured_at": "2026-12-09T21:37:22Z",
       "scope_published_at": "2026-05-01T20:24:52.269Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51416,7 +51446,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:16Z",
+      "scope_captured_at": "2026-12-09T21:38:02Z",
       "scope_published_at": "2026-09-11T14:25:57.929Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51493,7 +51523,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:20Z",
+      "scope_captured_at": "2026-12-09T21:38:06Z",
       "scope_published_at": "2024-04-11T21:15:05.249Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51540,7 +51570,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:28Z",
+      "scope_captured_at": "2026-12-09T21:38:14Z",
       "scope_published_at": "2021-07-28T16:25:07.605Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51587,7 +51617,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:40Z",
+      "scope_captured_at": "2026-12-09T21:38:26Z",
       "scope_published_at": "2024-04-30T12:43:34.757Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51652,7 +51682,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:44Z",
+      "scope_captured_at": "2026-12-09T21:38:30Z",
       "scope_published_at": "2023-08-17T01:56:17.115Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -51723,7 +51753,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:48Z",
+      "scope_captured_at": "2026-12-09T21:38:34Z",
       "scope_published_at": "2022-09-22T16:52:25.712Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -51770,7 +51800,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:04Z",
+      "scope_captured_at": "2026-12-09T21:37:50Z",
       "scope_published_at": "2026-07-16T13:26:22.714Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -51824,7 +51854,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:24Z",
+      "scope_captured_at": "2026-12-09T21:38:10Z",
       "scope_published_at": "2026-08-18T06:37:14.334Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -52136,7 +52166,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:03:36Z",
+      "scope_captured_at": "2026-12-09T21:38:22Z",
       "scope_published_at": "2024-10-14T15:20:48.299Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -52321,7 +52351,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:28Z",
+      "scope_captured_at": "2026-12-09T21:39:14Z",
       "scope_published_at": "2022-09-20T13:09:27.292Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -52422,7 +52452,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:36Z",
+      "scope_captured_at": "2026-12-09T21:40:22Z",
       "scope_published_at": "2025-01-21T18:18:46.081Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -52476,7 +52506,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:08Z",
+      "scope_captured_at": "2026-12-09T21:38:54Z",
       "scope_published_at": "2025-08-14T18:00:00.095Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -52547,7 +52577,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:20Z",
+      "scope_captured_at": "2026-12-09T21:39:06Z",
       "scope_published_at": "2025-12-11T23:14:20.627Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -52630,7 +52660,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:12Z",
+      "scope_captured_at": "2026-12-09T21:39:58Z",
       "scope_published_at": "2023-02-28T01:49:57.651Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -52918,7 +52948,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:52Z",
+      "scope_captured_at": "2026-12-09T21:40:38Z",
       "scope_published_at": "2025-01-22T18:02:14.769Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -52965,7 +52995,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:56Z",
+      "scope_captured_at": "2026-12-09T21:40:42Z",
       "scope_published_at": "2025-01-22T18:01:52.606Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53018,7 +53048,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:00Z",
+      "scope_captured_at": "2026-12-09T21:40:46Z",
       "scope_published_at": "2025-01-22T18:02:03.374Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53065,7 +53095,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:05:48Z",
+      "scope_captured_at": "2026-12-09T21:40:34Z",
       "scope_published_at": "2026-02-10T18:20:13.681Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -53143,7 +53173,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:12Z",
+      "scope_captured_at": "2026-12-09T21:40:58Z",
       "scope_published_at": "2023-10-23T12:55:00.663Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53208,7 +53238,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:24Z",
+      "scope_captured_at": "2026-12-09T21:41:10Z",
       "scope_published_at": "2026-10-06T10:22:09.729Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -53418,7 +53448,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:32Z",
+      "scope_captured_at": "2026-12-09T21:41:18Z",
       "scope_published_at": "2024-05-28T19:11:11.525Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53465,7 +53495,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:56Z",
+      "scope_captured_at": "2026-12-09T21:41:42Z",
       "scope_published_at": "2025-05-07T16:57:55.234Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -53555,7 +53585,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:08Z",
+      "scope_captured_at": "2026-12-09T21:41:54Z",
       "scope_published_at": "2024-09-18T23:34:07.257Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53602,7 +53632,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:04Z",
+      "scope_captured_at": "2026-12-09T21:41:50Z",
       "scope_published_at": "2025-09-10T19:05:46.281Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53667,7 +53697,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:40Z",
+      "scope_captured_at": "2026-12-09T21:42:26Z",
       "scope_published_at": "2022-03-09T17:56:14.593Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53732,7 +53762,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:16Z",
+      "scope_captured_at": "2026-12-09T21:41:02Z",
       "scope_published_at": "2021-07-28T21:08:20.309Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53779,7 +53809,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:38Z",
+      "scope_captured_at": "2026-12-09T21:24:24Z",
       "scope_published_at": "2026-06-26T12:58:37.779Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53850,7 +53880,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:32Z",
+      "scope_captured_at": "2026-12-09T21:26:18Z",
       "scope_published_at": "2025-04-09T22:09:47.965Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53897,7 +53927,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:36Z",
+      "scope_captured_at": "2026-12-09T21:26:22Z",
       "scope_published_at": "2024-09-16T18:03:48.045Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -53962,7 +53992,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:02Z",
+      "scope_captured_at": "2026-12-09T21:26:48Z",
       "scope_published_at": "2025-04-09T22:14:13.097Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54045,7 +54075,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:38Z",
+      "scope_captured_at": "2026-12-09T21:27:24Z",
       "scope_published_at": "2026-06-24T15:29:59.471Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54188,7 +54218,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:18Z",
+      "scope_captured_at": "2026-12-09T21:30:04Z",
       "scope_published_at": "2025-04-09T22:00:48.234Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54235,7 +54265,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:00:10Z",
+      "scope_captured_at": "2026-12-09T21:34:56Z",
       "scope_published_at": "2025-04-09T22:11:36.005Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54288,7 +54318,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:02Z",
+      "scope_captured_at": "2026-12-09T21:35:48Z",
       "scope_published_at": "2026-05-12T15:28:22.601Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54473,7 +54503,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:22Z",
+      "scope_captured_at": "2026-12-09T21:37:08Z",
       "scope_published_at": "2025-07-31T14:19:30.318Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54538,7 +54568,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:04:44Z",
+      "scope_captured_at": "2026-12-09T21:39:30Z",
       "scope_published_at": "2025-04-09T21:58:43.390Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54609,7 +54639,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:14Z",
+      "scope_captured_at": "2026-12-09T21:45:00Z",
       "scope_published_at": "2025-05-13T13:25:49.354Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -54705,7 +54735,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:30Z",
+      "scope_captured_at": "2026-12-09T21:45:16Z",
       "scope_published_at": "2025-04-09T22:00:03.294Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54764,7 +54794,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:00Z",
+      "scope_captured_at": "2026-12-09T21:51:46Z",
       "scope_published_at": "2026-04-09T19:40:24.161Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54817,7 +54847,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:08Z",
+      "scope_captured_at": "2026-12-09T21:51:54Z",
       "scope_published_at": "2024-09-16T18:13:54.912Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54870,7 +54900,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:28Z",
+      "scope_captured_at": "2026-12-09T21:42:14Z",
       "scope_published_at": "2026-01-27T18:00:00.464Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -54917,7 +54947,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:20Z",
+      "scope_captured_at": "2026-12-09T21:42:06Z",
       "scope_published_at": "2025-10-23T13:55:53.618Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -55030,7 +55060,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:07:52Z",
+      "scope_captured_at": "2026-12-09T21:42:38Z",
       "scope_published_at": "2025-04-03T19:24:59.082Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -55137,7 +55167,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:12Z",
+      "scope_captured_at": "2026-12-09T21:42:58Z",
       "scope_published_at": "2026-09-16T01:54:37.257Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -55370,7 +55400,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:04Z",
+      "scope_captured_at": "2026-12-09T21:43:50Z",
       "scope_published_at": "2025-12-12T04:46:35.538Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -55460,7 +55490,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:08Z",
+      "scope_captured_at": "2026-12-09T21:43:54Z",
       "scope_published_at": "2023-08-17T04:11:46.522Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -55591,7 +55621,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:12Z",
+      "scope_captured_at": "2026-12-09T21:43:58Z",
       "scope_published_at": "2024-08-14T04:13:15.596Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -55644,7 +55674,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:08:00Z",
+      "scope_captured_at": "2026-12-09T21:42:46Z",
       "scope_published_at": "2026-11-24T03:42:08.481Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -55710,7 +55740,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:18Z",
+      "scope_captured_at": "2026-12-09T21:44:04Z",
       "scope_published_at": "2025-10-09T20:54:55.161Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -55757,7 +55787,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:30Z",
+      "scope_captured_at": "2026-12-09T21:44:16Z",
       "scope_published_at": "2026-08-17T15:50:00.621Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -55804,7 +55834,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:34Z",
+      "scope_captured_at": "2026-12-09T21:44:20Z",
       "scope_published_at": "2025-03-11T13:48:00.530Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -55983,7 +56013,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:50Z",
+      "scope_captured_at": "2026-12-09T21:44:37Z",
       "scope_published_at": "2023-10-25T18:34:25.737Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -56192,7 +56222,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:54Z",
+      "scope_captured_at": "2026-12-09T21:44:40Z",
       "scope_published_at": "2026-11-05T21:16:53.134Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56258,7 +56288,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:10Z",
+      "scope_captured_at": "2026-12-09T21:44:56Z",
       "scope_published_at": "2025-08-14T00:08:30.024Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56324,7 +56354,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:22Z",
+      "scope_captured_at": "2026-12-09T21:45:08Z",
       "scope_published_at": "2026-12-03T03:02:48.767Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56402,7 +56432,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:10:50Z",
+      "scope_captured_at": "2026-12-09T21:45:36Z",
       "scope_published_at": "2024-08-09T08:33:36.485Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56456,7 +56486,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:02Z",
+      "scope_captured_at": "2026-12-09T21:45:48Z",
       "scope_published_at": "2022-02-24T15:42:57.282Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -56527,7 +56557,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:46Z",
+      "scope_captured_at": "2026-12-09T21:46:32Z",
       "scope_published_at": "2026-02-27T16:55:53.219Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56611,7 +56641,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:18Z",
+      "scope_captured_at": "2026-12-09T21:46:04Z",
       "scope_published_at": "2026-09-02T05:14:07.179Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -56664,7 +56694,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:38Z",
+      "scope_captured_at": "2026-12-09T21:46:24Z",
       "scope_published_at": "2025-08-20T15:05:51.968Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -56898,7 +56928,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:50Z",
+      "scope_captured_at": "2026-12-09T21:46:36Z",
       "scope_published_at": "2025-05-13T18:38:00.675Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -56969,7 +56999,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:11:58Z",
+      "scope_captured_at": "2026-12-09T21:46:44Z",
       "scope_published_at": "2026-02-05T18:00:01.392Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -57016,7 +57046,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:02Z",
+      "scope_captured_at": "2026-12-09T21:46:48Z",
       "scope_published_at": "2025-01-21T19:02:22.338Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -57087,7 +57117,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:49:20Z",
+      "scope_captured_at": "2026-12-09T21:24:06Z",
       "scope_published_at": "2023-02-07T17:12:58.315Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -57134,7 +57164,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:01:14Z",
+      "scope_captured_at": "2026-12-09T21:36:00Z",
       "scope_published_at": "2026-09-01T15:06:54.093Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -57253,7 +57283,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:22Z",
+      "scope_captured_at": "2026-12-09T21:47:08Z",
       "scope_published_at": "2026-01-09T19:11:14.712Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -57391,7 +57421,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:26Z",
+      "scope_captured_at": "2026-12-09T21:47:12Z",
       "scope_published_at": "2026-02-25T23:54:19.124Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -57445,7 +57475,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:30Z",
+      "scope_captured_at": "2026-12-09T21:47:16Z",
       "scope_published_at": "2026-11-17T18:41:06.898Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -57541,7 +57571,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:46Z",
+      "scope_captured_at": "2026-12-09T21:47:32Z",
       "scope_published_at": "2023-08-07T05:42:15.008Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -57877,7 +57907,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:50Z",
+      "scope_captured_at": "2026-12-09T21:47:36Z",
       "scope_published_at": "2025-10-09T22:35:23.022Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -57936,7 +57966,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:12:54Z",
+      "scope_captured_at": "2026-12-09T21:47:40Z",
       "scope_published_at": "2025-10-09T22:29:55.412Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -58283,7 +58313,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:47:08Z",
+      "scope_captured_at": "2026-12-09T21:21:54Z",
       "scope_published_at": "2022-09-22T13:48:56.375Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -58330,7 +58360,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:59:06Z",
+      "scope_captured_at": "2026-12-09T21:33:52Z",
       "scope_published_at": "2026-09-08T16:42:45.469Z",
       "scope_group_count": 6,
       "capture_error": null,
@@ -58648,7 +58678,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:02:42Z",
+      "scope_captured_at": "2026-12-09T21:37:28Z",
       "scope_published_at": "2026-11-11T11:39:43.361Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -58839,7 +58869,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:30Z",
+      "scope_captured_at": "2026-12-09T21:48:16Z",
       "scope_published_at": "2026-09-15T18:25:30.652Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -58898,7 +58928,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:13:46Z",
+      "scope_captured_at": "2026-12-09T21:48:32Z",
       "scope_published_at": "2025-12-29T02:49:02.885Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -58945,7 +58975,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:06:04Z",
+      "scope_captured_at": "2026-12-09T21:40:50Z",
       "scope_published_at": "2026-08-31T13:55:47.489Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -58992,7 +59022,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:52:42Z",
+      "scope_captured_at": "2026-12-09T21:27:28Z",
       "scope_published_at": "2023-03-23T22:57:13.247Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -59039,7 +59069,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:51:54Z",
+      "scope_captured_at": "2026-12-09T21:26:40Z",
       "scope_published_at": "2022-11-16T01:21:03.596Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -59092,7 +59122,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:34Z",
+      "scope_captured_at": "2026-12-09T21:50:20Z",
       "scope_published_at": "2026-04-20T19:36:16.337Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -59762,7 +59792,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:55:36Z",
+      "scope_captured_at": "2026-12-09T21:30:22Z",
       "scope_published_at": "2023-01-27T17:39:30.552Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60354,7 +60384,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:40Z",
+      "scope_captured_at": "2026-12-09T21:50:26Z",
       "scope_published_at": "2024-09-13T14:38:20.660Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60539,7 +60569,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:54Z",
+      "scope_captured_at": "2026-12-09T21:52:40Z",
       "scope_published_at": "2026-11-09T22:30:15.653Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60586,7 +60616,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:09:46Z",
+      "scope_captured_at": "2026-12-09T21:44:32Z",
       "scope_published_at": "2025-01-28T18:00:01.319Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60704,7 +60734,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:10Z",
+      "scope_captured_at": "2026-12-09T21:48:56Z",
       "scope_published_at": "2025-10-23T17:14:59.467Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60787,7 +60817,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:30Z",
+      "scope_captured_at": "2026-12-09T21:49:16Z",
       "scope_published_at": "2026-10-20T10:24:00.769Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60881,7 +60911,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:54Z",
+      "scope_captured_at": "2026-12-09T21:49:40Z",
       "scope_published_at": "2025-09-11T08:05:09.018Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -60934,14 +60964,14 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:58Z",
-      "scope_published_at": "2026-11-16T16:14:22.672Z",
+      "scope_captured_at": "2026-12-09T21:49:44Z",
+      "scope_published_at": "2026-12-09T15:40:57.646Z",
       "scope_group_count": 2,
       "capture_error": null,
       "scope_source_duplicate_rows": 0,
       "gap_review": null,
       "scope_source_urls": [
-        "https://bugcrowd.com/engagements/united-vdp/changelog/d8f478dc-36bf-4cc6-a729-d07d28d2664b.json"
+        "https://bugcrowd.com/engagements/united-vdp/changelog/8f907cfa-e7d6-49ff-9801-1342d7f9de27.json"
       ],
       "in_scope": [
         {
@@ -60983,7 +61013,7 @@
       ],
       "out_of_scope": [
         {
-          "name": "mpdining.rewardsnetwork.com",
+          "name": "m.mpdining.rewardsnetwork.com",
           "asset_type": "website",
           "location": null,
           "group": "Out of Scope Targets"
@@ -61205,6 +61235,12 @@
           "group": "Out of Scope Targets"
         },
         {
+          "name": "mpdining.rewardsnetwork.com",
+          "asset_type": "website",
+          "location": null,
+          "group": "Out of Scope Targets"
+        },
+        {
           "name": "news.united.com/responsys",
           "asset_type": "website",
           "location": null,
@@ -61241,12 +61277,6 @@
           "group": "Out of Scope Targets"
         },
         {
-          "name": "m.mpdining.rewardsnetwork.com",
-          "asset_type": "website",
-          "location": null,
-          "group": "Out of Scope Targets"
-        },
-        {
           "name": "bp.ual.com",
           "asset_type": "website",
           "location": "https://bp.ual.com",
@@ -61260,6 +61290,12 @@
         },
         {
           "name": "ethicsandcompliancehub.ual.com",
+          "asset_type": "website",
+          "location": null,
+          "group": "Out of Scope Targets"
+        },
+        {
+          "name": "rwebgate.ual.com",
           "asset_type": "website",
           "location": null,
           "group": "Out of Scope Targets"
@@ -61312,7 +61348,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:22Z",
+      "scope_captured_at": "2026-12-09T21:50:08Z",
       "scope_published_at": "2023-01-23T19:20:25.040Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61401,7 +61437,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:30Z",
+      "scope_captured_at": "2026-12-09T21:50:16Z",
       "scope_published_at": "2021-11-19T18:37:22.865Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61514,7 +61550,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:44Z",
+      "scope_captured_at": "2026-12-09T21:50:30Z",
       "scope_published_at": "2023-07-26T18:25:01.552Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61561,7 +61597,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:18Z",
+      "scope_captured_at": "2026-12-09T21:50:04Z",
       "scope_published_at": "2025-07-22T19:15:20.306Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61686,7 +61722,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:15:06Z",
+      "scope_captured_at": "2026-12-09T21:49:52Z",
       "scope_published_at": "2025-11-20T01:32:13.276Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61757,7 +61793,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:14:42Z",
+      "scope_captured_at": "2026-12-09T21:49:28Z",
       "scope_published_at": "2024-10-02T05:01:05.667Z",
       "scope_group_count": 3,
       "capture_error": null,
@@ -61888,7 +61924,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:54:02Z",
+      "scope_captured_at": "2026-12-09T21:28:48Z",
       "scope_published_at": "2023-01-20T18:06:37.421Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -61989,7 +62025,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:08Z",
+      "scope_captured_at": "2026-12-09T21:50:54Z",
       "scope_published_at": "2026-05-13T13:21:35.595Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -62060,7 +62096,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:12Z",
+      "scope_captured_at": "2026-12-09T21:50:58Z",
       "scope_published_at": "2024-09-19T05:57:39.052Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -62203,7 +62239,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:20Z",
+      "scope_captured_at": "2026-12-09T21:51:06Z",
       "scope_published_at": "2026-09-30T21:20:35.055Z",
       "scope_group_count": 4,
       "capture_error": null,
@@ -62334,7 +62370,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:48Z",
+      "scope_captured_at": "2026-12-09T21:51:34Z",
       "scope_published_at": "2026-08-14T19:40:18.304Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -62544,7 +62580,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:52Z",
+      "scope_captured_at": "2026-12-09T21:51:38Z",
       "scope_published_at": "2020-08-20T15:38:50.946Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -62610,7 +62646,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:16:56Z",
+      "scope_captured_at": "2026-12-09T21:51:42Z",
       "scope_published_at": "2026-08-05T01:11:33.019Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -62741,7 +62777,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:16Z",
+      "scope_captured_at": "2026-12-09T21:52:02Z",
       "scope_published_at": "2024-11-26T03:34:36.035Z",
       "scope_group_count": 2,
       "capture_error": null,
@@ -62860,7 +62896,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:32Z",
+      "scope_captured_at": "2026-12-09T21:52:18Z",
       "scope_published_at": "2025-10-20T17:15:39.642Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -62919,7 +62955,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T19:17:36Z",
+      "scope_captured_at": "2026-12-09T21:52:22Z",
       "scope_published_at": "2026-11-25T06:50:46.030Z",
       "scope_group_count": 1,
       "capture_error": null,
@@ -64394,7 +64430,7 @@
         "is_private": false
       },
       "scope_status": "captured",
-      "scope_captured_at": "2026-12-08T18:56:46Z",
+      "scope_captured_at": "2026-12-09T21:31:32Z",
       "scope_published_at": "2024-09-05T12:00:00.274Z",
       "scope_group_count": 1,
       "capture_error": null,

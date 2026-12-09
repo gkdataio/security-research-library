@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:15:10Z.
+**Capture time:** 2026-12-09T21:49:56Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,9 +18,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Corporate Services.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/upwork/changelog/15e0c0da-a79e-40b3-8835-2feee7ec99be.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/upwork/changelog/57710ba3-902b-469c-beaf-2990b8927b09.json>)
 
-## In-scope entries (12)
+## In-scope entries (15)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | Upwork - Mobile Application IOS | ios | — | Non-Circumvention Controls Targets | — |
 | Upwork - Mobile Application Android | android | — | Non-Circumvention Controls Targets | — |
 | Upwork - api\.upwork\.com/graphql | api | — | Non-Circumvention Controls Targets | — |
+| https://mcp\.upwork\.com/mcp | api | https://mcp\.upwork\.com/mcp | Upwork MCP server  | — |
+| https://mcp\.upwork\.com/register | api | https://mcp\.upwork\.com/register | Upwork MCP server  | — |
+| https://upwork\.com/api/v3/oauth2/token | api | https://upwork\.com/api/v3/oauth2/token | Upwork MCP server  | — |
 
 ## Out-of-scope entries (14)
 

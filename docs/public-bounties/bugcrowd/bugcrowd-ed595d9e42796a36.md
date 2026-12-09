@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:02:30Z.
+**Capture time:** 2026-12-09T21:37:16Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,22 +18,24 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Healthcare.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/51bde1a9-f3e2-44b2-ba5b-55af984be7f2.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/040aa6f8-1c31-4421-bf7d-798b13a2bc72.json>)
 
-## In-scope entries (3)
+## In-scope entries (5)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
-| com\.myfitnesspal\.android | android | https://market\.android\.com/details?id=com\.myfitnesspal\.android&amp;rdid=com\.myfitnesspal\.android | Mobile application \(High priority targets\) | — |
-| iOS App | ios | https://apps\.apple\.com/us/app/myfitnesspal-calorie-counter/id341232718 | Mobile application \(High priority targets\) | — |
-| \*\.myfitnesspal\.com | website | — | In Scope Targets \(Regular\) | — |
+| com\.myfitnesspal\.android | android | https://market\.android\.com/details?id=com\.myfitnesspal\.android&amp;rdid=com\.myfitnesspal\.android | Mobile applications | — |
+| iOS App | ios | https://apps\.apple\.com/us/app/myfitnesspal-calorie-counter/id341232718 | Mobile applications | — |
+| Blog | website | https://blog\.myfitnesspal\.com | Non-Hosted Web Applications | — |
+| News | website | https://news\.myfitnesspal\.com | Non-Hosted Web Applications | — |
+| \*\.myfitnesspal\.com | website | — | MyFitnessPal Hosts, Website &amp; APIs | — |
 
 ## Out-of-scope entries (2)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
-| community\.myfitnesspal\.com | website | https://community\.myfitnesspal\.com | Out of Scope | — |
-| community-stage\.myfitnesspal\.com | website | https://community-stage\.myfitnesspal\.com | Out of Scope | — |
+| community\.myfitnesspal\.com | website | https://community\.myfitnesspal\.com | Out of Scope \(DO NOT TEST THESE TARGETS\) | — |
+| community-stage\.myfitnesspal\.com | website | https://community-stage\.myfitnesspal\.com | Out of Scope \(DO NOT TEST THESE TARGETS\) | — |
 
 **Limits**
 

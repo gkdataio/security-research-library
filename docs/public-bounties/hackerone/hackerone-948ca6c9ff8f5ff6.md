@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:24:51Z.
+**Capture time:** 2026-12-09T21:59:33Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/visa/assets/download_csv.csv>)
 
-## In-scope entries (173)
+## In-scope entries (177)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -37,8 +37,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://ebctest\.cybersource\.com/underwriting | URL | — | — | Bounty eligible |
 | test\.payworks\.io | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/merchant-mgmt/ | URL | — | — | Bounty eligible |
-| https://www\.visa\.com\.az/az\_az/account/registration | URL | — | — | Bounty eligible |
 | visa\.com\.mx | URL | — | — | Bounty eligible |
+| https://www\.visa\.com\.az/az\_az/account/registration | URL | — | — | Bounty eligible |
 | www\.visa\.lv | URL | — | — | Bounty eligible |
 | www\.visaeurope\.lu | URL | — | — | Bounty eligible |
 | forms\.cybersource\.com | URL | — | — | Bounty eligible |
@@ -49,6 +49,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | www\.visa\.com\.kh | URL | — | — | Bounty eligible |
 | www\.visa\.fr | URL | — | — | Bounty eligible |
 | developer\.plus\.authorize\.net | URL | — | — | Bounty eligible |
+| virpcm\.visaonline\.com | URL | — | — | Bounty eligible |
 | https://usa\.visa\.com/gateway/api | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/identity | URL | — | — | Bounty eligible |
 | www\.visa\.pl | URL | — | — | Bounty eligible |
@@ -87,6 +88,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | www\.visaeurope\.si | URL | — | — | Bounty eligible |
 | www\.visa\.com\.hn | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/pbl | URL | — | — | Bounty eligible |
+| atmlocatoradmin\.visaonline\.com | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/ums | URL | — | — | Bounty eligible |
 | www\.visa\.mn | URL | — | — | Bounty eligible |
 | www\.visa\.com\.sg | URL | — | — | Bounty eligible |
@@ -107,6 +109,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | visa\.com\.au | URL | — | — | Bounty eligible |
 | by\.visa\.com | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/products/virtual-terminal | URL | — | — | Bounty eligible |
+| indiairf\.visaonline\.com | URL | — | — | Bounty eligible |
 | myanmar\.visa\.com | URL | — | — | Bounty eligible |
 | www\.visa\.ro | URL | — | — | Bounty eligible |
 | www\.visa\.ca | URL | — | — | Bounty eligible |
@@ -132,6 +135,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | www\.visa\.ee | URL | — | — | Bounty eligible |
 | www\.visa\.co\.ve | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/pts/v2 | URL | — | — | Bounty eligible |
+| feeschedule\.visaonline\.com | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/invoicing | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/cds/ | URL | — | — | Bounty eligible |
 | dwy\.visa\.com | URL | — | — | Bounty eligible |

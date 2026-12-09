@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:22:06Z.
+**Capture time:** 2026-12-09T21:56:53Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/nba-public/assets/download_csv.csv>)
 
-## In-scope entries (460)
+## In-scope entries (453)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | coalition-dev\.nba\.com | URL | — | — | Bounty eligible |
 | stats-trafficcop-aws-prod\.nba\.com | URL | — | — | Bounty eligible |
 | capitanes-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
-| identity-uat\.nba\.com | URL | — | — | Bounty eligible |
 | cdn-uat\.nba\.com | URL | — | — | Bounty eligible |
 | cdn-bal-qa\.nba\.com | URL | — | — | Bounty eligible |
 | oklahomacity\.gleague\.nba\.com | URL | — | — | Bounty eligible |
@@ -120,7 +119,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | cweb-ott-uc-preview\.nba\.com | URL | — | — | Bounty eligible |
 | ptiw\.nba\.com | URL | — | — | Bounty eligible |
 | liberty\.wnba\.com | URL | — | — | Bounty eligible |
-| identity-dev\.nba\.com | URL | — | — | Bounty eligible |
 | delaware-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | indiaontrack\.nba\.com | URL | — | — | Bounty eligible |
 | cweb-ott-qa\.nba\.com | URL | — | — | Bounty eligible |
@@ -144,7 +142,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | core-api-dev\.nba\.com | URL | — | — | Bounty eligible |
 | videorulebook-dev\.nba\.com | URL | — | — | Bounty eligible |
 | comets-qa\.wnba\.com | URL | — | — | Bounty eligible |
-| identity-ng\.nba\.com | URL | — | — | Bounty eligible |
 | northernarizona-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | cdn\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | wings\.wnba\.com | URL | — | — | Bounty eligible |
@@ -209,7 +206,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | nbaholidaycard-dev\.nba\.com | URL | — | — | Bounty eligible |
 | content-api-dev\.nba\.com | URL | — | — | Bounty eligible |
 | austin-qa\.gleague\.nba\.com | URL | — | — | Bounty eligible |
-| identity\.nba\.com | URL | — | — | Bounty eligible |
 | www\.wnba\.com | URL | — | — | Bounty eligible |
 | saltlakecity-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | westchester-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
@@ -368,7 +364,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | stockton\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | laketown-dev\.gleague\.nba\.com | URL | — | — | Bounty eligible |
 | manage-teams-uat\.nba\.com | URL | — | — | Bounty eligible |
-| identity-qa\.nba\.com | URL | — | — | Bounty eligible |
 | lineemup\.wnba\.com | URL | — | — | Bounty eligible |
 | content-api-prod\.nba\.com | URL | — | — | Bounty eligible |
 | bluecoats\.gleague\.nba\.com | URL | — | — | Bounty eligible |
@@ -448,10 +443,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | corp\.nba\.com | URL | — | — | Bounty eligible |
 | gms-prev\.nba\.com | URL | — | — | Bounty eligible |
 | manage-dev\.nba\.com | URL | — | — | Bounty eligible |
-| identity\.wnba\.com | URL | — | — | Bounty eligible |
 | nbaintl\.nba\.com | URL | — | — | Bounty eligible |
 | auth-identity-uat-ping\.nba\.com | URL | — | — | Bounty eligible |
-| identity-ping\.nba\.com | URL | — | — | Bounty eligible |
 | mcdalerts-perf\.nba\.com | URL | — | — | Bounty eligible |
 | core-api-uat-uc\.nba\.com | URL | — | — | Bounty eligible |
 | mcdalerts\.nba\.com | URL | — | — | Bounty eligible |
@@ -479,16 +472,20 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | mcdalerts-devint\.nba\.com | URL | — | — | Bounty eligible |
 | identity-server\.nba\.com | URL | — | — | Bounty eligible |
 
-## Out-of-scope entries (29)
+## Out-of-scope entries (36)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | arcade\.nba\.com | URL | — | — | Not bounty eligible |
+| identity-uat\.nba\.com | URL | — | — | Not bounty eligible |
 | coalition\.nba\.com | URL | — | — | Not bounty eligible |
 | totalhealth\.nba\.com | URL | — | — | Not bounty eligible |
 | 2kleague\.nba\.com | URL | — | — | Not bounty eligible |
 | leaguepass\.wnba\.com | URL | — | — | Not bounty eligible |
 | cms-int\.nba\.com | URL | — | — | Not bounty eligible |
+| identity-dev\.nba\.com | URL | — | — | Not bounty eligible |
+| identity-ng\.nba\.com | URL | — | — | Not bounty eligible |
+| identity\.nba\.com | URL | — | — | Not bounty eligible |
 | dev\.stats\.2kleague\.nba\.com | URL | — | — | Not bounty eligible |
 | 2kleague-qa\.nba\.com | URL | — | — | Not bounty eligible |
 | ak-static\.cms-qa\.nba\.com | URL | — | — | Not bounty eligible |
@@ -501,6 +498,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | cms-qa\.nba\.com | URL | — | — | Not bounty eligible |
 | mindhealth\.nba\.com | URL | — | — | Not bounty eligible |
 | mediacentral\.nba\.com | URL | — | — | Not bounty eligible |
+| identity-qa\.nba\.com | URL | — | — | Not bounty eligible |
 | cms-dev\.nba\.com | URL | — | — | Not bounty eligible |
 | smm\.events\.nba\.com | URL | — | — | Not bounty eligible |
 | nbafoundation\.nba\.com | URL | — | — | Not bounty eligible |
@@ -508,6 +506,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | login-sandbox\.nba\.com | URL | — | — | Not bounty eligible |
 | brand\.nba\.com | URL | — | — | Not bounty eligible |
 | stats\.2kleague\.nba\.com | URL | — | — | Not bounty eligible |
+| identity\.wnba\.com | URL | — | — | Not bounty eligible |
+| identity-ping\.nba\.com | URL | — | — | Not bounty eligible |
 | nbafoundation-dev\.nba\.com | URL | — | — | Not bounty eligible |
 | events\.bal\.nba\.com | URL | — | — | Not bounty eligible |
 | games\.nbaacademy\.nba\.com | URL | — | — | Not bounty eligible |

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:28:21Z.
+**Capture time:** 2026-12-09T22:03:05Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/personio/personio/detail>)
 
@@ -33,10 +33,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://community\.personio\.com | URL | https://community\.personio\.com | Tier 3 | — |
 | Other assets owned by Personio | URL | http://Other assets owned by Personio | Tier 3 | — |
 
-## Out-of-scope entries (6)
+## Out-of-scope entries (7)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
+| \*\.circula\.com | Wildcard | — | — | — |
 | www\.personio\.de | URL | http:// www\.personio\.de | — | — |
 | personio\.slack\.com | URL | http://personio\.slack\.com | — | — |
 | statuspage\.personio\.de | URL | http://statuspage\.personio\.de | — | — |

@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T19:24:07Z.
+**Capture time:** 2026-12-09T21:58:49Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/superbet/assets/download_csv.csv>)
 
-## In-scope entries (26)
+## In-scope entries (27)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | \*\.super\.xyz | WILDCARD | — | — | Bounty eligible |
 | https://super\.xyz | URL | — | — | Bounty eligible |
 | \*\.maxbet\.ro | WILDCARD | — | — | Bounty eligible |
+| \*\.napoleongames\.ro | WILDCARD | — | — | Bounty eligible |
 
 ## Out-of-scope entries (17)
 

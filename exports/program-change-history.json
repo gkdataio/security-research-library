@@ -17575,6 +17575,507 @@
           ]
         }
       ]
+    },
+    {
+      "id": "6d272b9c246b838aff5242b7fe415e758dc27cb905ee2a204567a2bc505c138b",
+      "recorded_at": "2026-12-09T22:06:43Z",
+      "baseline_commit": "f17e15b1a7bea0904918e2e0c7d6a678a239ba85",
+      "baseline_digest": "9ebf8c1c606eeac8721fd81a3ea6ea43d1608aa83e16599fbbc7e400ee42d72a",
+      "current_digest": "4c7d733f2b4c6e03e56694b7d82899be2b24f3436e518b3d49694c76d0df0e27",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-05e98d3d885c454c",
+          "name": "Upwork",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/upwork",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "api",
+                  "group": "Upwork MCP server ",
+                  "location": "https://mcp.upwork.com/mcp",
+                  "name": "https://mcp.upwork.com/mcp",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "api",
+                  "group": "Upwork MCP server ",
+                  "location": "https://mcp.upwork.com/register",
+                  "name": "https://mcp.upwork.com/register",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "api",
+                  "group": "Upwork MCP server ",
+                  "location": "https://upwork.com/api/v3/oauth2/token",
+                  "name": "https://upwork.com/api/v3/oauth2/token",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2025-07-31T19:48:19.946Z",
+              "after": "2026-12-09T15:59:16.929Z"
+            },
+            {
+              "field": "capture.scope_groups",
+              "before": 3,
+              "after": 4
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/upwork/changelog/15e0c0da-a79e-40b3-8835-2feee7ec99be.json",
+              "after": "https://bugcrowd.com/engagements/upwork/changelog/57710ba3-902b-469c-beaf-2990b8927b09.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-b64daeba96f57b22",
+          "name": "HPE Networking Product Public Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/hpe-networking-product-public",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-07T18:01:11.085Z",
+              "after": "2026-12-09T21:13:07.583Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/5d8a1fe5-e043-4eb8-a662-ff8b122cc0e5.json",
+              "after": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/6200d3f5-e4e5-4804-82e6-bc6f1b629654.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-c52797df6a24a24b",
+          "name": "United Airlines",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/united-vdp",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope Targets",
+                  "location": null,
+                  "name": "rwebgate.ual.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-16T16:14:22.672Z",
+              "after": "2026-12-09T15:40:57.646Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/united-vdp/changelog/d8f478dc-36bf-4cc6-a729-d07d28d2664b.json",
+              "after": "https://bugcrowd.com/engagements/united-vdp/changelog/8f907cfa-e7d6-49ff-9801-1342d7f9de27.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-ed595d9e42796a36",
+          "name": "MyFitnessPal Managed Bug Bounty",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/myfitnesspal-mbb",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "android",
+                  "group": "Mobile application (High priority targets)",
+                  "location": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
+                  "name": "com.myfitnesspal.android",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "ios",
+                  "group": "Mobile application (High priority targets)",
+                  "location": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
+                  "name": "iOS App",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "In Scope Targets (Regular)",
+                  "location": null,
+                  "name": "*.myfitnesspal.com",
+                  "scope": "in"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "android",
+                  "group": "Mobile applications",
+                  "location": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
+                  "name": "com.myfitnesspal.android",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "ios",
+                  "group": "Mobile applications",
+                  "location": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
+                  "name": "iOS App",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "MyFitnessPal Hosts, Website & APIs",
+                  "location": null,
+                  "name": "*.myfitnesspal.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Non-Hosted Web Applications",
+                  "location": "https://blog.myfitnesspal.com",
+                  "name": "Blog",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Non-Hosted Web Applications",
+                  "location": "https://news.myfitnesspal.com",
+                  "name": "News",
+                  "scope": "in"
+                }
+              ]
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope",
+                  "location": "https://community-stage.myfitnesspal.com",
+                  "name": "community-stage.myfitnesspal.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope",
+                  "location": "https://community.myfitnesspal.com",
+                  "name": "community.myfitnesspal.com",
+                  "scope": "out"
+                }
+              ],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
+                  "location": "https://community-stage.myfitnesspal.com",
+                  "name": "community-stage.myfitnesspal.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "website",
+                  "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
+                  "location": "https://community.myfitnesspal.com",
+                  "name": "community.myfitnesspal.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2025-09-24T19:40:03.554Z",
+              "after": "2026-12-09T17:26:04.505Z"
+            },
+            {
+              "field": "capture.scope_groups",
+              "before": 3,
+              "after": 4
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/51bde1a9-f3e2-44b2-ba5b-55af984be7f2.json",
+              "after": "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/040aa6f8-1c31-4421-bf7d-798b13a2bc72.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-2508ae1b5e96cf3e",
+          "name": "Superbet",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/superbet?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "WILDCARD",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "*.napoleongames.ro",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-948ca6c9ff8f5ff6",
+          "name": "Visa",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/visa?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "atmlocatoradmin.visaonline.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "feeschedule.visaonline.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "indiairf.visaonline.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "virpcm.visaonline.com",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-cf81d600977a6a5e",
+          "name": "NBA Public Bug Bounty",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/nba-public?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-dev.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-ng.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-ping.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-qa.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-uat.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity.nba.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "identity.wnba.com",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-dev.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-ng.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-ping.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-qa.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity-uat.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity.nba.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "identity.wnba.com",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-5c2f8a1fd693afa1",
+          "name": "Social Deal",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/socialdeal/socialdeal",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 1",
+                  "location": "http://affiliate.socialdeal.nl/",
+                  "name": "http://affiliate.socialdeal.nl/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 1",
+                  "location": "http://partner.socialdeal.de/",
+                  "name": "http://partner.socialdeal.de/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 1",
+                  "location": "https://partner.socialdeal.nl/",
+                  "name": "https://partner.socialdeal.nl/",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 2",
+                  "location": "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+                  "name": "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-f67fd7e02341ee40",
+          "name": "Personio",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/personio/personio",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "Wildcard",
+                  "group": null,
+                  "location": null,
+                  "name": "*.circula.com",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

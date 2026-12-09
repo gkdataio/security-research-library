@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-08T18:56:50Z.
+**Capture time:** 2026-12-09T21:31:36Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Technology.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/5d8a1fe5-e043-4eb8-a662-ff8b122cc0e5.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/6200d3f5-e4e5-4804-82e6-bc6f1b629654.json>)
 
 ## In-scope entries (20)
 

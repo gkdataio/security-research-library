@@ -29,7 +29,7 @@
       "name": "Magic Apps Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/magic-apps",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:42Z",
+      "captured_at": "2026-12-09T21:35:28Z",
       "published_asset_count": 2
     },
     {
@@ -80,7 +80,7 @@
       "name": "Lightspeed Hospitality",
       "program_url": "https://bugcrowd.com/engagements/lightspeed-hospitality",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:50Z",
+      "captured_at": "2026-12-09T21:34:36Z",
       "published_asset_count": 5
     },
     {
@@ -278,7 +278,7 @@
       "name": "Lime",
       "program_url": "https://bugcrowd.com/engagements/lime",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:58Z",
+      "captured_at": "2026-12-09T21:34:44Z",
       "published_asset_count": 26
     },
     {
@@ -385,7 +385,7 @@
       "name": "Fivetran",
       "program_url": "https://bugcrowd.com/engagements/fivetran-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:10Z",
+      "captured_at": "2026-12-09T21:29:56Z",
       "published_asset_count": 13
     },
     {
@@ -474,6 +474,27 @@
           "asset_type": "api",
           "location": null,
           "group": "Non-Circumvention Controls Targets",
+          "scope": "in"
+        },
+        {
+          "name": "https://mcp.upwork.com/mcp",
+          "asset_type": "api",
+          "location": "https://mcp.upwork.com/mcp",
+          "group": "Upwork MCP server ",
+          "scope": "in"
+        },
+        {
+          "name": "https://mcp.upwork.com/register",
+          "asset_type": "api",
+          "location": "https://mcp.upwork.com/register",
+          "group": "Upwork MCP server ",
+          "scope": "in"
+        },
+        {
+          "name": "https://upwork.com/api/v3/oauth2/token",
+          "asset_type": "api",
+          "location": "https://upwork.com/api/v3/oauth2/token",
+          "group": "Upwork MCP server ",
           "scope": "in"
         },
         {
@@ -575,16 +596,16 @@
           "scope": "out"
         }
       ],
-      "source_url": "https://bugcrowd.com/engagements/upwork/changelog/15e0c0da-a79e-40b3-8835-2feee7ec99be.json",
+      "source_url": "https://bugcrowd.com/engagements/upwork/changelog/57710ba3-902b-469c-beaf-2990b8927b09.json",
       "source_method": "public_bugcrowd_scope_groups",
-      "scope_groups": 3,
-      "published_at": "2025-07-31T19:48:19.946Z",
+      "scope_groups": 4,
+      "published_at": "2026-12-09T15:59:16.929Z",
       "platform": "Bugcrowd",
       "name": "Upwork",
       "program_url": "https://bugcrowd.com/engagements/upwork",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:15:10Z",
-      "published_asset_count": 26
+      "captured_at": "2026-12-09T21:49:56Z",
+      "published_asset_count": 29
     },
     {
       "listing_id": "bugcrowd-0670535f899adf47",
@@ -889,7 +910,7 @@
       "name": "FindOut InfoVis AB - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/FindOut-infovis",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:36Z",
+      "captured_at": "2026-12-09T22:04:20Z",
       "published_asset_count": 1
     },
     {
@@ -1059,7 +1080,7 @@
       "name": "lululemon",
       "program_url": "https://bugcrowd.com/engagements/lululemon",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:22Z",
+      "captured_at": "2026-12-09T21:35:08Z",
       "published_asset_count": 22
     },
     {
@@ -1103,7 +1124,7 @@
       "name": "Kantega SSO",
       "program_url": "https://bugcrowd.com/engagements/kantega",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:30Z",
+      "captured_at": "2026-12-09T21:33:16Z",
       "published_asset_count": 4
     },
     {
@@ -1154,7 +1175,7 @@
       "name": "AppFox",
       "program_url": "https://bugcrowd.com/engagements/automationconsultants",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:44Z",
+      "captured_at": "2026-12-09T22:06:28Z",
       "published_asset_count": 5
     },
     {
@@ -1212,7 +1233,7 @@
       "name": "Craft Coders Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/craftcoders",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:46Z",
+      "captured_at": "2026-12-09T21:26:32Z",
       "published_asset_count": 3
     },
     {
@@ -1386,7 +1407,7 @@
       "name": "Vectors Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/vectors-marketplace",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:15:52Z",
+      "captured_at": "2026-12-09T21:50:38Z",
       "published_asset_count": 8
     },
     {
@@ -1479,7 +1500,7 @@
       "name": "CoinDesk.com",
       "program_url": "https://bugcrowd.com/engagements/coindesk-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:00Z",
+      "captured_at": "2026-12-09T21:25:46Z",
       "published_asset_count": 11
     },
     {
@@ -1565,7 +1586,7 @@
       "name": "Caelor Group",
       "program_url": "https://bugcrowd.com/engagements/caelor-group-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:52Z",
+      "captured_at": "2026-12-09T21:23:38Z",
       "published_asset_count": 10
     },
     {
@@ -1724,7 +1745,7 @@
       "name": "LastPass",
       "program_url": "https://bugcrowd.com/engagements/lastpass",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:18Z",
+      "captured_at": "2026-12-09T21:34:04Z",
       "published_asset_count": 18
     },
     {
@@ -1847,7 +1868,7 @@
       "name": "YNAB",
       "program_url": "https://bugcrowd.com/engagements/ynab",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:17:28Z",
+      "captured_at": "2026-12-09T21:52:14Z",
       "published_asset_count": 8
     },
     {
@@ -1919,7 +1940,7 @@
       "name": "Refined",
       "program_url": "https://bugcrowd.com/engagements/refined2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:40Z",
+      "captured_at": "2026-12-09T21:43:26Z",
       "published_asset_count": 8
     },
     {
@@ -1984,7 +2005,7 @@
       "name": "Comcast Xfinity Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/comcastvdp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:20Z",
+      "captured_at": "2026-12-09T21:26:06Z",
       "published_asset_count": 7
     },
     {
@@ -2014,7 +2035,7 @@
       "name": "Shinetech Software Inc Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/shinetech-software-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:18Z",
+      "captured_at": "2026-12-09T21:45:04Z",
       "published_asset_count": 2
     },
     {
@@ -2058,7 +2079,7 @@
       "name": "RadBee Ltd.",
       "program_url": "https://bugcrowd.com/engagements/radbee",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:04Z",
+      "captured_at": "2026-12-09T21:42:50Z",
       "published_asset_count": 4
     },
     {
@@ -2172,7 +2193,7 @@
       "name": "Majid Al Futtaim Lifestyle",
       "program_url": "https://bugcrowd.com/engagements/maffashion",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:38Z",
+      "captured_at": "2026-12-09T21:35:24Z",
       "published_asset_count": 14
     },
     {
@@ -2265,7 +2286,7 @@
       "name": "Requirement Yogi (Bug bounty)",
       "program_url": "https://bugcrowd.com/engagements/requirement-yogi",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:48Z",
+      "captured_at": "2026-12-09T21:43:34Z",
       "published_asset_count": 11
     },
     {
@@ -2288,7 +2309,7 @@
       "name": "Inprowiser Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/inprowiser",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:38Z",
+      "captured_at": "2026-12-09T21:32:24Z",
       "published_asset_count": 1
     },
     {
@@ -2374,7 +2395,7 @@
       "name": "Consensus by CoinDesk",
       "program_url": "https://bugcrowd.com/engagements/consensus-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:28Z",
+      "captured_at": "2026-12-09T21:26:14Z",
       "published_asset_count": 10
     },
     {
@@ -2467,7 +2488,7 @@
       "name": "Move Work Forward",
       "program_url": "https://bugcrowd.com/engagements/moveworkforward",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:26Z",
+      "captured_at": "2026-12-09T21:37:12Z",
       "published_asset_count": 11
     },
     {
@@ -2532,7 +2553,7 @@
       "name": "Aurory Managed Bug Bounty Engagement (Public)",
       "program_url": "https://bugcrowd.com/engagements/aurory-mbb-og2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:36Z",
+      "captured_at": "2026-12-09T22:06:20Z",
       "published_asset_count": 7
     },
     {
@@ -2597,7 +2618,7 @@
       "name": "Tamedia",
       "program_url": "https://bugcrowd.com/engagements/tamedia",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:42Z",
+      "captured_at": "2026-12-09T21:47:28Z",
       "published_asset_count": 7
     },
     {
@@ -2620,7 +2641,7 @@
       "name": "ToolsPlus",
       "program_url": "https://bugcrowd.com/engagements/toolsplus",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:34Z",
+      "captured_at": "2026-12-09T21:48:20Z",
       "published_asset_count": 1
     },
     {
@@ -2706,7 +2727,7 @@
       "name": "Prosus",
       "program_url": "https://bugcrowd.com/engagements/prosus-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:36Z",
+      "captured_at": "2026-12-09T21:42:22Z",
       "published_asset_count": 10
     },
     {
@@ -2974,7 +2995,7 @@
       "name": "Under Armour Corporate",
       "program_url": "https://bugcrowd.com/engagements/underarmour-corp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:38Z",
+      "captured_at": "2026-12-09T21:49:24Z",
       "published_asset_count": 36
     },
     {
@@ -3074,7 +3095,7 @@
       "name": "Intercom",
       "program_url": "https://bugcrowd.com/engagements/intercom",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:46Z",
+      "captured_at": "2026-12-09T21:32:32Z",
       "published_asset_count": 12
     },
     {
@@ -3195,7 +3216,7 @@
       "name": "MGM China Holdings Limited Managed Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/mgmmacau-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:50Z",
+      "captured_at": "2026-12-09T21:36:36Z",
       "published_asset_count": 15
     },
     {
@@ -3239,7 +3260,7 @@
       "name": "Plusgrade Loyalty Public Program",
       "program_url": "https://bugcrowd.com/engagements/plusgrade-mbb-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:52Z",
+      "captured_at": "2026-12-09T21:41:38Z",
       "published_asset_count": 4
     },
     {
@@ -3283,7 +3304,7 @@
       "name": "Bullish.com",
       "program_url": "https://bugcrowd.com/engagements/bullish",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:40Z",
+      "captured_at": "2026-12-09T21:23:26Z",
       "published_asset_count": 4
     },
     {
@@ -3467,7 +3488,7 @@
       "name": "Under Armour Product Security",
       "program_url": "https://bugcrowd.com/engagements/underarmour",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:34Z",
+      "captured_at": "2026-12-09T21:49:20Z",
       "published_asset_count": 24
     },
     {
@@ -3497,7 +3518,7 @@
       "name": "Quirk Consulting Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/quirk-consulting",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:48Z",
+      "captured_at": "2026-12-09T21:42:34Z",
       "published_asset_count": 2
     },
     {
@@ -3625,7 +3646,7 @@
       "name": "Moneytree KK",
       "program_url": "https://bugcrowd.com/engagements/moneytreekkog",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:10Z",
+      "captured_at": "2026-12-09T21:36:56Z",
       "published_asset_count": 16
     },
     {
@@ -3767,7 +3788,7 @@
       "name": "Skyscanner",
       "program_url": "https://bugcrowd.com/engagements/skyscanner",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:54Z",
+      "captured_at": "2026-12-09T21:45:40Z",
       "published_asset_count": 18
     },
     {
@@ -4035,7 +4056,7 @@
       "name": "EPAM Systems Managed Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/epam-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:06Z",
+      "captured_at": "2026-12-09T21:28:52Z",
       "published_asset_count": 36
     },
     {
@@ -4324,7 +4345,7 @@
       "name": "Arlo Cash Rewards",
       "program_url": "https://bugcrowd.com/engagements/arlo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:08Z",
+      "captured_at": "2026-12-09T22:05:52Z",
       "published_asset_count": 39
     },
     {
@@ -4410,7 +4431,7 @@
       "name": "Agilis LT Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/agilislt",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:24Z",
+      "captured_at": "2026-12-09T22:05:08Z",
       "published_asset_count": 10
     },
     {
@@ -4475,7 +4496,7 @@
       "name": "Sky DACH Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/sky-plc-mbb-og2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:46Z",
+      "captured_at": "2026-12-09T21:45:32Z",
       "published_asset_count": 7
     },
     {
@@ -4512,7 +4533,7 @@
       "name": "Fireblocks Web Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/fireblocks-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:58Z",
+      "captured_at": "2026-12-09T21:29:44Z",
       "published_asset_count": 3
     },
     {
@@ -4713,7 +4734,7 @@
       "name": "StonikByte",
       "program_url": "https://bugcrowd.com/engagements/stonikbyte",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:18Z",
+      "captured_at": "2026-12-09T21:47:04Z",
       "published_asset_count": 17
     },
     {
@@ -4918,7 +4939,7 @@
       "name": "Bitso Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/bitso-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:40Z",
+      "captured_at": "2026-12-09T21:22:26Z",
       "published_asset_count": 27
     },
     {
@@ -4941,7 +4962,7 @@
       "name": "Sykora IT Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/sykora-it-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:34Z",
+      "captured_at": "2026-12-09T21:47:20Z",
       "published_asset_count": 1
     },
     {
@@ -5282,7 +5303,7 @@
       "name": "Motorola Mobility Hardware Engagement",
       "program_url": "https://bugcrowd.com/engagements/motorolamobility-iot",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:18Z",
+      "captured_at": "2026-12-09T21:37:04Z",
       "published_asset_count": 2
     },
     {
@@ -5410,7 +5431,7 @@
       "name": "Asana",
       "program_url": "https://bugcrowd.com/engagements/asana",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:20Z",
+      "captured_at": "2026-12-09T22:06:04Z",
       "published_asset_count": 16
     },
     {
@@ -5468,7 +5489,7 @@
       "name": "Chipotle Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/chipotle-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:50Z",
+      "captured_at": "2026-12-09T21:24:36Z",
       "published_asset_count": 6
     },
     {
@@ -5498,7 +5519,7 @@
       "name": "Volkswagen",
       "program_url": "https://bugcrowd.com/engagements/volkswagen-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:24Z",
+      "captured_at": "2026-12-09T21:51:10Z",
       "published_asset_count": 2
     },
     {
@@ -5748,7 +5769,7 @@
       "name": "DevSamurai",
       "program_url": "https://bugcrowd.com/engagements/devsamurai",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:34Z",
+      "captured_at": "2026-12-09T21:27:20Z",
       "published_asset_count": 16
     },
     {
@@ -5981,7 +6002,7 @@
       "name": "Aiven Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/aiven-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:28Z",
+      "captured_at": "2026-12-09T22:05:12Z",
       "published_asset_count": 31
     },
     {
@@ -6011,7 +6032,7 @@
       "name": "Ultra Mobile Public Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/ultramobile-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:22Z",
+      "captured_at": "2026-12-09T21:49:08Z",
       "published_asset_count": 2
     },
     {
@@ -6034,7 +6055,7 @@
       "name": "agile doyens",
       "program_url": "https://bugcrowd.com/engagements/agiledoyens-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:20Z",
+      "captured_at": "2026-12-09T22:05:04Z",
       "published_asset_count": 1
     },
     {
@@ -6155,7 +6176,7 @@
       "name": "MobilityStream Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/mobilitystream",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:58Z",
+      "captured_at": "2026-12-09T21:36:44Z",
       "published_asset_count": 15
     },
     {
@@ -6430,7 +6451,7 @@
       "name": "Auth0 by Okta",
       "program_url": "https://bugcrowd.com/engagements/auth0-okta",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:40Z",
+      "captured_at": "2026-12-09T22:06:24Z",
       "published_asset_count": 37
     },
     {
@@ -6453,7 +6474,7 @@
       "name": "J-Tricks - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/j-tricks",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:06Z",
+      "captured_at": "2026-12-09T21:32:52Z",
       "published_asset_count": 1
     },
     {
@@ -6483,7 +6504,7 @@
       "name": "Nemetschek",
       "program_url": "https://bugcrowd.com/engagements/nemetschek",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:56Z",
+      "captured_at": "2026-12-09T21:37:42Z",
       "published_asset_count": 2
     },
     {
@@ -6667,7 +6688,7 @@
       "name": "weweave UG Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/we-weave",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:40Z",
+      "captured_at": "2026-12-09T21:51:26Z",
       "published_asset_count": 24
     },
     {
@@ -6725,7 +6746,7 @@
       "name": "Balsamiq for Atlassian Products",
       "program_url": "https://bugcrowd.com/engagements/balsamiq",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:46:44Z",
+      "captured_at": "2026-12-09T21:21:30Z",
       "published_asset_count": 6
     },
     {
@@ -6748,7 +6769,7 @@
       "name": "Vico Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/vicosoft",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:04Z",
+      "captured_at": "2026-12-09T21:50:50Z",
       "published_asset_count": 1
     },
     {
@@ -6813,7 +6834,7 @@
       "name": "META-INF",
       "program_url": "https://bugcrowd.com/engagements/metainfkft",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:46Z",
+      "captured_at": "2026-12-09T21:36:32Z",
       "published_asset_count": 7
     },
     {
@@ -6843,7 +6864,7 @@
       "name": "Accxia Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/accxia-gmbh",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:56Z",
+      "captured_at": "2026-12-09T22:04:40Z",
       "published_asset_count": 2
     },
     {
@@ -6866,7 +6887,7 @@
       "name": "codecentric AG - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/codecentric",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:44Z",
+      "captured_at": "2026-12-09T21:25:30Z",
       "published_asset_count": 1
     },
     {
@@ -6961,7 +6982,7 @@
       "name": "BitGo Managed Public Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:28Z",
+      "captured_at": "2026-12-09T21:22:14Z",
       "published_asset_count": 5
     },
     {
@@ -6991,7 +7012,7 @@
       "name": "TRM Labs Public Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/trm-labs-public-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:54Z",
+      "captured_at": "2026-12-09T21:48:40Z",
       "published_asset_count": 2
     },
     {
@@ -7084,7 +7105,7 @@
       "name": "Verisign Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/verisign",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:15:56Z",
+      "captured_at": "2026-12-09T21:50:42Z",
       "published_asset_count": 11
     },
     {
@@ -7149,7 +7170,7 @@
       "name": "Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/thousandeyes-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:18Z",
+      "captured_at": "2026-12-09T21:48:04Z",
       "published_asset_count": 7
     },
     {
@@ -7221,7 +7242,7 @@
       "name": "AgilePulse Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/agile-pulse",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:16Z",
+      "captured_at": "2026-12-09T22:05:00Z",
       "published_asset_count": 8
     },
     {
@@ -7356,7 +7377,7 @@
       "name": "Trello",
       "program_url": "https://bugcrowd.com/engagements/trello",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:42Z",
+      "captured_at": "2026-12-09T21:48:28Z",
       "published_asset_count": 17
     },
     {
@@ -7449,7 +7470,7 @@
       "name": "Etsy",
       "program_url": "https://bugcrowd.com/engagements/etsy",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:18Z",
+      "captured_at": "2026-12-09T21:29:04Z",
       "published_asset_count": 11
     },
     {
@@ -7500,7 +7521,7 @@
       "name": "Marketplace Expert SL",
       "program_url": "https://bugcrowd.com/engagements/marketplaceexpert",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:58Z",
+      "captured_at": "2026-12-09T21:35:44Z",
       "published_asset_count": 5
     },
     {
@@ -7700,7 +7721,7 @@
       "name": "Bugcrowd",
       "program_url": "https://bugcrowd.com/engagements/bugcrowd",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:36Z",
+      "captured_at": "2026-12-09T21:23:22Z",
       "published_asset_count": 22
     },
     {
@@ -7765,7 +7786,7 @@
       "name": "Release Management (by Y2 ENGR)",
       "program_url": "https://bugcrowd.com/engagements/releasemanagement",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:44Z",
+      "captured_at": "2026-12-09T21:43:30Z",
       "published_asset_count": 7
     },
     {
@@ -7788,7 +7809,7 @@
       "name": "Pixabay",
       "program_url": "https://bugcrowd.com/engagements/pixabay",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:40Z",
+      "captured_at": "2026-12-09T21:41:26Z",
       "published_asset_count": 1
     },
     {
@@ -8007,7 +8028,7 @@
       "name": "iFood: Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/ifood-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:22Z",
+      "captured_at": "2026-12-09T21:32:08Z",
       "published_asset_count": 29
     },
     {
@@ -8058,7 +8079,7 @@
       "name": "BitGo Mobile Apps Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:32Z",
+      "captured_at": "2026-12-09T21:22:18Z",
       "published_asset_count": 5
     },
     {
@@ -8431,7 +8452,7 @@
       "name": "Klaviyo Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/klaviyo-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:54Z",
+      "captured_at": "2026-12-09T21:33:40Z",
       "published_asset_count": 51
     },
     {
@@ -8552,7 +8573,7 @@
       "name": "Lightspeed Retail",
       "program_url": "https://bugcrowd.com/engagements/lightspeed-retail",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:54Z",
+      "captured_at": "2026-12-09T21:34:40Z",
       "published_asset_count": 15
     },
     {
@@ -8617,7 +8638,7 @@
       "name": "Luno Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/luno-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:30Z",
+      "captured_at": "2026-12-09T21:35:16Z",
       "published_asset_count": 7
     },
     {
@@ -8920,7 +8941,7 @@
       "name": "Majid Al Futtaim Customer Solutions",
       "program_url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:50Z",
+      "captured_at": "2026-12-09T21:35:36Z",
       "published_asset_count": 41
     },
     {
@@ -9078,7 +9099,7 @@
       "name": "Immutable Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/immutable",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:26Z",
+      "captured_at": "2026-12-09T21:32:12Z",
       "published_asset_count": 15
     },
     {
@@ -9258,7 +9279,7 @@
       "name": "Glean Technologies Public Engagement",
       "program_url": "https://bugcrowd.com/engagements/glean-technologies-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:04Z",
+      "captured_at": "2026-12-09T21:30:50Z",
       "published_asset_count": 5
     },
     {
@@ -9281,7 +9302,7 @@
       "name": "ProjectBalm",
       "program_url": "https://bugcrowd.com/engagements/projectbalm",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:32Z",
+      "captured_at": "2026-12-09T21:42:18Z",
       "published_asset_count": 1
     },
     {
@@ -9304,7 +9325,7 @@
       "name": "VR Public Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/vr-group-mbb-og1",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:36Z",
+      "captured_at": "2026-12-09T21:51:22Z",
       "published_asset_count": 1
     },
     {
@@ -9348,7 +9369,7 @@
       "name": "Revyz - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/revyz",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:00Z",
+      "captured_at": "2026-12-09T21:43:46Z",
       "published_asset_count": 4
     },
     {
@@ -9413,7 +9434,7 @@
       "name": "Flourish",
       "program_url": "https://bugcrowd.com/engagements/flourish",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:14Z",
+      "captured_at": "2026-12-09T21:30:00Z",
       "published_asset_count": 7
     },
     {
@@ -9754,7 +9775,7 @@
       "name": "Internet Brands Public",
       "program_url": "https://bugcrowd.com/engagements/internetbrands-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:50Z",
+      "captured_at": "2026-12-09T21:32:36Z",
       "published_asset_count": 28
     },
     {
@@ -9805,7 +9826,7 @@
       "name": "BOJA Consulting Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/boja",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:12Z",
+      "captured_at": "2026-12-09T21:22:58Z",
       "published_asset_count": 5
     },
     {
@@ -9940,7 +9961,7 @@
       "name": "ClassDojo",
       "program_url": "https://bugcrowd.com/engagements/classdojo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:25Z",
+      "captured_at": "2026-12-09T21:25:10Z",
       "published_asset_count": 17
     },
     {
@@ -10831,7 +10852,7 @@
       "name": "Atlassian-Built Apps",
       "program_url": "https://bugcrowd.com/engagements/atlassianapps",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:32Z",
+      "captured_at": "2026-12-09T22:06:16Z",
       "published_asset_count": 125
     },
     {
@@ -10868,7 +10889,7 @@
       "name": "FIS",
       "program_url": "https://bugcrowd.com/engagements/fis",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:06Z",
+      "captured_at": "2026-12-09T21:29:52Z",
       "published_asset_count": 3
     },
     {
@@ -10912,7 +10933,7 @@
       "name": "Imperva - Thales Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/imperva-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:30Z",
+      "captured_at": "2026-12-09T21:32:16Z",
       "published_asset_count": 4
     },
     {
@@ -11012,7 +11033,7 @@
       "name": "Entain Public Managed Bug Bounty Engagement 2024",
       "program_url": "https://bugcrowd.com/engagements/entain-public-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:58Z",
+      "captured_at": "2026-12-09T21:28:44Z",
       "published_asset_count": 12
     },
     {
@@ -11266,7 +11287,7 @@
       "name": "Northwestern Mutual - Public Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/northwestern-mutual-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:03:32Z",
+      "captured_at": "2026-12-09T21:38:18Z",
       "published_asset_count": 34
     },
     {
@@ -11583,7 +11604,7 @@
       "name": "AI | Apps+ Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/apps-plus2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:56Z",
+      "captured_at": "2026-12-09T22:05:40Z",
       "published_asset_count": 43
     },
     {
@@ -11634,7 +11655,7 @@
       "name": "eazyBI",
       "program_url": "https://bugcrowd.com/engagements/eazybi",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:34Z",
+      "captured_at": "2026-12-09T21:28:20Z",
       "published_asset_count": 5
     },
     {
@@ -11713,7 +11734,7 @@
       "name": "Izymes",
       "program_url": "https://bugcrowd.com/engagements/izymes",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:02Z",
+      "captured_at": "2026-12-09T21:32:48Z",
       "published_asset_count": 9
     },
     {
@@ -11848,7 +11869,7 @@
       "name": "Deviniti",
       "program_url": "https://bugcrowd.com/engagements/deviniti",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:30Z",
+      "captured_at": "2026-12-09T21:27:16Z",
       "published_asset_count": 17
     },
     {
@@ -11899,7 +11920,7 @@
       "name": "Soteri Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/soteri",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:26Z",
+      "captured_at": "2026-12-09T21:46:12Z",
       "published_asset_count": 5
     },
     {
@@ -12076,7 +12097,7 @@
       "name": "Cisco Networking",
       "program_url": "https://bugcrowd.com/engagements/cisconetworking",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:10Z",
+      "captured_at": "2026-12-09T21:24:56Z",
       "published_asset_count": 23
     },
     {
@@ -12106,7 +12127,7 @@
       "name": "Cappsule Sarl - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/cappsule-sarl",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:04Z",
+      "captured_at": "2026-12-09T21:23:50Z",
       "published_asset_count": 2
     },
     {
@@ -12262,7 +12283,7 @@
       "name": "Recorded Future Public Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/recorded-future-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:28Z",
+      "captured_at": "2026-12-09T21:43:14Z",
       "published_asset_count": 20
     },
     {
@@ -12299,7 +12320,7 @@
       "name": "Digital Rose's Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/digitalrose",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:54Z",
+      "captured_at": "2026-12-09T21:27:40Z",
       "published_asset_count": 3
     },
     {
@@ -12322,7 +12343,7 @@
       "name": "Ultra Mobile Retailer Portal Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/ultramobile-retailer-portal",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:26Z",
+      "captured_at": "2026-12-09T21:49:12Z",
       "published_asset_count": 1
     },
     {
@@ -12394,7 +12415,7 @@
       "name": "Sky Italy Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/sky-plc-mbb-og1",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:42Z",
+      "captured_at": "2026-12-09T21:45:28Z",
       "published_asset_count": 8
     },
     {
@@ -12452,7 +12473,7 @@
       "name": "Entain Game Logic Flaws Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/entain-glf-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:54Z",
+      "captured_at": "2026-12-09T21:28:40Z",
       "published_asset_count": 6
     },
     {
@@ -12489,7 +12510,7 @@
       "name": "SecureDrop",
       "program_url": "https://bugcrowd.com/engagements/freedomofpress",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:26Z",
+      "captured_at": "2026-12-09T21:30:12Z",
       "published_asset_count": 3
     },
     {
@@ -12568,7 +12589,7 @@
       "name": "Backblaze",
       "program_url": "https://bugcrowd.com/engagements/backblaze",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:46:40Z",
+      "captured_at": "2026-12-09T22:06:36Z",
       "published_asset_count": 9
     },
     {
@@ -12619,7 +12640,7 @@
       "name": "OSL Managed Public Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/osl-mbb-og1",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:32Z",
+      "captured_at": "2026-12-09T21:40:18Z",
       "published_asset_count": 5
     },
     {
@@ -12838,7 +12859,7 @@
       "name": "Bitdefender",
       "program_url": "https://bugcrowd.com/engagements/bitdefender",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:16Z",
+      "captured_at": "2026-12-09T21:22:02Z",
       "published_asset_count": 29
     },
     {
@@ -12903,7 +12924,7 @@
       "name": "Sky UK/ROI Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/sky-plc-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:38Z",
+      "captured_at": "2026-12-09T21:45:24Z",
       "published_asset_count": 7
     },
     {
@@ -12947,7 +12968,7 @@
       "name": "Jaanga Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/JaangaInc-mbb-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:44Z",
+      "captured_at": "2026-12-09T22:04:28Z",
       "published_asset_count": 4
     },
     {
@@ -13117,7 +13138,7 @@
       "name": "Keeper Security Public Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/keepersecurity",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:34Z",
+      "captured_at": "2026-12-09T21:33:20Z",
       "published_asset_count": 22
     },
     {
@@ -13280,7 +13301,7 @@
       "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:28Z",
+      "captured_at": "2026-12-09T21:51:14Z",
       "published_asset_count": 21
     },
     {
@@ -13422,7 +13443,7 @@
       "name": "Majid Al Futtaim Properties",
       "program_url": "https://bugcrowd.com/engagements/mallofemirates",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:54Z",
+      "captured_at": "2026-12-09T21:35:40Z",
       "published_asset_count": 18
     },
     {
@@ -13648,7 +13669,7 @@
       "name": "Just Eat Takeaway.com",
       "program_url": "https://bugcrowd.com/engagements/justeattakeaway",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:18Z",
+      "captured_at": "2026-12-09T21:33:04Z",
       "published_asset_count": 30
     },
     {
@@ -13699,7 +13720,7 @@
       "name": "Redmoon",
       "program_url": "https://bugcrowd.com/engagements/redmoon",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:37Z",
+      "captured_at": "2026-12-09T21:43:22Z",
       "published_asset_count": 5
     },
     {
@@ -13960,7 +13981,7 @@
       "name": "City of Vienna Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/city-of-vienna-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:20Z",
+      "captured_at": "2026-12-09T21:25:06Z",
       "published_asset_count": 35
     },
     {
@@ -14144,7 +14165,7 @@
       "name": "K15t",
       "program_url": "https://bugcrowd.com/engagements/k15t",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:22Z",
+      "captured_at": "2026-12-09T21:33:08Z",
       "published_asset_count": 24
     },
     {
@@ -14251,7 +14272,7 @@
       "name": "Bolt Technology OÜ",
       "program_url": "https://bugcrowd.com/engagements/bolt-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:16Z",
+      "captured_at": "2026-12-09T21:23:02Z",
       "published_asset_count": 13
     },
     {
@@ -14295,7 +14316,7 @@
       "name": "CodeAI",
       "program_url": "https://bugcrowd.com/engagements/codeorg",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:56Z",
+      "captured_at": "2026-12-09T21:25:42Z",
       "published_asset_count": 4
     },
     {
@@ -14437,7 +14458,7 @@
       "name": "Canva",
       "program_url": "https://bugcrowd.com/engagements/canva",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:00Z",
+      "captured_at": "2026-12-09T21:23:46Z",
       "published_asset_count": 18
     },
     {
@@ -14553,7 +14574,7 @@
       "name": "Infinite Athlete",
       "program_url": "https://bugcrowd.com/engagements/tempusex-public-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:58Z",
+      "captured_at": "2026-12-09T21:47:44Z",
       "published_asset_count": 5
     },
     {
@@ -14695,7 +14716,7 @@
       "name": "Octopus",
       "program_url": "https://bugcrowd.com/engagements/octopus-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:00Z",
+      "captured_at": "2026-12-09T21:38:46Z",
       "published_asset_count": 18
     },
     {
@@ -14718,7 +14739,7 @@
       "name": "celix Solutions GmbH Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/celix-solutions-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:24Z",
+      "captured_at": "2026-12-09T21:24:10Z",
       "published_asset_count": 1
     },
     {
@@ -14755,7 +14776,7 @@
       "name": "STAGIL Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/stagil",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:54Z",
+      "captured_at": "2026-12-09T21:46:40Z",
       "published_asset_count": 3
     },
     {
@@ -14925,7 +14946,7 @@
       "name": "Chime Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/chime",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:46Z",
+      "captured_at": "2026-12-09T21:24:32Z",
       "published_asset_count": 22
     },
     {
@@ -15109,7 +15130,7 @@
       "name": "Mattermost Public Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:26Z",
+      "captured_at": "2026-12-09T21:36:12Z",
       "published_asset_count": 24
     },
     {
@@ -15195,7 +15216,7 @@
       "name": "Hypixel Studios Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/hypixel-studios-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:02Z",
+      "captured_at": "2026-12-09T21:31:48Z",
       "published_asset_count": 10
     },
     {
@@ -15295,7 +15316,7 @@
       "name": "OpenSea Managed Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/opensea",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:48Z",
+      "captured_at": "2026-12-09T21:39:34Z",
       "published_asset_count": 12
     },
     {
@@ -15353,7 +15374,7 @@
       "name": "BrizoIT",
       "program_url": "https://bugcrowd.com/engagements/brizoit",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:24Z",
+      "captured_at": "2026-12-09T21:23:10Z",
       "published_asset_count": 6
     },
     {
@@ -15376,7 +15397,7 @@
       "name": "Pantheon",
       "program_url": "https://bugcrowd.com/engagements/pantheon",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:08Z",
+      "captured_at": "2026-12-09T21:40:54Z",
       "published_asset_count": 1
     },
     {
@@ -15448,7 +15469,7 @@
       "name": "Elementor: Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/elementor",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:42Z",
+      "captured_at": "2026-12-09T21:28:28Z",
       "published_asset_count": 8
     },
     {
@@ -16059,7 +16080,7 @@
       "name": "T-Mobile",
       "program_url": "https://bugcrowd.com/engagements/t-mobile",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:38Z",
+      "captured_at": "2026-12-09T21:47:24Z",
       "published_asset_count": 85
     },
     {
@@ -16194,7 +16215,7 @@
       "name": "Bloompeak's Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/bloompeak",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:04Z",
+      "captured_at": "2026-12-09T21:22:50Z",
       "published_asset_count": 17
     },
     {
@@ -16252,7 +16273,7 @@
       "name": "HotDoc",
       "program_url": "https://bugcrowd.com/engagements/hotdoc",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:42Z",
+      "captured_at": "2026-12-09T21:31:28Z",
       "published_asset_count": 6
     },
     {
@@ -16425,7 +16446,7 @@
       "name": "Broken Build Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/brokenbuild",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:28Z",
+      "captured_at": "2026-12-09T21:23:14Z",
       "published_asset_count": 10
     },
     {
@@ -16455,7 +16476,7 @@
       "name": "Gliffy",
       "program_url": "https://bugcrowd.com/engagements/gliffy",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:08Z",
+      "captured_at": "2026-12-09T21:30:54Z",
       "published_asset_count": 2
     },
     {
@@ -16695,7 +16716,7 @@
       "name": "Resolution",
       "program_url": "https://bugcrowd.com/engagements/resolutionde",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:52Z",
+      "captured_at": "2026-12-09T21:43:38Z",
       "published_asset_count": 32
     },
     {
@@ -16718,7 +16739,7 @@
       "name": "SpaceX/Starlink",
       "program_url": "https://bugcrowd.com/engagements/spacex",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:34Z",
+      "captured_at": "2026-12-09T21:46:20Z",
       "published_asset_count": 1
     },
     {
@@ -16783,7 +16804,7 @@
       "name": "Cloudinary",
       "program_url": "https://bugcrowd.com/engagements/cloudinary",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:32Z",
+      "captured_at": "2026-12-09T21:25:18Z",
       "published_asset_count": 7
     },
     {
@@ -16848,7 +16869,7 @@
       "name": "AppLiger",
       "program_url": "https://bugcrowd.com/engagements/appliger",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:52Z",
+      "captured_at": "2026-12-09T22:05:36Z",
       "published_asset_count": 7
     },
     {
@@ -16878,7 +16899,7 @@
       "name": "CoinDesk Mobile",
       "program_url": "https://bugcrowd.com/engagements/coindesk-mobile-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:04Z",
+      "captured_at": "2026-12-09T21:25:50Z",
       "published_asset_count": 2
     },
     {
@@ -16908,7 +16929,7 @@
       "name": "Electroneum Legacy Blockchain: EOL",
       "program_url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:38Z",
+      "captured_at": "2026-12-09T21:34:24Z",
       "published_asset_count": 2
     },
     {
@@ -17064,7 +17085,7 @@
       "name": "Ibotta",
       "program_url": "https://bugcrowd.com/engagements/ibotta",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:18Z",
+      "captured_at": "2026-12-09T21:32:04Z",
       "published_asset_count": 20
     },
     {
@@ -17108,7 +17129,7 @@
       "name": "Appsvio Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/appsvio",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:31:00Z",
+      "captured_at": "2026-12-09T22:05:44Z",
       "published_asset_count": 4
     },
     {
@@ -17271,7 +17292,7 @@
       "name": "Mastercard Public Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/mastercard",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:18Z",
+      "captured_at": "2026-12-09T21:36:04Z",
       "published_asset_count": 21
     },
     {
@@ -17301,7 +17322,7 @@
       "name": "Litew8 GmbH - Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/litew8",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:06Z",
+      "captured_at": "2026-12-09T21:34:52Z",
       "published_asset_count": 2
     },
     {
@@ -17506,7 +17527,7 @@
       "name": "SoundCloud",
       "program_url": "https://bugcrowd.com/engagements/soundcloud",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:30Z",
+      "captured_at": "2026-12-09T21:46:16Z",
       "published_asset_count": 27
     },
     {
@@ -17585,7 +17606,7 @@
       "name": "CoinDesk Data - Data API",
       "program_url": "https://bugcrowd.com/engagements/CCData-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:32Z",
+      "captured_at": "2026-12-09T22:04:16Z",
       "published_asset_count": 9
     },
     {
@@ -19239,7 +19260,7 @@
       "name": "Optus Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/optus-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:08Z",
+      "captured_at": "2026-12-09T21:39:54Z",
       "published_asset_count": 234
     },
     {
@@ -19381,7 +19402,7 @@
       "name": "Glassdoor Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/glassdoor-ogbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:01Z",
+      "captured_at": "2026-12-09T21:30:46Z",
       "published_asset_count": 18
     },
     {
@@ -19411,7 +19432,7 @@
       "name": "Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata",
       "program_url": "https://bugcrowd.com/engagements/tyler-tech-data-insights",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:05Z",
+      "captured_at": "2026-12-09T21:48:50Z",
       "published_asset_count": 2
     },
     {
@@ -20204,7 +20225,7 @@
       "name": "Opera Public Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/opera",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:52Z",
+      "captured_at": "2026-12-09T21:39:38Z",
       "published_asset_count": 111
     },
     {
@@ -20248,7 +20269,7 @@
       "name": "Ultra Mobile Public ECOMM 2025 Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/ultramobile-ecomm",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:14Z",
+      "captured_at": "2026-12-09T21:49:00Z",
       "published_asset_count": 4
     },
     {
@@ -20271,7 +20292,7 @@
       "name": "Raley Apps",
       "program_url": "https://bugcrowd.com/engagements/raleyapps",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:16Z",
+      "captured_at": "2026-12-09T21:43:02Z",
       "published_asset_count": 1
     },
     {
@@ -20301,7 +20322,7 @@
       "name": "Unisys Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/unisys-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:50Z",
+      "captured_at": "2026-12-09T21:49:36Z",
       "published_asset_count": 2
     },
     {
@@ -20534,7 +20555,7 @@
       "name": "Wise (ex-TransferWise)",
       "program_url": "https://bugcrowd.com/engagements/wise",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:17:04Z",
+      "captured_at": "2026-12-09T21:51:50Z",
       "published_asset_count": 31
     },
     {
@@ -20557,7 +20578,7 @@
       "name": "Snapbytes Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/snapbytes-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:06Z",
+      "captured_at": "2026-12-09T21:45:52Z",
       "published_asset_count": 1
     },
     {
@@ -20601,7 +20622,7 @@
       "name": "Opus Guard Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/opus-guard-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:16Z",
+      "captured_at": "2026-12-09T21:40:02Z",
       "published_asset_count": 4
     },
     {
@@ -20624,7 +20645,7 @@
       "name": "Dutch Beginners ZZP Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/dutch-beginners-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:22Z",
+      "captured_at": "2026-12-09T21:28:08Z",
       "published_asset_count": 1
     },
     {
@@ -20661,7 +20682,7 @@
       "name": "Onward Software Solutions Inc. - Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/onward-software-solutions-inc",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:32Z",
+      "captured_at": "2026-12-09T21:39:18Z",
       "published_asset_count": 3
     },
     {
@@ -20785,7 +20806,7 @@
       "name": "Aelbox Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/aelbox",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:08Z",
+      "captured_at": "2026-12-09T22:04:52Z",
       "published_asset_count": 1
     },
     {
@@ -20829,7 +20850,7 @@
       "name": "Kaleido",
       "program_url": "https://bugcrowd.com/engagements/kaleido",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:26Z",
+      "captured_at": "2026-12-09T21:33:12Z",
       "published_asset_count": 4
     },
     {
@@ -20880,7 +20901,7 @@
       "name": "Marvelution",
       "program_url": "https://bugcrowd.com/engagements/marvelutionbv",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:10Z",
+      "captured_at": "2026-12-09T21:35:56Z",
       "published_asset_count": 5
     },
     {
@@ -21113,7 +21134,7 @@
       "name": "SimpliSafe Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/simplisafe",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:26Z",
+      "captured_at": "2026-12-09T21:45:12Z",
       "published_asset_count": 31
     },
     {
@@ -21220,7 +21241,7 @@
       "name": "Pinterest",
       "program_url": "https://bugcrowd.com/engagements/pinterest",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:36Z",
+      "captured_at": "2026-12-09T21:41:22Z",
       "published_asset_count": 13
     },
     {
@@ -21382,15 +21403,15 @@
           "scope": "out"
         }
       ],
-      "source_url": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/5d8a1fe5-e043-4eb8-a662-ff8b122cc0e5.json",
+      "source_url": "https://bugcrowd.com/engagements/hpe-networking-product-public/changelog/6200d3f5-e4e5-4804-82e6-bc6f1b629654.json",
       "source_method": "public_bugcrowd_scope_groups",
       "scope_groups": 5,
-      "published_at": "2026-12-07T18:01:11.085Z",
+      "published_at": "2026-12-09T21:13:07.583Z",
       "platform": "Bugcrowd",
       "name": "HPE Networking Product Public Program",
       "program_url": "https://bugcrowd.com/engagements/hpe-networking-product-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:50Z",
+      "captured_at": "2026-12-09T21:31:36Z",
       "published_asset_count": 22
     },
     {
@@ -21441,7 +21462,7 @@
       "name": "Jora",
       "program_url": "https://bugcrowd.com/engagements/jora",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:58:14Z",
+      "captured_at": "2026-12-09T21:33:00Z",
       "published_asset_count": 5
     },
     {
@@ -21492,7 +21513,7 @@
       "name": "Railsware",
       "program_url": "https://bugcrowd.com/engagements/railsware",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:08Z",
+      "captured_at": "2026-12-09T21:42:54Z",
       "published_asset_count": 5
     },
     {
@@ -21620,7 +21641,7 @@
       "name": "Optimizely",
       "program_url": "https://bugcrowd.com/engagements/optimizely",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:04Z",
+      "captured_at": "2026-12-09T21:39:50Z",
       "published_asset_count": 16
     },
     {
@@ -21706,7 +21727,7 @@
       "name": "Presago Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/presago",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:12Z",
+      "captured_at": "2026-12-09T21:41:58Z",
       "published_asset_count": 10
     },
     {
@@ -21729,7 +21750,7 @@
       "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/deviewstudios-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:26Z",
+      "captured_at": "2026-12-09T21:27:12Z",
       "published_asset_count": 1
     },
     {
@@ -21801,7 +21822,7 @@
       "name": "Catapult Labs Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/catapultlabs",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:16Z",
+      "captured_at": "2026-12-09T21:24:02Z",
       "published_asset_count": 8
     },
     {
@@ -21915,7 +21936,7 @@
       "name": "Gearset: Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/gearset-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:52Z",
+      "captured_at": "2026-12-09T21:30:38Z",
       "published_asset_count": 14
     },
     {
@@ -21938,7 +21959,7 @@
       "name": "Navarambh",
       "program_url": "https://bugcrowd.com/engagements/navarambh",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:50Z",
+      "captured_at": "2026-12-09T21:37:36Z",
       "published_asset_count": 1
     },
     {
@@ -22125,7 +22146,7 @@
       "name": "The Hut Group: Public Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/hutgroup-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:58Z",
+      "captured_at": "2026-12-09T21:31:44Z",
       "published_asset_count": 8
     },
     {
@@ -22148,7 +22169,7 @@
       "name": "Fireblocks MPC Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:55:02Z",
+      "captured_at": "2026-12-09T21:29:48Z",
       "published_asset_count": 1
     },
     {
@@ -22206,7 +22227,7 @@
       "name": "Colined",
       "program_url": "https://bugcrowd.com/engagements/colined",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:12Z",
+      "captured_at": "2026-12-09T21:25:58Z",
       "published_asset_count": 6
     },
     {
@@ -22616,7 +22637,7 @@
       "name": "The Trade Desk",
       "program_url": "https://bugcrowd.com/engagements/thetradedesk-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:14Z",
+      "captured_at": "2026-12-09T21:48:00Z",
       "published_asset_count": 53
     },
     {
@@ -22653,7 +22674,7 @@
       "name": "Savignano Software Solutions Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/savignano",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:42Z",
+      "captured_at": "2026-12-09T21:44:28Z",
       "published_asset_count": 3
     },
     {
@@ -22718,7 +22739,7 @@
       "name": "Quizlet",
       "program_url": "https://bugcrowd.com/engagements/quizlet",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:56Z",
+      "captured_at": "2026-12-09T21:42:42Z",
       "published_asset_count": 7
     },
     {
@@ -22860,7 +22881,7 @@
       "name": "New Relic Public Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/newrelic-mbb-og-public",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:03:08Z",
+      "captured_at": "2026-12-09T21:37:54Z",
       "published_asset_count": 18
     },
     {
@@ -22988,7 +23009,7 @@
       "name": "codefortynine",
       "program_url": "https://bugcrowd.com/engagements/codefortynine",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:52Z",
+      "captured_at": "2026-12-09T21:25:38Z",
       "published_asset_count": 16
     },
     {
@@ -23123,7 +23144,7 @@
       "name": "Indeed",
       "program_url": "https://bugcrowd.com/engagements/indeed",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:34Z",
+      "captured_at": "2026-12-09T21:32:20Z",
       "published_asset_count": 17
     },
     {
@@ -23258,7 +23279,7 @@
       "name": "NEOGOV Public Assets",
       "program_url": "https://bugcrowd.com/engagements/neohrms",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:03:00Z",
+      "captured_at": "2026-12-09T21:37:46Z",
       "published_asset_count": 17
     },
     {
@@ -23302,7 +23323,7 @@
       "name": "Bitdefender Box v2",
       "program_url": "https://bugcrowd.com/engagements/bitdefenderbox2",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:20Z",
+      "captured_at": "2026-12-09T21:22:06Z",
       "published_asset_count": 4
     },
     {
@@ -23404,7 +23425,7 @@
       "name": "Bullish Exchange",
       "program_url": "https://bugcrowd.com/engagements/bullish-exchange",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:44Z",
+      "captured_at": "2026-12-09T21:23:30Z",
       "published_asset_count": 3
     },
     {
@@ -24533,7 +24554,7 @@
       "name": "REA Group | realestate.com.au, realcommercial.com.au, property.com.au",
       "program_url": "https://bugcrowd.com/engagements/rea-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:08:24Z",
+      "captured_at": "2026-12-09T21:43:10Z",
       "published_asset_count": 159
     },
     {
@@ -24642,7 +24663,7 @@
       "name": "SaaSJet",
       "program_url": "https://bugcrowd.com/engagements/saasjet",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:26Z",
+      "captured_at": "2026-12-09T21:44:12Z",
       "published_asset_count": 10
     },
     {
@@ -24665,7 +24686,7 @@
       "name": "Okapya",
       "program_url": "https://bugcrowd.com/engagements/okapya",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:12Z",
+      "captured_at": "2026-12-09T21:38:58Z",
       "published_asset_count": 1
     },
     {
@@ -24942,7 +24963,7 @@
       "name": "TheFork Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/thefork-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:10Z",
+      "captured_at": "2026-12-09T21:47:56Z",
       "published_asset_count": 27
     },
     {
@@ -25063,7 +25084,7 @@
       "name": "Stiltsoft",
       "program_url": "https://bugcrowd.com/engagements/stiltsoft",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:14Z",
+      "captured_at": "2026-12-09T21:47:00Z",
       "published_asset_count": 15
     },
     {
@@ -25114,7 +25135,7 @@
       "name": "Safety Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/openai-safety",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:04:40Z",
+      "captured_at": "2026-12-09T21:39:26Z",
       "published_asset_count": 5
     },
     {
@@ -25179,7 +25200,7 @@
       "name": "HeroCoders Apps",
       "program_url": "https://bugcrowd.com/engagements/herocoders",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:56:30Z",
+      "captured_at": "2026-12-09T21:31:16Z",
       "published_asset_count": 7
     },
     {
@@ -25475,7 +25496,7 @@
       "name": "Origin Energy",
       "program_url": "https://bugcrowd.com/engagements/originenergy-og1",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:28Z",
+      "captured_at": "2026-12-09T21:40:14Z",
       "published_asset_count": 40
     },
     {
@@ -25687,7 +25708,7 @@
       "name": "iRobot",
       "program_url": "https://bugcrowd.com/engagements/irobot",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:57:58Z",
+      "captured_at": "2026-12-09T21:32:44Z",
       "published_asset_count": 28
     },
     {
@@ -25836,7 +25857,7 @@
       "name": "Viator",
       "program_url": "https://bugcrowd.com/engagements/viator",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:00Z",
+      "captured_at": "2026-12-09T21:50:46Z",
       "published_asset_count": 19
     },
     {
@@ -25873,7 +25894,7 @@
       "name": "DevAcrobats",
       "program_url": "https://bugcrowd.com/engagements/devacrobats-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:22Z",
+      "captured_at": "2026-12-09T21:27:08Z",
       "published_asset_count": 3
     },
     {
@@ -25952,7 +25973,7 @@
       "name": "Unity Technologies",
       "program_url": "https://bugcrowd.com/engagements/unity",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:15:02Z",
+      "captured_at": "2026-12-09T21:49:48Z",
       "published_asset_count": 9
     },
     {
@@ -26101,7 +26122,7 @@
       "name": "Bitpanda Ongoing Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/bitpanda-og-bb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:36Z",
+      "captured_at": "2026-12-09T21:22:22Z",
       "published_asset_count": 19
     },
     {
@@ -26152,7 +26173,7 @@
       "name": "SnapNames Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/snapnames",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:10Z",
+      "captured_at": "2026-12-09T21:45:56Z",
       "published_asset_count": 5
     },
     {
@@ -26210,7 +26231,7 @@
       "name": "Appliances - Barracuda Networks, Inc.",
       "program_url": "https://bugcrowd.com/engagements/barracuda",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T18:46:48Z",
+      "captured_at": "2026-12-09T21:21:34Z",
       "published_asset_count": 6
     },
     {
@@ -26275,7 +26296,7 @@
       "name": "Opsgenie",
       "program_url": "https://bugcrowd.com/engagements/opsgenie",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:00Z",
+      "captured_at": "2026-12-09T21:39:46Z",
       "published_asset_count": 7
     },
     {
@@ -26382,7 +26403,7 @@
       "name": "55 Degrees",
       "program_url": "https://bugcrowd.com/engagements/fiftyfivedegrees",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:46Z",
+      "captured_at": "2026-12-09T21:29:32Z",
       "published_asset_count": 13
     },
     {
@@ -26496,7 +26517,7 @@
       "name": "Dell Technologies Application Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/dell-com",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:52:06Z",
+      "captured_at": "2026-12-09T21:26:52Z",
       "published_asset_count": 14
     },
     {
@@ -26519,7 +26540,7 @@
       "name": "Xopero Software S.A. Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/xopero-software-marketplace",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:17:24Z",
+      "captured_at": "2026-12-09T21:52:10Z",
       "published_asset_count": 1
     },
     {
@@ -26906,7 +26927,7 @@
       "name": "Tripadvisor",
       "program_url": "https://bugcrowd.com/engagements/tripadvisor-bb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:50Z",
+      "captured_at": "2026-12-09T21:48:36Z",
       "published_asset_count": 53
     },
     {
@@ -26936,7 +26957,7 @@
       "name": "Ultra Mobile Mobile Apps Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/ultramobile-mobile-apps",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:18Z",
+      "captured_at": "2026-12-09T21:49:04Z",
       "published_asset_count": 2
     },
     {
@@ -26973,7 +26994,7 @@
       "name": "Meetical",
       "program_url": "https://bugcrowd.com/engagements/meetical",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:01:42Z",
+      "captured_at": "2026-12-09T21:36:28Z",
       "duplicate_source_rows": 1,
       "published_asset_count": 4
     },
@@ -27046,7 +27067,7 @@
       "name": "ClickHouse",
       "program_url": "https://bugcrowd.com/engagements/clickhouse",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:28Z",
+      "captured_at": "2026-12-09T21:25:14Z",
       "published_asset_count": 8
     },
     {
@@ -27148,7 +27169,7 @@
       "name": "Creativas",
       "program_url": "https://bugcrowd.com/engagements/creativas",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:51:50Z",
+      "captured_at": "2026-12-09T21:26:36Z",
       "published_asset_count": 5
     },
     {
@@ -27178,7 +27199,7 @@
       "name": "Navan",
       "program_url": "https://bugcrowd.com/engagements/navan",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:46Z",
+      "captured_at": "2026-12-09T21:37:32Z",
       "published_asset_count": 2
     },
     {
@@ -27229,7 +27250,7 @@
       "name": "Majid Al Futtaim Retail",
       "program_url": "https://bugcrowd.com/engagements/carrefour",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:49:08Z",
+      "captured_at": "2026-12-09T21:23:54Z",
       "published_asset_count": 5
     },
     {
@@ -27588,7 +27609,7 @@
       "name": "USAA",
       "program_url": "https://bugcrowd.com/engagements/usaa",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:15:14Z",
+      "captured_at": "2026-12-09T21:50:00Z",
       "published_asset_count": 49
     },
     {
@@ -27660,7 +27681,7 @@
       "name": "RV Softwares Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/rv-softwares",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:22Z",
+      "captured_at": "2026-12-09T21:44:08Z",
       "published_asset_count": 8
     },
     {
@@ -27690,7 +27711,7 @@
       "name": "Statuspage",
       "program_url": "https://bugcrowd.com/engagements/statuspage",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:12:06Z",
+      "captured_at": "2026-12-09T21:46:52Z",
       "published_asset_count": 2
     },
     {
@@ -27881,7 +27902,7 @@
       "name": "Tesla",
       "program_url": "https://bugcrowd.com/engagements/tesla",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:13:02Z",
+      "captured_at": "2026-12-09T21:47:48Z",
       "published_asset_count": 25
     },
     {
@@ -27967,7 +27988,7 @@
       "name": "QuintoAndar Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/quintoandar",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:44Z",
+      "captured_at": "2026-12-09T21:42:30Z",
       "published_asset_count": 10
     },
     {
@@ -27990,7 +28011,7 @@
       "name": "APTIS",
       "program_url": "https://bugcrowd.com/engagements/epicsumup",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:10Z",
+      "captured_at": "2026-12-09T21:28:56Z",
       "published_asset_count": 1
     },
     {
@@ -28048,7 +28069,7 @@
       "name": "Majid Al Futtaim Entertainment",
       "program_url": "https://bugcrowd.com/engagements/vox",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:16:32Z",
+      "captured_at": "2026-12-09T21:51:18Z",
       "published_asset_count": 6
     },
     {
@@ -28078,7 +28099,7 @@
       "name": "Felix Health Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/felix-health-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:38Z",
+      "captured_at": "2026-12-09T21:29:24Z",
       "published_asset_count": 2
     },
     {
@@ -28108,7 +28129,7 @@
       "name": "SecureFlag Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/secureflag-mbb-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:58Z",
+      "captured_at": "2026-12-09T21:44:44Z",
       "published_asset_count": 2
     },
     {
@@ -28285,7 +28306,7 @@
       "name": "Sophos",
       "program_url": "https://bugcrowd.com/engagements/sophos",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:22Z",
+      "captured_at": "2026-12-09T21:46:08Z",
       "published_asset_count": 23
     },
     {
@@ -28336,7 +28357,7 @@
       "name": "Blockchain.com Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/blockchain-dot-com",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:52Z",
+      "captured_at": "2026-12-09T21:22:38Z",
       "published_asset_count": 5
     },
     {
@@ -28688,7 +28709,7 @@
       "name": "Monash University Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/monash-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:06Z",
+      "captured_at": "2026-12-09T21:36:52Z",
       "published_asset_count": 48
     },
     {
@@ -28699,48 +28720,62 @@
           "name": "community.myfitnesspal.com",
           "asset_type": "website",
           "location": "https://community.myfitnesspal.com",
-          "group": "Out of Scope",
+          "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
           "scope": "out"
         },
         {
           "name": "community-stage.myfitnesspal.com",
           "asset_type": "website",
           "location": "https://community-stage.myfitnesspal.com",
-          "group": "Out of Scope",
+          "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
           "scope": "out"
         },
         {
           "name": "com.myfitnesspal.android",
           "asset_type": "android",
           "location": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
-          "group": "Mobile application (High priority targets)",
+          "group": "Mobile applications",
           "scope": "in"
         },
         {
           "name": "iOS App",
           "asset_type": "ios",
           "location": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
-          "group": "Mobile application (High priority targets)",
+          "group": "Mobile applications",
+          "scope": "in"
+        },
+        {
+          "name": "Blog",
+          "asset_type": "website",
+          "location": "https://blog.myfitnesspal.com",
+          "group": "Non-Hosted Web Applications",
+          "scope": "in"
+        },
+        {
+          "name": "News",
+          "asset_type": "website",
+          "location": "https://news.myfitnesspal.com",
+          "group": "Non-Hosted Web Applications",
           "scope": "in"
         },
         {
           "name": "*.myfitnesspal.com",
           "asset_type": "website",
           "location": null,
-          "group": "In Scope Targets (Regular)",
+          "group": "MyFitnessPal Hosts, Website & APIs",
           "scope": "in"
         }
       ],
-      "source_url": "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/51bde1a9-f3e2-44b2-ba5b-55af984be7f2.json",
+      "source_url": "https://bugcrowd.com/engagements/myfitnesspal-mbb/changelog/040aa6f8-1c31-4421-bf7d-798b13a2bc72.json",
       "source_method": "public_bugcrowd_scope_groups",
-      "scope_groups": 3,
-      "published_at": "2025-09-24T19:40:03.554Z",
+      "scope_groups": 4,
+      "published_at": "2026-12-09T17:26:04.505Z",
       "platform": "Bugcrowd",
       "name": "MyFitnessPal Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/myfitnesspal-mbb",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:02:30Z",
-      "published_asset_count": 5
+      "captured_at": "2026-12-09T21:37:16Z",
+      "published_asset_count": 7
     },
     {
       "listing_id": "bugcrowd-ed73386dabe2aacd",
@@ -28762,7 +28797,7 @@
       "name": "Skroutz Public Managed Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/skroutz",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:34Z",
+      "captured_at": "2026-12-09T21:45:20Z",
       "published_asset_count": 1
     },
     {
@@ -28869,7 +28904,7 @@
       "name": "KuCoin Managed Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/kucoin",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:10Z",
+      "captured_at": "2026-12-09T21:33:56Z",
       "published_asset_count": 13
     },
     {
@@ -28944,7 +28979,7 @@
       "name": "Programmer Hat Marketplace Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/programmer-hat-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:07:16Z",
+      "captured_at": "2026-12-09T21:42:02Z",
       "published_asset_count": 6
     },
     {
@@ -28995,7 +29030,7 @@
       "name": "Wyze Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/wyze",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:17:12Z",
+      "captured_at": "2026-12-09T21:51:58Z",
       "published_asset_count": 5
     },
     {
@@ -29134,7 +29169,7 @@
       "name": "Octopus Deploy",
       "program_url": "https://bugcrowd.com/engagements/octopus-deploy",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:03:56Z",
+      "captured_at": "2026-12-09T21:38:42Z",
       "published_asset_count": 2
     },
     {
@@ -29185,7 +29220,7 @@
       "name": "codeclou GmbH",
       "program_url": "https://bugcrowd.com/engagements/codeclou",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:50:48Z",
+      "captured_at": "2026-12-09T21:25:34Z",
       "published_asset_count": 5
     },
     {
@@ -29504,7 +29539,7 @@
       "name": "OST Consulting SRL Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/ost-consulting-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:05:40Z",
+      "captured_at": "2026-12-09T21:40:26Z",
       "published_asset_count": 4
     },
     {
@@ -29541,7 +29576,7 @@
       "name": "Certinia (formerly FinancialForce)",
       "program_url": "https://bugcrowd.com/engagements/financialforce",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:54:54Z",
+      "captured_at": "2026-12-09T21:29:40Z",
       "published_asset_count": 3
     },
     {
@@ -29732,7 +29767,7 @@
       "name": "SAP Invitational Bug Bounty Program",
       "program_url": "https://bugcrowd.com/engagements/sap-private-invite",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:09:38Z",
+      "captured_at": "2026-12-09T21:44:24Z",
       "published_asset_count": 25
     },
     {
@@ -30030,7 +30065,7 @@
       "name": "Binance",
       "program_url": "https://bugcrowd.com/engagements/binance",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:47:12Z",
+      "captured_at": "2026-12-09T21:21:58Z",
       "published_asset_count": 31
     },
     {
@@ -30151,7 +30186,7 @@
       "name": "Akeles Marketplace Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/akeles",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:30:32Z",
+      "captured_at": "2026-12-09T22:05:16Z",
       "published_asset_count": 15
     },
     {
@@ -30365,7 +30400,7 @@
       "name": "SEEK",
       "program_url": "https://bugcrowd.com/engagements/seek",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:02Z",
+      "captured_at": "2026-12-09T21:44:49Z",
       "published_asset_count": 18
     },
     {
@@ -30388,7 +30423,7 @@
       "name": "Pexels",
       "program_url": "https://bugcrowd.com/engagements/pexels",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:28Z",
+      "captured_at": "2026-12-09T21:41:14Z",
       "published_asset_count": 1
     },
     {
@@ -30540,7 +30575,7 @@
       "name": "SolDevelo",
       "program_url": "https://bugcrowd.com/engagements/soldevelo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:11:14Z",
+      "captured_at": "2026-12-09T21:46:00Z",
       "published_asset_count": 8
     },
     {
@@ -30787,7 +30822,7 @@
       "name": "Kohl's",
       "program_url": "https://bugcrowd.com/engagements/kohls",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:59:02Z",
+      "captured_at": "2026-12-09T21:33:48Z",
       "published_asset_count": 33
     },
     {
@@ -30831,7 +30866,7 @@
       "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/browserstack-market",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:32Z",
+      "captured_at": "2026-12-09T21:23:18Z",
       "published_asset_count": 4
     },
     {
@@ -31008,7 +31043,7 @@
       "name": "Linktree",
       "program_url": "https://bugcrowd.com/engagements/linktree-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:00:02Z",
+      "captured_at": "2026-12-09T21:34:48Z",
       "published_asset_count": 23
     },
     {
@@ -31185,7 +31220,7 @@
       "name": "20 Minuten",
       "program_url": "https://bugcrowd.com/engagements/twentyminuten",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:14:00Z",
+      "captured_at": "2026-12-09T21:48:46Z",
       "published_asset_count": 23
     },
     {
@@ -31250,7 +31285,7 @@
       "name": "Blofin Crypto Managed Bug Bounty Engagement",
       "program_url": "https://bugcrowd.com/engagements/blofin-crypto-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:48:00Z",
+      "captured_at": "2026-12-09T21:22:46Z",
       "published_asset_count": 7
     },
     {
@@ -31287,7 +31322,7 @@
       "name": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain",
       "program_url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:10:58Z",
+      "captured_at": "2026-12-09T21:45:44Z",
       "published_asset_count": 3
     },
     {
@@ -31431,7 +31466,7 @@
       "name": "Elements",
       "program_url": "https://bugcrowd.com/engagements/elements",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T18:53:46Z",
+      "captured_at": "2026-12-09T21:28:32Z",
       "published_asset_count": 8
     },
     {
@@ -31482,7 +31517,7 @@
       "name": "PlanetHoster Bug Bounty",
       "program_url": "https://bugcrowd.com/engagements/planethosterinc",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:06:44Z",
+      "captured_at": "2026-12-09T21:41:30Z",
       "published_asset_count": 5
     },
     {
@@ -31790,7 +31825,7 @@
       "name": "MetaMask",
       "program_url": "https://hackerone.com/metamask?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:54Z",
+      "captured_at": "2026-12-09T21:56:41Z",
       "published_asset_count": 35
     },
     {
@@ -32205,7 +32240,7 @@
       "name": "PayPal",
       "program_url": "https://hackerone.com/paypal?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:22:36Z",
+      "captured_at": "2026-12-09T21:57:23Z",
       "published_asset_count": 50
     },
     {
@@ -32332,7 +32367,7 @@
       "name": "Walt.io",
       "program_url": "https://hackerone.com/walt_io?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:55Z",
+      "captured_at": "2026-12-09T21:59:37Z",
       "published_asset_count": 14
     },
     {
@@ -33131,7 +33166,7 @@
       "name": "Dyson",
       "program_url": "https://hackerone.com/dyson?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:54Z",
+      "captured_at": "2026-12-09T21:54:41Z",
       "published_asset_count": 98
     },
     {
@@ -34199,7 +34234,7 @@
       "name": "Amazon Vulnerability Research Program",
       "program_url": "https://hackerone.com/amazonvrp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:20Z",
+      "captured_at": "2026-12-09T21:53:07Z",
       "published_asset_count": 130
     },
     {
@@ -34403,7 +34438,7 @@
       "name": "CLEAR",
       "program_url": "https://hackerone.com/clear?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:10Z",
+      "captured_at": "2026-12-09T21:53:57Z",
       "published_asset_count": 21
     },
     {
@@ -34564,7 +34599,7 @@
       "name": "Yelp",
       "program_url": "https://hackerone.com/yelp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:19Z",
+      "captured_at": "2026-12-09T22:00:01Z",
       "published_asset_count": 15
     },
     {
@@ -34696,7 +34731,7 @@
       "name": "Databricks",
       "program_url": "https://hackerone.com/databricks?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:38Z",
+      "captured_at": "2026-12-09T21:54:25Z",
       "published_asset_count": 13
     },
     {
@@ -34783,7 +34818,7 @@
       "name": "WisdomTree, Inc.",
       "program_url": "https://hackerone.com/wisdomtree?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:07Z",
+      "captured_at": "2026-12-09T21:59:49Z",
       "published_asset_count": 9
     },
     {
@@ -34902,7 +34937,7 @@
       "name": "Yoti",
       "program_url": "https://hackerone.com/yoti?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:21Z",
+      "captured_at": "2026-12-09T22:00:04Z",
       "published_asset_count": 13
     },
     {
@@ -35037,7 +35072,7 @@
       "name": "d-you App & German EUDI Wallet Ecosystem",
       "program_url": "https://hackerone.com/common_codes?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:20Z",
+      "captured_at": "2026-12-09T21:54:07Z",
       "published_asset_count": 15
     },
     {
@@ -35092,7 +35127,7 @@
       "name": "Mergify",
       "program_url": "https://hackerone.com/mergify?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:52Z",
+      "captured_at": "2026-12-09T21:56:39Z",
       "published_asset_count": 5
     },
     {
@@ -35307,7 +35342,7 @@
       "name": "Ripio",
       "program_url": "https://hackerone.com/ripio?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:18Z",
+      "captured_at": "2026-12-09T21:58:03Z",
       "published_asset_count": 25
     },
     {
@@ -36044,7 +36079,7 @@
       "name": "MercadoLibre",
       "program_url": "https://hackerone.com/mercadolibre?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:50Z",
+      "captured_at": "2026-12-09T21:56:37Z",
       "published_asset_count": 87
     },
     {
@@ -36251,7 +36286,7 @@
       "name": "PlayStation",
       "program_url": "https://hackerone.com/playstation?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:46Z",
+      "captured_at": "2026-12-09T21:57:33Z",
       "published_asset_count": 24
     },
     {
@@ -36362,7 +36397,7 @@
       "name": "Chaturbate",
       "program_url": "https://hackerone.com/chaturbate?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:04Z",
+      "captured_at": "2026-12-09T21:53:51Z",
       "published_asset_count": 12
     },
     {
@@ -36473,7 +36508,7 @@
       "name": "Doppler",
       "program_url": "https://hackerone.com/doppler?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:50Z",
+      "captured_at": "2026-12-09T21:54:37Z",
       "published_asset_count": 12
     },
     {
@@ -36552,7 +36587,7 @@
       "name": "FloQast",
       "program_url": "https://hackerone.com/floqast?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:32Z",
+      "captured_at": "2026-12-09T21:55:19Z",
       "published_asset_count": 8
     },
     {
@@ -36999,7 +37034,7 @@
       "name": "Spotify",
       "program_url": "https://hackerone.com/spotify?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:55Z",
+      "captured_at": "2026-12-09T21:58:37Z",
       "published_asset_count": 54
     },
     {
@@ -37096,7 +37131,7 @@
       "name": "SHEIN",
       "program_url": "https://hackerone.com/shein?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:41Z",
+      "captured_at": "2026-12-09T21:58:23Z",
       "published_asset_count": 7
     },
     {
@@ -37276,7 +37311,7 @@
       "name": "DoorDash",
       "program_url": "https://hackerone.com/doordash?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:48Z",
+      "captured_at": "2026-12-09T21:54:35Z",
       "published_asset_count": 19
     },
     {
@@ -37299,7 +37334,7 @@
       "name": "Tor",
       "program_url": "https://hackerone.com/torproject?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:21Z",
+      "captured_at": "2026-12-09T21:59:04Z",
       "published_asset_count": 1
     },
     {
@@ -37460,7 +37495,7 @@
       "name": "Redox",
       "program_url": "https://hackerone.com/redox_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:08Z",
+      "captured_at": "2026-12-09T21:57:53Z",
       "published_asset_count": 15
     },
     {
@@ -37483,7 +37518,7 @@
       "name": "TRON DAO",
       "program_url": "https://hackerone.com/tron_dao?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:27Z",
+      "captured_at": "2026-12-09T21:59:09Z",
       "published_asset_count": 1
     },
     {
@@ -38065,7 +38100,7 @@
       "name": "Xiaomi",
       "program_url": "https://hackerone.com/xiaomi?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:15Z",
+      "captured_at": "2026-12-09T21:59:57Z",
       "published_asset_count": 66
     },
     {
@@ -38165,7 +38200,7 @@
       "name": "Figma",
       "program_url": "https://hackerone.com/figma?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:24Z",
+      "captured_at": "2026-12-09T21:55:11Z",
       "published_asset_count": 9
     },
     {
@@ -38297,7 +38332,7 @@
       "name": "Deribit",
       "program_url": "https://hackerone.com/deribit?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:40Z",
+      "captured_at": "2026-12-09T21:54:27Z",
       "published_asset_count": 13
     },
     {
@@ -38424,7 +38459,7 @@
       "name": "Wells Fargo Bounty",
       "program_url": "https://hackerone.com/wellsfargo-bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:59Z",
+      "captured_at": "2026-12-09T21:59:41Z",
       "published_asset_count": 14
     },
     {
@@ -39559,7 +39594,7 @@
       "name": "8x8",
       "program_url": "https://hackerone.com/8x8-bounty?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:04Z",
+      "captured_at": "2026-12-09T21:52:50Z",
       "published_asset_count": 140
     },
     {
@@ -39603,7 +39638,7 @@
       "name": "Sheer",
       "program_url": "https://hackerone.com/sheer_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:39Z",
+      "captured_at": "2026-12-09T21:58:21Z",
       "published_asset_count": 2
     },
     {
@@ -39687,7 +39722,7 @@
       "name": "Starbucks Japan",
       "program_url": "https://hackerone.com/starbucks_japan?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:01Z",
+      "captured_at": "2026-12-09T21:58:43Z",
       "published_asset_count": 7
     },
     {
@@ -40507,7 +40542,7 @@
       "name": "Marriott Bug Bounty Program",
       "program_url": "https://hackerone.com/marriott?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:44Z",
+      "captured_at": "2026-12-09T21:56:31Z",
       "published_asset_count": 99
     },
     {
@@ -40666,7 +40701,7 @@
       "name": "23andMe Bug Bounty",
       "program_url": "https://hackerone.com/23andme_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:01Z",
+      "captured_at": "2026-12-09T21:52:47Z",
       "published_asset_count": 18
     },
     {
@@ -40753,7 +40788,7 @@
       "name": "Nintendo",
       "program_url": "https://hackerone.com/nintendo?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:20Z",
+      "captured_at": "2026-12-09T21:57:07Z",
       "published_asset_count": 9
     },
     {
@@ -40880,7 +40915,7 @@
       "name": "Wickr",
       "program_url": "https://hackerone.com/wickr?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:25:05Z",
+      "captured_at": "2026-12-09T21:59:47Z",
       "published_asset_count": 14
     },
     {
@@ -41151,7 +41186,7 @@
       "name": "Kiwi.com",
       "program_url": "https://hackerone.com/kiwicom?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:18Z",
+      "captured_at": "2026-12-09T21:56:05Z",
       "published_asset_count": 32
     },
     {
@@ -41395,7 +41430,7 @@
       "name": "Circle",
       "program_url": "https://hackerone.com/circle-bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:08Z",
+      "captured_at": "2026-12-09T21:53:54Z",
       "published_asset_count": 27
     },
     {
@@ -41567,7 +41602,7 @@
       "name": "Airtable",
       "program_url": "https://hackerone.com/airtable?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:16Z",
+      "captured_at": "2026-12-09T21:53:03Z",
       "published_asset_count": 18
     },
     {
@@ -41670,7 +41705,7 @@
       "name": "The Browser Company of NYC",
       "program_url": "https://hackerone.com/bcny?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:40Z",
+      "captured_at": "2026-12-09T21:53:27Z",
       "published_asset_count": 11
     },
     {
@@ -41882,7 +41917,7 @@
       "name": "Acronis",
       "program_url": "https://hackerone.com/acronis?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:08Z",
+      "captured_at": "2026-12-09T21:52:55Z",
       "published_asset_count": 23
     },
     {
@@ -41913,7 +41948,7 @@
       "name": "ALSCO",
       "program_url": "https://hackerone.com/alsco?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:18Z",
+      "captured_at": "2026-12-09T21:53:05Z",
       "published_asset_count": 2
     },
     {
@@ -42032,7 +42067,7 @@
       "name": "Plaid",
       "program_url": "https://hackerone.com/plaid?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:44Z",
+      "captured_at": "2026-12-09T21:57:31Z",
       "published_asset_count": 13
     },
     {
@@ -42311,7 +42346,7 @@
       "name": "Early Warning",
       "program_url": "https://hackerone.com/early_warning?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:56Z",
+      "captured_at": "2026-12-09T21:54:43Z",
       "published_asset_count": 33
     },
     {
@@ -42560,7 +42595,7 @@
       "name": "Insightly",
       "program_url": "https://hackerone.com/insightly?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:06Z",
+      "captured_at": "2026-12-09T21:55:53Z",
       "published_asset_count": 26
     },
     {
@@ -42703,7 +42738,7 @@
       "name": "3CX",
       "program_url": "https://hackerone.com/3cx?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:02Z",
+      "captured_at": "2026-12-09T21:52:49Z",
       "published_asset_count": 16
     },
     {
@@ -42998,7 +43033,7 @@
       "name": "Airbnb",
       "program_url": "https://hackerone.com/airbnb?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:18:15Z",
+      "captured_at": "2026-12-09T21:53:00Z",
       "published_asset_count": 35
     },
     {
@@ -43230,7 +43265,7 @@
       "name": "Wealthsimple",
       "program_url": "https://hackerone.com/wealthsimple?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:57Z",
+      "captured_at": "2026-12-09T21:59:39Z",
       "published_asset_count": 19
     },
     {
@@ -43594,6 +43629,14 @@
           "group": null,
           "scope": "in",
           "bounty_eligible": true
+        },
+        {
+          "name": "*.napoleongames.ro",
+          "asset_type": "WILDCARD",
+          "location": null,
+          "group": null,
+          "scope": "in",
+          "bounty_eligible": true
         }
       ],
       "source_url": "https://hackerone.com/teams/superbet/assets/download_csv.csv",
@@ -43602,8 +43645,8 @@
       "name": "Superbet",
       "program_url": "https://hackerone.com/superbet?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:07Z",
-      "published_asset_count": 43
+      "captured_at": "2026-12-09T21:58:49Z",
+      "published_asset_count": 44
     },
     {
       "listing_id": "hackerone-25ca9cfe286e4e38",
@@ -43727,7 +43770,7 @@
       "name": "Affirm",
       "program_url": "https://hackerone.com/affirm?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:10Z",
+      "captured_at": "2026-12-09T21:52:57Z",
       "published_asset_count": 4
     },
     {
@@ -44262,7 +44305,7 @@
       "name": "Playtika",
       "program_url": "https://hackerone.com/playtika?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:48Z",
+      "captured_at": "2026-12-09T21:57:35Z",
       "published_asset_count": 65
     },
     {
@@ -44410,7 +44453,7 @@
       "name": "EXNESS",
       "program_url": "https://hackerone.com/exness?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:12Z",
+      "captured_at": "2026-12-09T21:54:59Z",
       "published_asset_count": 15
     },
     {
@@ -44689,7 +44732,7 @@
       "name": "WordPress",
       "program_url": "https://hackerone.com/wordpress?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:11Z",
+      "captured_at": "2026-12-09T21:59:53Z",
       "published_asset_count": 33
     },
     {
@@ -45272,7 +45315,7 @@
       "name": "ForeScout Technologies",
       "program_url": "https://hackerone.com/forescout_technologies?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:36Z",
+      "captured_at": "2026-12-09T21:55:23Z",
       "published_asset_count": 71
     },
     {
@@ -45417,7 +45460,7 @@
       "name": "Tinder",
       "program_url": "https://hackerone.com/tinder?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:18Z",
+      "captured_at": "2026-12-09T21:58:59Z",
       "published_asset_count": 13
     },
     {
@@ -46024,7 +46067,7 @@
       "name": "Remitly",
       "program_url": "https://hackerone.com/remitly?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:12Z",
+      "captured_at": "2026-12-09T21:57:57Z",
       "published_asset_count": 74
     },
     {
@@ -46185,7 +46228,7 @@
       "name": "Payoneer",
       "program_url": "https://hackerone.com/payoneer?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:34Z",
+      "captured_at": "2026-12-09T21:57:21Z",
       "published_asset_count": 15
     },
     {
@@ -46328,7 +46371,7 @@
       "name": "Faraday, Inc.",
       "program_url": "https://hackerone.com/faraday_inc?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:20Z",
+      "captured_at": "2026-12-09T21:55:07Z",
       "published_asset_count": 16
     },
     {
@@ -46375,7 +46418,7 @@
       "name": "Inditex",
       "program_url": "https://hackerone.com/inditex?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:02Z",
+      "captured_at": "2026-12-09T21:55:49Z",
       "published_asset_count": 4
     },
     {
@@ -46467,7 +46510,7 @@
       "name": "Modern Treasury",
       "program_url": "https://hackerone.com/modern_treasury?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:57Z",
+      "captured_at": "2026-12-09T21:56:43Z",
       "published_asset_count": 8
     },
     {
@@ -46622,7 +46665,7 @@
       "name": "Stripchat",
       "program_url": "https://hackerone.com/stripchat?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:03Z",
+      "captured_at": "2026-12-09T21:58:45Z",
       "published_asset_count": 11
     },
     {
@@ -46685,7 +46728,7 @@
       "name": "Judge.me ",
       "program_url": "https://hackerone.com/judgeme?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:12Z",
+      "captured_at": "2026-12-09T21:55:59Z",
       "published_asset_count": 6
     },
     {
@@ -46737,7 +46780,7 @@
       "name": "NetScaler Public Program",
       "program_url": "https://hackerone.com/netscaler_public_program?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:14Z",
+      "captured_at": "2026-12-09T21:57:01Z",
       "published_asset_count": 3
     },
     {
@@ -46898,7 +46941,7 @@
       "name": "Rockstar Games",
       "program_url": "https://hackerone.com/rockstargames?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:29Z",
+      "captured_at": "2026-12-09T21:58:09Z",
       "published_asset_count": 15
     },
     {
@@ -47041,7 +47084,7 @@
       "name": "Klarna",
       "program_url": "https://hackerone.com/klarna?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:20Z",
+      "captured_at": "2026-12-09T21:56:07Z",
       "published_asset_count": 16
     },
     {
@@ -47149,7 +47192,7 @@
       "name": "Boozt Fashion AB",
       "program_url": "https://hackerone.com/boozt?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:46Z",
+      "captured_at": "2026-12-09T21:53:32Z",
       "published_asset_count": 10
     },
     {
@@ -47356,7 +47399,7 @@
       "name": "Uber",
       "program_url": "https://hackerone.com/uber?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:31Z",
+      "captured_at": "2026-12-09T21:59:13Z",
       "published_asset_count": 24
     },
     {
@@ -47490,7 +47533,7 @@
       "name": "HYPR",
       "program_url": "https://hackerone.com/hypr-corp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:00Z",
+      "captured_at": "2026-12-09T21:55:48Z",
       "published_asset_count": 10
     },
     {
@@ -48023,7 +48066,7 @@
       "name": "Bumble",
       "program_url": "https://hackerone.com/bumble?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:54Z",
+      "captured_at": "2026-12-09T21:53:41Z",
       "published_asset_count": 55
     },
     {
@@ -48598,7 +48641,7 @@
       "name": "SIX Group",
       "program_url": "https://hackerone.com/six-group?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:45Z",
+      "captured_at": "2026-12-09T21:58:27Z",
       "published_asset_count": 70
     },
     {
@@ -48834,7 +48877,7 @@
       "name": "Ping Identity",
       "program_url": "https://hackerone.com/pingidentity?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:40Z",
+      "captured_at": "2026-12-09T21:57:27Z",
       "published_asset_count": 26
     },
     {
@@ -49025,7 +49068,7 @@
       "name": "KHealth",
       "program_url": "https://hackerone.com/khealth?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:16Z",
+      "captured_at": "2026-12-09T21:56:03Z",
       "published_asset_count": 22
     },
     {
@@ -49429,7 +49472,7 @@
       "name": "Coupang Taiwan",
       "program_url": "https://hackerone.com/coupang_tw?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:24Z",
+      "captured_at": "2026-12-09T21:54:13Z",
       "published_asset_count": 47
     },
     {
@@ -49716,7 +49759,7 @@
       "name": "Shopify",
       "program_url": "https://hackerone.com/shopify?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:43Z",
+      "captured_at": "2026-12-09T21:58:25Z",
       "published_asset_count": 34
     },
     {
@@ -50488,7 +50531,7 @@
       "name": "Logitech",
       "program_url": "https://hackerone.com/logitech?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:36Z",
+      "captured_at": "2026-12-09T21:56:23Z",
       "published_asset_count": 93
     },
     {
@@ -51060,7 +51103,7 @@
       "name": "Robinhood Markets Bounty",
       "program_url": "https://hackerone.com/robinhood?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:24Z",
+      "captured_at": "2026-12-09T21:58:05Z",
       "published_asset_count": 68
     },
     {
@@ -51258,7 +51301,7 @@
       "name": "Palantir Public",
       "program_url": "https://hackerone.com/palantir_public?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:32Z",
+      "captured_at": "2026-12-09T21:57:19Z",
       "published_asset_count": 18
     },
     {
@@ -51406,7 +51449,7 @@
       "name": "Greenhouse.io",
       "program_url": "https://hackerone.com/greenhouse?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:48Z",
+      "captured_at": "2026-12-09T21:55:35Z",
       "published_asset_count": 15
     },
     {
@@ -51605,7 +51648,7 @@
       "name": "Crowdstrike",
       "program_url": "https://hackerone.com/crowdstrike?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:28Z",
+      "captured_at": "2026-12-09T21:54:15Z",
       "published_asset_count": 23
     },
     {
@@ -51937,7 +51980,7 @@
       "name": "Zooplus",
       "program_url": "https://hackerone.com/zooplus?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:25Z",
+      "captured_at": "2026-12-09T22:00:07Z",
       "published_asset_count": 38
     },
     {
@@ -51981,7 +52024,7 @@
       "name": "Discourse",
       "program_url": "https://hackerone.com/discourse?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:44Z",
+      "captured_at": "2026-12-09T21:54:31Z",
       "published_asset_count": 2
     },
     {
@@ -52747,7 +52790,7 @@
       "name": "Goldman Sachs",
       "program_url": "https://hackerone.com/goldmansachs?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:20:42Z",
+      "captured_at": "2026-12-09T21:55:29Z",
       "published_asset_count": 59
     },
     {
@@ -52881,7 +52924,7 @@
       "name": "GoodRx",
       "program_url": "https://hackerone.com/goodrx?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:44Z",
+      "captured_at": "2026-12-09T21:55:31Z",
       "published_asset_count": 10
     },
     {
@@ -52960,7 +53003,7 @@
       "name": "S-Pankki",
       "program_url": "https://hackerone.com/s-pankki?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:31Z",
+      "captured_at": "2026-12-09T21:58:13Z",
       "published_asset_count": 8
     },
     {
@@ -53095,7 +53138,7 @@
       "name": "Anthropic",
       "program_url": "https://hackerone.com/anthropic?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:24Z",
+      "captured_at": "2026-12-09T21:53:11Z",
       "published_asset_count": 15
     },
     {
@@ -53491,7 +53534,7 @@
       "name": "Snapchat",
       "program_url": "https://hackerone.com/snapchat?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:51Z",
+      "captured_at": "2026-12-09T21:58:33Z",
       "published_asset_count": 46
     },
     {
@@ -53730,7 +53773,7 @@
       "name": "Scopely",
       "program_url": "https://hackerone.com/scopely?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:33Z",
+      "captured_at": "2026-12-09T21:58:15Z",
       "published_asset_count": 28
     },
     {
@@ -54022,7 +54065,7 @@
       "name": "Cloud Software Group",
       "program_url": "https://hackerone.com/csg-public?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:34Z",
+      "captured_at": "2026-12-09T21:54:21Z",
       "published_asset_count": 33
     },
     {
@@ -54111,7 +54154,7 @@
       "name": "Temu",
       "program_url": "https://hackerone.com/temu?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:13Z",
+      "captured_at": "2026-12-09T21:58:55Z",
       "published_asset_count": 6
     },
     {
@@ -54173,7 +54216,7 @@
       "name": "Omarchy",
       "program_url": "https://hackerone.com/omarchy?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:28Z",
+      "captured_at": "2026-12-09T21:57:15Z",
       "published_asset_count": 1
     },
     {
@@ -54324,7 +54367,7 @@
       "name": "Magic Eden",
       "program_url": "https://hackerone.com/magic-eden?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:40Z",
+      "captured_at": "2026-12-09T21:56:27Z",
       "published_asset_count": 17
     },
     {
@@ -55411,7 +55454,7 @@
       "name": "OPPO",
       "program_url": "https://hackerone.com/oppo_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:30Z",
+      "captured_at": "2026-12-09T21:57:17Z",
       "published_asset_count": 134
     },
     {
@@ -55610,7 +55653,7 @@
       "name": "Chainlink",
       "program_url": "https://hackerone.com/chainlink?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:02Z",
+      "captured_at": "2026-12-09T21:53:49Z",
       "published_asset_count": 23
     },
     {
@@ -56110,7 +56153,7 @@
       "name": "Stripe",
       "program_url": "https://hackerone.com/stripe?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:05Z",
+      "captured_at": "2026-12-09T21:58:47Z",
       "published_asset_count": 58
     },
     {
@@ -56667,7 +56710,7 @@
       "name": "Priceline",
       "program_url": "https://hackerone.com/priceline?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:58Z",
+      "captured_at": "2026-12-09T21:57:43Z",
       "published_asset_count": 58
     },
     {
@@ -56826,7 +56869,7 @@
       "name": "Bykea",
       "program_url": "https://hackerone.com/bykea?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:58Z",
+      "captured_at": "2026-12-09T21:53:45Z",
       "published_asset_count": 18
     },
     {
@@ -57481,7 +57524,7 @@
       "name": "Expedia Group Bug Bounty",
       "program_url": "https://hackerone.com/expediagroup_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:16Z",
+      "captured_at": "2026-12-09T21:55:03Z",
       "published_asset_count": 80
     },
     {
@@ -57554,7 +57597,7 @@
       "name": "Moneybird",
       "program_url": "https://hackerone.com/moneybird?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:59Z",
+      "captured_at": "2026-12-09T21:56:45Z",
       "published_asset_count": 4
     },
     {
@@ -57633,7 +57676,7 @@
       "name": "Newegg",
       "program_url": "https://hackerone.com/newegg?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:16Z",
+      "captured_at": "2026-12-09T21:57:03Z",
       "published_asset_count": 8
     },
     {
@@ -57709,7 +57752,7 @@
       "name": "Front",
       "program_url": "https://hackerone.com/fronthq?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:38Z",
+      "captured_at": "2026-12-09T21:55:25Z",
       "published_asset_count": 6
     },
     {
@@ -58273,7 +58316,7 @@
       "name": "Ubiquiti Inc.",
       "program_url": "https://hackerone.com/ui?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:35Z",
+      "captured_at": "2026-12-09T21:59:17Z",
       "published_asset_count": 67
     },
     {
@@ -58541,7 +58584,7 @@
       "name": "Lark Technologies",
       "program_url": "https://hackerone.com/lark_technologies?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:30Z",
+      "captured_at": "2026-12-09T21:56:17Z",
       "published_asset_count": 17
     },
     {
@@ -58817,7 +58860,7 @@
       "name": "Meesho",
       "program_url": "https://hackerone.com/meesho_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:48Z",
+      "captured_at": "2026-12-09T21:56:35Z",
       "published_asset_count": 31
     },
     {
@@ -59052,7 +59095,7 @@
       "name": "pixiv",
       "program_url": "https://hackerone.com/pixiv?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:42Z",
+      "captured_at": "2026-12-09T21:57:29Z",
       "published_asset_count": 21
     },
     {
@@ -59267,7 +59310,7 @@
       "name": "Live Nation",
       "program_url": "https://hackerone.com/live_nation?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:34Z",
+      "captured_at": "2026-12-09T21:56:21Z",
       "published_asset_count": 25
     },
     {
@@ -59436,7 +59479,7 @@
       "name": "Matomo",
       "program_url": "https://hackerone.com/matomo?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:46Z",
+      "captured_at": "2026-12-09T21:56:33Z",
       "published_asset_count": 16
     },
     {
@@ -59531,7 +59574,7 @@
       "name": "Abercrombie & Fitch Bug Bounty",
       "program_url": "https://hackerone.com/abercrombie_fitch_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:06Z",
+      "captured_at": "2026-12-09T21:52:52Z",
       "published_asset_count": 10
     },
     {
@@ -59794,7 +59837,7 @@
       "name": "Crypto.com",
       "program_url": "https://hackerone.com/crypto?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:30Z",
+      "captured_at": "2026-12-09T21:54:17Z",
       "published_asset_count": 31
     },
     {
@@ -59921,7 +59964,7 @@
       "name": "Box BB",
       "program_url": "https://hackerone.com/box_private?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:48Z",
+      "captured_at": "2026-12-09T21:53:35Z",
       "published_asset_count": 14
     },
     {
@@ -60149,7 +60192,7 @@
       "name": "Deriv.com",
       "program_url": "https://hackerone.com/deriv?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:42Z",
+      "captured_at": "2026-12-09T21:54:29Z",
       "published_asset_count": 25
     },
     {
@@ -60460,7 +60503,7 @@
       "name": "Hilton",
       "program_url": "https://hackerone.com/hilton?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:52Z",
+      "captured_at": "2026-12-09T21:55:39Z",
       "published_asset_count": 37
     },
     {
@@ -61115,7 +61158,7 @@
       "name": "Flutter UK&I",
       "program_url": "https://hackerone.com/flutteruki?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:34Z",
+      "captured_at": "2026-12-09T21:55:21Z",
       "published_asset_count": 80
     },
     {
@@ -61162,7 +61205,7 @@
       "name": "Quora",
       "program_url": "https://hackerone.com/quora?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:02Z",
+      "captured_at": "2026-12-09T21:57:47Z",
       "published_asset_count": 4
     },
     {
@@ -61408,7 +61451,7 @@
       "name": "Wolt",
       "program_url": "https://hackerone.com/wolt?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:09Z",
+      "captured_at": "2026-12-09T21:59:51Z",
       "published_asset_count": 24
     },
     {
@@ -61636,7 +61679,7 @@
       "name": "Grindr",
       "program_url": "https://hackerone.com/grindr?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:50Z",
+      "captured_at": "2026-12-09T21:55:37Z",
       "published_asset_count": 25
     },
     {
@@ -61987,7 +62030,7 @@
       "name": "Automattic",
       "program_url": "https://hackerone.com/automattic?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:18:34Z",
+      "captured_at": "2026-12-09T21:53:20Z",
       "published_asset_count": 42
     },
     {
@@ -62302,7 +62345,7 @@
       "name": "Malwarebytes",
       "program_url": "https://hackerone.com/malwarebytes?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:42Z",
+      "captured_at": "2026-12-09T21:56:29Z",
       "published_asset_count": 31
     },
     {
@@ -62354,7 +62397,7 @@
       "name": "Sorare",
       "program_url": "https://hackerone.com/sorare?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:53Z",
+      "captured_at": "2026-12-09T21:58:35Z",
       "published_asset_count": 3
     },
     {
@@ -63198,7 +63241,7 @@
       "name": "Nextcloud",
       "program_url": "https://hackerone.com/nextcloud?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:18Z",
+      "captured_at": "2026-12-09T21:57:05Z",
       "published_asset_count": 102
     },
     {
@@ -63362,7 +63405,7 @@
       "name": "Dynatrace",
       "program_url": "https://hackerone.com/dynatrace?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:52Z",
+      "captured_at": "2026-12-09T21:54:39Z",
       "published_asset_count": 17
     },
     {
@@ -63446,7 +63489,7 @@
       "name": "XVIDEOS",
       "program_url": "https://hackerone.com/xvideos?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:17Z",
+      "captured_at": "2026-12-09T21:59:59Z",
       "published_asset_count": 7
     },
     {
@@ -63613,7 +63656,7 @@
       "name": "KAYAK",
       "program_url": "https://hackerone.com/kayak?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:14Z",
+      "captured_at": "2026-12-09T21:56:01Z",
       "published_asset_count": 19
     },
     {
@@ -63782,7 +63825,7 @@
       "name": "Starbucks",
       "program_url": "https://hackerone.com/starbucks?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:57Z",
+      "captured_at": "2026-12-09T21:58:39Z",
       "published_asset_count": 16
     },
     {
@@ -63858,7 +63901,7 @@
       "name": "Verily Life Sciences",
       "program_url": "https://hackerone.com/verily_life_sciences?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:48Z",
+      "captured_at": "2026-12-09T21:59:29Z",
       "published_asset_count": 6
     },
     {
@@ -65437,7 +65480,7 @@
       "name": "Epic Games",
       "program_url": "https://hackerone.com/epicgames?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:04Z",
+      "captured_at": "2026-12-09T21:54:51Z",
       "published_asset_count": 189
     },
     {
@@ -65553,7 +65596,7 @@
       "name": "Banco Plata",
       "program_url": "https://hackerone.com/banco_plata?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:36Z",
+      "captured_at": "2026-12-09T21:53:22Z",
       "published_asset_count": 11
     },
     {
@@ -65776,7 +65819,7 @@
       "name": "Valve",
       "program_url": "https://hackerone.com/valve?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:41Z",
+      "captured_at": "2026-12-09T21:59:23Z",
       "published_asset_count": 26
     },
     {
@@ -65863,7 +65906,7 @@
       "name": "Chia Network",
       "program_url": "https://hackerone.com/chia_network?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:06Z",
+      "captured_at": "2026-12-09T21:53:53Z",
       "published_asset_count": 9
     },
     {
@@ -66962,7 +67005,7 @@
       "name": "Twilio",
       "program_url": "https://hackerone.com/twilio?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:29Z",
+      "captured_at": "2026-12-09T21:59:11Z",
       "published_asset_count": 113
     },
     {
@@ -67174,7 +67217,7 @@
       "name": "FanDuel",
       "program_url": "https://hackerone.com/fanduel?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:18Z",
+      "captured_at": "2026-12-09T21:55:05Z",
       "published_asset_count": 23
     },
     {
@@ -67878,7 +67921,7 @@
       "name": "AT&T",
       "program_url": "https://hackerone.com/att?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:30Z",
+      "captured_at": "2026-12-09T21:53:17Z",
       "published_asset_count": 78
     },
     {
@@ -68582,7 +68625,7 @@
       "name": "Booking.com",
       "program_url": "https://hackerone.com/bookingcom?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:44Z",
+      "captured_at": "2026-12-09T21:53:31Z",
       "published_asset_count": 78
     },
     {
@@ -68773,7 +68816,7 @@
       "name": "Netlify",
       "program_url": "https://hackerone.com/netlify?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:12Z",
+      "captured_at": "2026-12-09T21:56:59Z",
       "published_asset_count": 22
     },
     {
@@ -68960,7 +69003,7 @@
           "bounty_eligible": true
         },
         {
-          "name": "https://www.visa.com.az/az_az/account/registration",
+          "name": "visa.com.mx",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -68968,7 +69011,7 @@
           "bounty_eligible": true
         },
         {
-          "name": "visa.com.mx",
+          "name": "https://www.visa.com.az/az_az/account/registration",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -69049,6 +69092,14 @@
         },
         {
           "name": "developer.plus.authorize.net",
+          "asset_type": "URL",
+          "location": null,
+          "group": null,
+          "scope": "in",
+          "bounty_eligible": true
+        },
+        {
+          "name": "virpcm.visaonline.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -69360,6 +69411,14 @@
           "bounty_eligible": true
         },
         {
+          "name": "atmlocatoradmin.visaonline.com",
+          "asset_type": "URL",
+          "location": null,
+          "group": null,
+          "scope": "in",
+          "bounty_eligible": true
+        },
+        {
           "name": "https://ebctest.cybersource.com/ums",
           "asset_type": "URL",
           "location": null,
@@ -69513,6 +69572,14 @@
         },
         {
           "name": "https://ebctest.cybersource.com/products/virtual-terminal",
+          "asset_type": "URL",
+          "location": null,
+          "group": null,
+          "scope": "in",
+          "bounty_eligible": true
+        },
+        {
+          "name": "indiairf.visaonline.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -69713,6 +69780,14 @@
         },
         {
           "name": "https://ebctest.cybersource.com/pts/v2",
+          "asset_type": "URL",
+          "location": null,
+          "group": null,
+          "scope": "in",
+          "bounty_eligible": true
+        },
+        {
+          "name": "feeschedule.visaonline.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -70222,8 +70297,8 @@
       "name": "Visa",
       "program_url": "https://hackerone.com/visa?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:51Z",
-      "published_asset_count": 176
+      "captured_at": "2026-12-09T21:59:33Z",
+      "published_asset_count": 180
     },
     {
       "listing_id": "hackerone-9654de2b54bbb6fa",
@@ -70282,7 +70357,7 @@
       "name": "Starbucks China",
       "program_url": "https://hackerone.com/starbucks_china?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:59Z",
+      "captured_at": "2026-12-09T21:58:41Z",
       "published_asset_count": 4
     },
     {
@@ -70622,7 +70697,7 @@
       "name": "Netflix",
       "program_url": "https://hackerone.com/netflix?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:10Z",
+      "captured_at": "2026-12-09T21:56:57Z",
       "published_asset_count": 39
     },
     {
@@ -70765,7 +70840,7 @@
       "name": "Audible",
       "program_url": "https://hackerone.com/audible?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:32Z",
+      "captured_at": "2026-12-09T21:53:19Z",
       "published_asset_count": 16
     },
     {
@@ -71276,7 +71351,7 @@
       "name": "Exodus",
       "program_url": "https://hackerone.com/exodus?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:14Z",
+      "captured_at": "2026-12-09T21:55:01Z",
       "published_asset_count": 62
     },
     {
@@ -71368,7 +71443,7 @@
       "name": "eero",
       "program_url": "https://hackerone.com/eero?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:58Z",
+      "captured_at": "2026-12-09T21:54:45Z",
       "published_asset_count": 8
     },
     {
@@ -71847,7 +71922,7 @@
       "name": "Hyatt Hotels",
       "program_url": "https://hackerone.com/hyatt?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:20:58Z",
+      "captured_at": "2026-12-09T21:55:45Z",
       "published_asset_count": 58
     },
     {
@@ -71923,7 +71998,7 @@
       "name": "Anduril Industries",
       "program_url": "https://hackerone.com/anduril_industries?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:23Z",
+      "captured_at": "2026-12-09T21:53:09Z",
       "published_asset_count": 6
     },
     {
@@ -72059,7 +72134,7 @@
       "name": "Vodafone Oman",
       "program_url": "https://hackerone.com/vodafone_oman?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:53Z",
+      "captured_at": "2026-12-09T21:59:35Z",
       "published_asset_count": 7
     },
     {
@@ -72132,7 +72207,7 @@
       "name": "CoinSpot",
       "program_url": "https://hackerone.com/coinspot?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:18Z",
+      "captured_at": "2026-12-09T21:54:05Z",
       "published_asset_count": 4
     },
     {
@@ -72215,7 +72290,7 @@
       "name": "Ruby",
       "program_url": "https://hackerone.com/ruby?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:29Z",
+      "captured_at": "2026-12-09T21:58:11Z",
       "published_asset_count": 2
     },
     {
@@ -72509,7 +72584,7 @@
       "name": "MongoDB",
       "program_url": "https://hackerone.com/mongodb?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:00Z",
+      "captured_at": "2026-12-09T21:56:47Z",
       "published_asset_count": 30
     },
     {
@@ -72700,7 +72775,7 @@
       "name": "Flickr",
       "program_url": "https://hackerone.com/flickr?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:28Z",
+      "captured_at": "2026-12-09T21:55:15Z",
       "published_asset_count": 22
     },
     {
@@ -72819,7 +72894,7 @@
       "name": "KOHO",
       "program_url": "https://hackerone.com/koho?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:22Z",
+      "captured_at": "2026-12-09T21:56:09Z",
       "published_asset_count": 13
     },
     {
@@ -72855,7 +72930,7 @@
       "name": "Blend Labs",
       "program_url": "https://hackerone.com/blend-labs?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:42Z",
+      "captured_at": "2026-12-09T21:53:29Z",
       "published_asset_count": 1
     },
     {
@@ -72971,7 +73046,7 @@
       "name": "Trendyol",
       "program_url": "https://hackerone.com/trendyol?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:23Z",
+      "captured_at": "2026-12-09T21:59:05Z",
       "published_asset_count": 11
     },
     {
@@ -73082,7 +73157,7 @@
       "name": "Whoop Bug Bounty",
       "program_url": "https://hackerone.com/whoop_bug_bounty?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:03Z",
+      "captured_at": "2026-12-09T21:59:45Z",
       "published_asset_count": 12
     },
     {
@@ -73161,7 +73236,7 @@
       "name": "Syfe",
       "program_url": "https://hackerone.com/syfe_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:11Z",
+      "captured_at": "2026-12-09T21:58:53Z",
       "published_asset_count": 8
     },
     {
@@ -73581,7 +73656,7 @@
       "name": "Eternal",
       "program_url": "https://hackerone.com/eternal?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:06Z",
+      "captured_at": "2026-12-09T21:54:53Z",
       "published_asset_count": 49
     },
     {
@@ -74307,7 +74382,7 @@
       "name": "Kubernetes",
       "program_url": "https://hackerone.com/kubernetes?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:29Z",
+      "captured_at": "2026-12-09T21:56:15Z",
       "published_asset_count": 84
     },
     {
@@ -74503,7 +74578,7 @@
       "name": "Coinbase",
       "program_url": "https://hackerone.com/coinbase?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:14Z",
+      "captured_at": "2026-12-09T21:54:01Z",
       "published_asset_count": 21
     },
     {
@@ -74595,7 +74670,7 @@
       "name": "Lyst",
       "program_url": "https://hackerone.com/lyst?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:38Z",
+      "captured_at": "2026-12-09T21:56:25Z",
       "published_asset_count": 8
     },
     {
@@ -74880,7 +74955,7 @@
       "name": "Credit Karma",
       "program_url": "https://hackerone.com/creditkarma?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:26Z",
+      "captured_at": "2026-12-09T21:54:13Z",
       "published_asset_count": 24
     },
     {
@@ -74927,7 +75002,7 @@
       "name": "SMTP2GO BBP",
       "program_url": "https://hackerone.com/smtp2go?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:49Z",
+      "captured_at": "2026-12-09T21:58:31Z",
       "published_asset_count": 4
     },
     {
@@ -75190,7 +75265,7 @@
       "name": "Superhuman (formerly Grammarly)",
       "program_url": "https://hackerone.com/superhuman?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:09Z",
+      "captured_at": "2026-12-09T21:58:51Z",
       "published_asset_count": 31
     },
     {
@@ -75597,7 +75672,7 @@
       "name": "TikTok",
       "program_url": "https://hackerone.com/tiktok?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:15Z",
+      "captured_at": "2026-12-09T21:58:59Z",
       "published_asset_count": 49
     },
     {
@@ -75713,7 +75788,7 @@
       "name": "Semrush",
       "program_url": "https://hackerone.com/semrush?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:37Z",
+      "captured_at": "2026-12-09T21:58:19Z",
       "published_asset_count": 11
     },
     {
@@ -75960,7 +76035,7 @@
       "name": "Reddit",
       "program_url": "https://hackerone.com/reddit?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:06Z",
+      "captured_at": "2026-12-09T21:57:51Z",
       "published_asset_count": 29
     },
     {
@@ -76115,7 +76190,7 @@
       "name": "Inspectorio",
       "program_url": "https://hackerone.com/inspectorio?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:08Z",
+      "captured_at": "2026-12-09T21:55:55Z",
       "published_asset_count": 11
     },
     {
@@ -76291,7 +76366,7 @@
       "name": "Evernote",
       "program_url": "https://hackerone.com/evernote?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:10Z",
+      "captured_at": "2026-12-09T21:54:57Z",
       "published_asset_count": 11
     },
     {
@@ -76641,7 +76716,7 @@
       "name": "Privy (Bounty)",
       "program_url": "https://hackerone.com/privy-bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:01Z",
+      "captured_at": "2026-12-09T21:57:45Z",
       "published_asset_count": 16
     },
     {
@@ -76744,7 +76819,7 @@
       "name": "hostinger ",
       "program_url": "https://hackerone.com/hostinger?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:54Z",
+      "captured_at": "2026-12-09T21:55:41Z",
       "published_asset_count": 11
     },
     {
@@ -76935,7 +77010,7 @@
       "name": "Udemy",
       "program_url": "https://hackerone.com/udemy?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:33Z",
+      "captured_at": "2026-12-09T21:59:15Z",
       "published_asset_count": 22
     },
     {
@@ -77158,7 +77233,7 @@
       "name": "REI BBP",
       "program_url": "https://hackerone.com/rei_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:10Z",
+      "captured_at": "2026-12-09T21:57:55Z",
       "published_asset_count": 26
     },
     {
@@ -77194,7 +77269,7 @@
       "name": "Node.js",
       "program_url": "https://hackerone.com/nodejs?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:22Z",
+      "captured_at": "2026-12-09T21:57:09Z",
       "published_asset_count": 1
     },
     {
@@ -77273,7 +77348,7 @@
       "name": "CS Money",
       "program_url": "https://hackerone.com/cs_money?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:32Z",
+      "captured_at": "2026-12-09T21:54:19Z",
       "published_asset_count": 8
     },
     {
@@ -77476,7 +77551,7 @@
       "name": "Files.com",
       "program_url": "https://hackerone.com/files?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:26Z",
+      "captured_at": "2026-12-09T21:55:13Z",
       "published_asset_count": 17
     },
     {
@@ -77651,7 +77726,7 @@
       "name": "Trip.com",
       "program_url": "https://hackerone.com/trip_com?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:25Z",
+      "captured_at": "2026-12-09T21:59:09Z",
       "published_asset_count": 20
     },
     {
@@ -77826,7 +77901,7 @@
       "name": "Basecamp",
       "program_url": "https://hackerone.com/basecamp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:38Z",
+      "captured_at": "2026-12-09T21:53:25Z",
       "published_asset_count": 20
     },
     {
@@ -78425,7 +78500,7 @@
       "name": "Elastic",
       "program_url": "https://hackerone.com/elastic?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:00Z",
+      "captured_at": "2026-12-09T21:54:47Z",
       "published_asset_count": 73
     },
     {
@@ -78618,7 +78693,7 @@
       "name": "Via",
       "program_url": "https://hackerone.com/ridewithvia?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:14Z",
+      "captured_at": "2026-12-09T21:57:59Z",
       "published_asset_count": 19
     },
     {
@@ -78729,7 +78804,7 @@
       "name": "FetLife",
       "program_url": "https://hackerone.com/fetlife?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:22Z",
+      "captured_at": "2026-12-09T21:55:09Z",
       "published_asset_count": 12
     },
     {
@@ -78882,7 +78957,7 @@
       "name": "Polygon Technology",
       "program_url": "https://hackerone.com/polygon-technology?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:50Z",
+      "captured_at": "2026-12-09T21:57:37Z",
       "published_asset_count": 14
     },
     {
@@ -79161,7 +79236,7 @@
       "name": "Grab",
       "program_url": "https://hackerone.com/grab?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:46Z",
+      "captured_at": "2026-12-09T21:55:33Z",
       "published_asset_count": 33
     },
     {
@@ -79364,7 +79439,7 @@
           "bounty_eligible": true
         },
         {
-          "name": "identity-uat.nba.com",
+          "name": "cdn-uat.nba.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -79372,12 +79447,12 @@
           "bounty_eligible": true
         },
         {
-          "name": "cdn-uat.nba.com",
+          "name": "identity-uat.nba.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "cdn-bal-qa.nba.com",
@@ -80064,8 +80139,8 @@
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "delaware-dev.gleague.nba.com",
@@ -80256,8 +80331,8 @@
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "northernarizona-dev.gleague.nba.com",
@@ -80776,8 +80851,8 @@
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "www.wnba.com",
@@ -82144,8 +82219,8 @@
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "lineemup.wnba.com",
@@ -82840,8 +82915,8 @@
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "nbaintl.nba.com",
@@ -82860,7 +82935,7 @@
           "bounty_eligible": true
         },
         {
-          "name": "identity-ping.nba.com",
+          "name": "mcdalerts-perf.nba.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
@@ -82868,12 +82943,12 @@
           "bounty_eligible": true
         },
         {
-          "name": "mcdalerts-perf.nba.com",
+          "name": "identity-ping.nba.com",
           "asset_type": "URL",
           "location": null,
           "group": null,
-          "scope": "in",
-          "bounty_eligible": true
+          "scope": "out",
+          "bounty_eligible": false
         },
         {
           "name": "core-api-uat-uc.nba.com",
@@ -83114,7 +83189,7 @@
       "name": "NBA Public Bug Bounty",
       "program_url": "https://hackerone.com/nba-public?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:06Z",
+      "captured_at": "2026-12-09T21:56:53Z",
       "published_asset_count": 489
     },
     {
@@ -83182,7 +83257,7 @@
       "name": "LinkedIn",
       "program_url": "https://hackerone.com/linkedin?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:33Z",
+      "captured_at": "2026-12-09T21:56:19Z",
       "published_asset_count": 5
     },
     {
@@ -83461,7 +83536,7 @@
       "name": "Ring",
       "program_url": "https://hackerone.com/ring?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:16Z",
+      "captured_at": "2026-12-09T21:58:01Z",
       "published_asset_count": 33
     },
     {
@@ -83587,7 +83662,7 @@
       "name": "Varonis",
       "program_url": "https://hackerone.com/varonis?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:43Z",
+      "captured_at": "2026-12-09T21:59:25Z",
       "published_asset_count": 9
     },
     {
@@ -83732,7 +83807,7 @@
       "name": "Urban Company",
       "program_url": "https://hackerone.com/urbancompany?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:39Z",
+      "captured_at": "2026-12-09T21:59:21Z",
       "published_asset_count": 13
     },
     {
@@ -83928,7 +84003,7 @@
       "name": "HubSpot",
       "program_url": "https://hackerone.com/hubspot?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:56Z",
+      "captured_at": "2026-12-09T21:55:43Z",
       "published_asset_count": 21
     },
     {
@@ -84007,7 +84082,7 @@
       "name": "Roblox",
       "program_url": "https://hackerone.com/roblox?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:24Z",
+      "captured_at": "2026-12-09T21:58:07Z",
       "published_asset_count": 8
     },
     {
@@ -84078,7 +84153,7 @@
       "name": "Whatnot",
       "program_url": "https://hackerone.com/whatnot?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:01Z",
+      "captured_at": "2026-12-09T21:59:43Z",
       "published_asset_count": 7
     },
     {
@@ -84261,7 +84336,7 @@
       "name": "Instacart",
       "program_url": "https://hackerone.com/instacart?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:10Z",
+      "captured_at": "2026-12-09T21:55:57Z",
       "published_asset_count": 21
     },
     {
@@ -84453,7 +84528,7 @@
       "name": "1win",
       "program_url": "https://hackerone.com/1win_com?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:17:58Z",
+      "captured_at": "2026-12-09T21:52:46Z",
       "published_asset_count": 14
     },
     {
@@ -84500,7 +84575,7 @@
       "name": "PornBox",
       "program_url": "https://hackerone.com/pornbox?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:56Z",
+      "captured_at": "2026-12-09T21:57:39Z",
       "published_asset_count": 4
     },
     {
@@ -84595,7 +84670,7 @@
       "name": "Arkose Labs",
       "program_url": "https://hackerone.com/arkose_labs?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:28Z",
+      "captured_at": "2026-12-09T21:53:15Z",
       "published_asset_count": 10
     },
     {
@@ -84714,7 +84789,7 @@
       "name": "PortSwigger Web Security",
       "program_url": "https://hackerone.com/portswigger?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:56Z",
+      "captured_at": "2026-12-09T21:57:41Z",
       "published_asset_count": 13
     },
     {
@@ -84816,7 +84891,7 @@
       "name": "Razorpay",
       "program_url": "https://hackerone.com/razorpay?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:04Z",
+      "captured_at": "2026-12-09T21:57:49Z",
       "published_asset_count": 6
     },
     {
@@ -85151,7 +85226,7 @@
       "name": "Compass",
       "program_url": "https://hackerone.com/compass-bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:22Z",
+      "captured_at": "2026-12-09T21:54:09Z",
       "published_asset_count": 40
     },
     {
@@ -85718,7 +85793,7 @@
       "name": "Vimeo",
       "program_url": "https://hackerone.com/vimeo?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:49Z",
+      "captured_at": "2026-12-09T21:59:31Z",
       "published_asset_count": 69
     },
     {
@@ -85869,7 +85944,7 @@
       "name": "OKG",
       "program_url": "https://hackerone.com/okg?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:26Z",
+      "captured_at": "2026-12-09T21:57:13Z",
       "published_asset_count": 17
     },
     {
@@ -86204,7 +86279,7 @@
       "name": "MoonPay ",
       "program_url": "https://hackerone.com/moonpay?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:02Z",
+      "captured_at": "2026-12-09T21:56:49Z",
       "published_asset_count": 40
     },
     {
@@ -86277,7 +86352,7 @@
       "name": "Neon",
       "program_url": "https://hackerone.com/neon_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:08Z",
+      "captured_at": "2026-12-09T21:56:55Z",
       "published_asset_count": 4
     },
     {
@@ -86355,7 +86430,7 @@
       "name": "Agoda Public",
       "program_url": "https://hackerone.com/agoda-public?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:13Z",
+      "captured_at": "2026-12-09T21:52:59Z",
       "published_asset_count": 3
     },
     {
@@ -86634,7 +86709,7 @@
       "name": "Braze, Inc.",
       "program_url": "https://hackerone.com/braze_inc?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:50Z",
+      "captured_at": "2026-12-09T21:53:37Z",
       "published_asset_count": 4
     },
     {
@@ -86862,7 +86937,7 @@
       "name": "Tools for Humanity",
       "program_url": "https://hackerone.com/toolsforhumanity?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:24:19Z",
+      "captured_at": "2026-12-09T21:59:01Z",
       "published_asset_count": 25
     },
     {
@@ -88309,7 +88384,7 @@
       "name": "inDrive",
       "program_url": "https://hackerone.com/indrive?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:04Z",
+      "captured_at": "2026-12-09T21:55:51Z",
       "published_asset_count": 179
     },
     {
@@ -88454,7 +88529,7 @@
       "name": "Enjin",
       "program_url": "https://hackerone.com/enjin?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:02Z",
+      "captured_at": "2026-12-09T21:54:49Z",
       "published_asset_count": 13
     },
     {
@@ -88669,7 +88744,7 @@
       "name": "Slack",
       "program_url": "https://hackerone.com/slack?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:23:47Z",
+      "captured_at": "2026-12-09T21:58:29Z",
       "published_asset_count": 25
     },
     {
@@ -88745,7 +88820,7 @@
       "name": "Yuga Labs",
       "program_url": "https://hackerone.com/yuga_labs?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:23Z",
+      "captured_at": "2026-12-09T22:00:05Z",
       "published_asset_count": 6
     },
     {
@@ -88882,7 +88957,7 @@
       "name": "Capital One Bug Bounty",
       "program_url": "https://hackerone.com/capital-one-bounty?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:19:00Z",
+      "captured_at": "2026-12-09T21:53:47Z",
       "published_asset_count": 12
     },
     {
@@ -88990,7 +89065,7 @@
       "name": "Flipkart",
       "program_url": "https://hackerone.com/flipkart?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:20:30Z",
+      "captured_at": "2026-12-09T21:55:17Z",
       "published_asset_count": 10
     },
     {
@@ -89677,7 +89752,7 @@
       "name": "Cloudflare Public Bug Bounty",
       "program_url": "https://hackerone.com/cloudflare?type=team",
       "directory_program_type": "unknown",
-      "captured_at": "2026-12-08T19:19:13Z",
+      "captured_at": "2026-12-09T21:53:59Z",
       "published_asset_count": 84
     },
     {
@@ -89843,7 +89918,7 @@
       "name": "Bybit Fintech Ltd",
       "program_url": "https://hackerone.com/bybit_fintech?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:56Z",
+      "captured_at": "2026-12-09T21:53:43Z",
       "published_asset_count": 14
     },
     {
@@ -90010,7 +90085,7 @@
       "name": "Krisp",
       "program_url": "https://hackerone.com/krisp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:21:26Z",
+      "captured_at": "2026-12-09T21:56:13Z",
       "published_asset_count": 19
     },
     {
@@ -90046,7 +90121,7 @@
       "name": "Bumba",
       "program_url": "https://hackerone.com/bumba_bbp?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:18:52Z",
+      "captured_at": "2026-12-09T21:53:38Z",
       "published_asset_count": 1
     },
     {
@@ -90165,7 +90240,7 @@
       "name": "Notion Labs, Inc.",
       "program_url": "https://hackerone.com/notion?type=team",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:22:24Z",
+      "captured_at": "2026-12-09T21:57:11Z",
       "published_asset_count": 13
     },
     {
@@ -90306,7 +90381,7 @@
       "name": "Nexo",
       "program_url": "https://app.intigriti.com/programs/nexo/nexo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:08Z"
+      "captured_at": "2026-12-09T22:02:53Z"
     },
     {
       "listing_id": "intigriti-069d131a65f4f903",
@@ -90424,7 +90499,7 @@
       "name": "VTM GO",
       "program_url": "https://app.intigriti.com/programs/dpgm/vtmgo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:09Z"
+      "captured_at": "2026-12-09T22:01:53Z"
     },
     {
       "listing_id": "intigriti-0c5bec9f65e46eb9",
@@ -90528,7 +90603,7 @@
       "name": "EURid",
       "program_url": "https://app.intigriti.com/programs/eurid/eurid",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:15Z"
+      "captured_at": "2026-12-09T22:01:58Z"
     },
     {
       "listing_id": "intigriti-11ea6c34a5fc8e32",
@@ -90653,7 +90728,7 @@
       "name": "Visma",
       "program_url": "https://app.intigriti.com/programs/visma/visma",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:17Z"
+      "captured_at": "2026-12-09T22:04:02Z"
     },
     {
       "listing_id": "intigriti-158f7f944718a82f",
@@ -90695,7 +90770,7 @@
       "name": "Fing Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/lansweeper/fing",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:52Z"
+      "captured_at": "2026-12-09T22:02:37Z"
     },
     {
       "listing_id": "intigriti-1bcc010eacd4c9da",
@@ -90730,7 +90805,7 @@
       "name": "Nexuzhealth Web PACS",
       "program_url": "https://app.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:11Z"
+      "captured_at": "2026-12-09T22:03:54Z"
     },
     {
       "listing_id": "intigriti-1c92df8e83902323",
@@ -90904,7 +90979,7 @@
       "name": "CM.com",
       "program_url": "https://app.intigriti.com/programs/cmcom/cmcom",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:24Z"
+      "captured_at": "2026-12-09T22:01:08Z"
     },
     {
       "listing_id": "intigriti-2310f52431fb92bd",
@@ -91000,7 +91075,7 @@
       "name": "SimScale",
       "program_url": "https://app.intigriti.com/programs/simscale/simscale",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:41Z"
+      "captured_at": "2026-12-09T22:03:25Z"
     },
     {
       "listing_id": "intigriti-28c8c743c9f94ea7",
@@ -91140,7 +91215,7 @@
       "name": "Mobile Vikings",
       "program_url": "https://app.intigriti.com/programs/mv/mobilevikings",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:05Z"
+      "captured_at": "2026-12-09T22:02:49Z"
     },
     {
       "listing_id": "intigriti-297bce59fcbb3886",
@@ -91224,7 +91299,7 @@
       "name": "Het Laatste Nieuws",
       "program_url": "https://app.intigriti.com/programs/dpgm/hetlaatstenieuws",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:56Z"
+      "captured_at": "2026-12-09T22:01:40Z"
     },
     {
       "listing_id": "intigriti-2a050558aa4f54b0",
@@ -91252,7 +91327,7 @@
       "name": "Skoda Auto Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:43Z"
+      "captured_at": "2026-12-09T22:03:27Z"
     },
     {
       "listing_id": "intigriti-2c18ef465c4e31be",
@@ -91490,7 +91565,7 @@
       "name": "Water-Link",
       "program_url": "https://app.intigriti.com/programs/waterlink/water-link",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:23Z"
+      "captured_at": "2026-12-09T22:04:07Z"
     },
     {
       "listing_id": "intigriti-2c2dabee89176699",
@@ -91651,7 +91726,7 @@
       "name": "intigriti",
       "program_url": "https://app.intigriti.com/programs/intigriti/intigriti",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:40Z"
+      "captured_at": "2026-12-09T22:02:25Z"
     },
     {
       "listing_id": "intigriti-2f2afe2d9629a12c",
@@ -91735,7 +91810,7 @@
       "name": "The Perfume Shop",
       "program_url": "https://app.intigriti.com/programs/aswatson/theperfumeshop",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:57Z"
+      "captured_at": "2026-12-09T22:00:39Z"
     },
     {
       "listing_id": "intigriti-2f33df335e66cf37",
@@ -91945,7 +92020,7 @@
       "name": "Superdrug",
       "program_url": "https://app.intigriti.com/programs/aswatson/superdrug",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:54Z"
+      "captured_at": "2026-12-09T22:00:37Z"
     },
     {
       "listing_id": "intigriti-301c300de67f9961",
@@ -92029,7 +92104,7 @@
       "name": "Voi Scooters",
       "program_url": "https://app.intigriti.com/programs/voi/voiscooters",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:19Z"
+      "captured_at": "2026-12-09T22:04:04Z"
     },
     {
       "listing_id": "intigriti-31a3459c141c4946",
@@ -92379,7 +92454,7 @@
       "name": "Intergamma",
       "program_url": "https://app.intigriti.com/programs/intergamma/intergamma",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:35Z"
+      "captured_at": "2026-12-09T22:02:19Z"
     },
     {
       "listing_id": "intigriti-3455bc1c56793e22",
@@ -92526,7 +92601,7 @@
       "name": "Capital.com",
       "program_url": "https://app.intigriti.com/programs/capitalcom/capitalcom",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:23Z"
+      "captured_at": "2026-12-09T22:01:06Z"
     },
     {
       "listing_id": "intigriti-3910db8612daa791",
@@ -92617,7 +92692,7 @@
       "name": "De Morgen",
       "program_url": "https://app.intigriti.com/programs/dpgm/demorgen",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:51Z"
+      "captured_at": "2026-12-09T22:01:35Z"
     },
     {
       "listing_id": "intigriti-3b4650952b890d2a",
@@ -92707,7 +92782,7 @@
       "name": "Venly",
       "program_url": "https://app.intigriti.com/programs/arkane/arkanenetwork",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:42Z"
+      "captured_at": "2026-12-09T22:00:25Z"
     },
     {
       "listing_id": "intigriti-42afa90b3827da99",
@@ -93015,7 +93090,7 @@
       "name": "Axel Springer National Media & Tech",
       "program_url": "https://app.intigriti.com/programs/axelspringerse/nmt",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:01Z"
+      "captured_at": "2026-12-09T22:00:44Z"
     },
     {
       "listing_id": "intigriti-43c2b66cd2246ab7",
@@ -93098,7 +93173,7 @@
       "name": "Cloudways by DigitalOcean",
       "program_url": "https://app.intigriti.com/programs/digitalocean/cloudways",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:43Z"
+      "captured_at": "2026-12-09T22:01:27Z"
     },
     {
       "listing_id": "intigriti-488ae04eb94bb38f",
@@ -93462,7 +93537,7 @@
       "name": "Kruidvat",
       "program_url": "https://app.intigriti.com/programs/aswatson/kruidvat",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:50Z"
+      "captured_at": "2026-12-09T22:00:33Z"
     },
     {
       "listing_id": "intigriti-489c0446da1855be",
@@ -93805,7 +93880,7 @@
       "name": "TrueLayer",
       "program_url": "https://app.intigriti.com/programs/truelayer/truelayer",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:59Z"
+      "captured_at": "2026-12-09T22:03:42Z"
     },
     {
       "listing_id": "intigriti-496fe858682dfcad",
@@ -93924,7 +93999,7 @@
       "name": "Nexuzhealth",
       "program_url": "https://app.intigriti.com/programs/nexuzhealth/nexuzhealth",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:10Z"
+      "captured_at": "2026-12-09T22:02:54Z"
     },
     {
       "listing_id": "intigriti-4a06d3848424d3ea",
@@ -93945,7 +94020,7 @@
       "name": "Housing Application (huisvestingsapp) Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/kuleuven/huisvesting",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:48Z"
+      "captured_at": "2026-12-09T22:02:33Z"
     },
     {
       "listing_id": "intigriti-4f3851c94514719c",
@@ -94097,7 +94172,7 @@
       "name": "SBB - Swiss Federal Railways",
       "program_url": "https://app.intigriti.com/programs/sbb/sbbglobal",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:37Z"
+      "captured_at": "2026-12-09T22:03:20Z"
     },
     {
       "listing_id": "intigriti-545a9316e98fac09",
@@ -94425,7 +94500,7 @@
       "name": "UZ Leuven",
       "program_url": "https://app.intigriti.com/programs/uz%20leuven/uzleuven",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:13Z"
+      "captured_at": "2026-12-09T22:03:58Z"
     },
     {
       "listing_id": "intigriti-5bab61afe0c2dd07",
@@ -94467,7 +94542,7 @@
       "name": "BMW Group Automotive",
       "program_url": "https://app.intigriti.com/programs/bmw/bmwgroup-automotive",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:19Z"
+      "captured_at": "2026-12-09T22:01:02Z"
     },
     {
       "listing_id": "intigriti-5bfd84aa5993ae61",
@@ -94572,12 +94647,19 @@
       "name": "Het Parool",
       "program_url": "https://app.intigriti.com/programs/dpgm/hetparool",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:58Z"
+      "captured_at": "2026-12-09T22:01:43Z"
     },
     {
       "listing_id": "intigriti-5c2f8a1fd693afa1",
       "status": "captured",
       "assets": [
+        {
+          "name": "www.socialdeal.nl",
+          "asset_type": "URL",
+          "location": "http://www.socialdeal.nl",
+          "group": "Tier 1",
+          "scope": "in"
+        },
         {
           "name": "Social Deal IOS APP",
           "asset_type": "iOS",
@@ -94586,17 +94668,31 @@
           "scope": "in"
         },
         {
-          "name": "www.socialdeal.nl/blog/",
+          "name": "https://partner.socialdeal.nl/",
           "asset_type": "URL",
-          "location": "http://www.socialdeal.nl/blog/",
+          "location": "https://partner.socialdeal.nl/",
           "group": "Tier 1",
           "scope": "in"
         },
         {
-          "name": "https://www.spontaan.nl/",
+          "name": "http://partner.socialdeal.de/",
           "asset_type": "URL",
-          "location": "https://www.spontaan.nl/",
-          "group": "Tier 2",
+          "location": "http://partner.socialdeal.de/",
+          "group": "Tier 1",
+          "scope": "in"
+        },
+        {
+          "name": "http://affiliate.socialdeal.nl/",
+          "asset_type": "URL",
+          "location": "http://affiliate.socialdeal.nl/",
+          "group": "Tier 1",
+          "scope": "in"
+        },
+        {
+          "name": "www.socialdeal.nl/blog/",
+          "asset_type": "URL",
+          "location": "http://www.socialdeal.nl/blog/",
+          "group": "Tier 1",
           "scope": "in"
         },
         {
@@ -94614,6 +94710,20 @@
           "scope": "in"
         },
         {
+          "name": "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+          "asset_type": "URL",
+          "location": "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+          "group": "Tier 2",
+          "scope": "in"
+        },
+        {
+          "name": "https://www.spontaan.nl/",
+          "asset_type": "URL",
+          "location": "https://www.spontaan.nl/",
+          "group": "Tier 2",
+          "scope": "in"
+        },
+        {
           "name": "http://www.whynot.com/",
           "asset_type": "URL",
           "location": "http://www.whynot.com/",
@@ -94626,13 +94736,6 @@
           "location": "https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/",
           "group": "Tier 2",
           "scope": "in"
-        },
-        {
-          "name": "www.socialdeal.nl",
-          "asset_type": "URL",
-          "location": "http://www.socialdeal.nl",
-          "group": "Tier 1",
-          "scope": "in"
         }
       ],
       "source_url": "https://app.intigriti.com/programs/socialdeal/socialdeal/detail",
@@ -94642,7 +94745,7 @@
       "name": "Social Deal",
       "program_url": "https://app.intigriti.com/programs/socialdeal/socialdeal",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:45Z"
+      "captured_at": "2026-12-09T22:03:29Z"
     },
     {
       "listing_id": "intigriti-631624525009fdeb",
@@ -94901,7 +95004,7 @@
       "name": "Delen Private Bank",
       "program_url": "https://app.intigriti.com/programs/delenprivatebank/privatebankdelen",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:40Z"
+      "captured_at": "2026-12-09T22:01:24Z"
     },
     {
       "listing_id": "intigriti-6880eb71eafb4af7",
@@ -95279,7 +95382,7 @@
       "name": "Posti Bug Bounty",
       "program_url": "https://app.intigriti.com/programs/posti/postibugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:27Z"
+      "captured_at": "2026-12-09T22:03:10Z"
     },
     {
       "listing_id": "intigriti-6a936ae77e6153a3",
@@ -95328,7 +95431,7 @@
       "name": "AMD Product Security Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/amd/amd",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:40Z"
+      "captured_at": "2026-12-09T22:00:21Z"
     },
     {
       "listing_id": "intigriti-6c718f89002da960",
@@ -95523,7 +95626,7 @@
       "name": "RIPE NCC",
       "program_url": "https://app.intigriti.com/programs/ripencc/ripencc",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:31Z"
+      "captured_at": "2026-12-09T22:03:15Z"
     },
     {
       "listing_id": "intigriti-70430e00f2feb4a3",
@@ -95551,7 +95654,7 @@
       "name": "Online enrollment for students Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:50Z"
+      "captured_at": "2026-12-09T22:02:34Z"
     },
     {
       "listing_id": "intigriti-74e2d3d36d7b75ef",
@@ -95614,7 +95717,7 @@
       "name": "eHealth Hub VZN KUL",
       "program_url": "https://app.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:09Z"
+      "captured_at": "2026-12-09T22:03:53Z"
     },
     {
       "listing_id": "intigriti-75e73143438d2023",
@@ -95725,7 +95828,7 @@
       "name": "Grafana Labs",
       "program_url": "https://app.intigriti.com/programs/grafanalabs/grafanaossbbp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:25Z"
+      "captured_at": "2026-12-09T22:02:08Z"
     },
     {
       "listing_id": "intigriti-78f5d4ac33ca017b",
@@ -95753,7 +95856,7 @@
       "name": "Aikido Security: Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/aikido/aikido",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:34Z"
+      "captured_at": "2026-12-09T22:00:17Z"
     },
     {
       "listing_id": "intigriti-7d5ba7d6826b3b2d",
@@ -95816,7 +95919,7 @@
       "name": "Sqills",
       "program_url": "https://app.intigriti.com/programs/sqills/sqillscorporatewebsite",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:49Z"
+      "captured_at": "2026-12-09T22:03:32Z"
     },
     {
       "listing_id": "intigriti-7d9777b80a650ca2",
@@ -95872,7 +95975,7 @@
       "name": "Algemeen Dagblad",
       "program_url": "https://app.intigriti.com/programs/dpgm/algemeendagblad",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:48Z"
+      "captured_at": "2026-12-09T22:01:33Z"
     },
     {
       "listing_id": "intigriti-828a6d2b7d8511ec",
@@ -96306,7 +96409,7 @@
       "name": "DigitalOcean",
       "program_url": "https://app.intigriti.com/programs/digitalocean/digitalocean",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:45Z"
+      "captured_at": "2026-12-09T22:01:29Z"
     },
     {
       "listing_id": "intigriti-8307183f06cec029",
@@ -96424,7 +96527,7 @@
       "name": "Humo",
       "program_url": "https://app.intigriti.com/programs/dpgm/humo",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:00Z"
+      "captured_at": "2026-12-09T22:01:44Z"
     },
     {
       "listing_id": "intigriti-878aaebced7e0cc3",
@@ -96529,7 +96632,7 @@
       "name": "Monzo Public Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:03Z"
+      "captured_at": "2026-12-09T22:02:47Z"
     },
     {
       "listing_id": "intigriti-9112625a73815592",
@@ -96634,7 +96737,7 @@
       "name": "Trouw",
       "program_url": "https://app.intigriti.com/programs/dpgm/trouw",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:05Z"
+      "captured_at": "2026-12-09T22:01:48Z"
     },
     {
       "listing_id": "intigriti-91226fb5a2d63d42",
@@ -96711,7 +96814,7 @@
       "name": "BMW Group",
       "program_url": "https://app.intigriti.com/programs/bmw/bmwgroup",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:17Z"
+      "captured_at": "2026-12-09T22:01:00Z"
     },
     {
       "listing_id": "intigriti-97eafb499da2fdb9",
@@ -96921,7 +97024,7 @@
       "name": "DataCamp",
       "program_url": "https://app.intigriti.com/programs/datacamp/datacamp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:37Z"
+      "captured_at": "2026-12-09T22:01:19Z"
     },
     {
       "listing_id": "intigriti-9b1c87de2b2d754c",
@@ -97816,7 +97919,7 @@
       "name": "Watsons",
       "program_url": "https://app.intigriti.com/programs/aswatson/watsons",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:59Z"
+      "captured_at": "2026-12-09T22:00:42Z"
     },
     {
       "listing_id": "intigriti-a36852fc9ef38048",
@@ -98025,7 +98128,7 @@
       "name": "Here Technologies",
       "program_url": "https://app.intigriti.com/programs/heretechnologies/heretechnologies",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:27Z"
+      "captured_at": "2026-12-09T22:02:09Z"
     },
     {
       "listing_id": "intigriti-a92fe9ae2d52c86d",
@@ -98438,7 +98541,7 @@
       "name": "Port of Antwerp-Bruges",
       "program_url": "https://app.intigriti.com/programs/portofantwerp/portofantwerp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:25Z",
+      "captured_at": "2026-12-09T22:03:09Z",
       "duplicate_source_rows": 1
     },
     {
@@ -98509,7 +98612,7 @@
       "name": "DPG Media",
       "program_url": "https://app.intigriti.com/programs/dpgm/dpgmedia",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:55Z"
+      "captured_at": "2026-12-09T22:01:38Z"
     },
     {
       "listing_id": "intigriti-aa34891c6a4d965a",
@@ -98592,7 +98695,7 @@
       "name": "Torfs",
       "program_url": "https://app.intigriti.com/programs/torfs/torfs",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:56Z"
+      "captured_at": "2026-12-09T22:03:41Z"
     },
     {
       "listing_id": "intigriti-ab40d9046879fe60",
@@ -98704,7 +98807,7 @@
       "name": "InnoGames",
       "program_url": "https://app.intigriti.com/programs/innogames/innogames",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:31Z"
+      "captured_at": "2026-12-09T22:02:15Z"
     },
     {
       "listing_id": "intigriti-ae62addf0fe136d2",
@@ -98884,7 +98987,7 @@
       "name": "Rivian Bug Bounty",
       "program_url": "https://app.intigriti.com/programs/rivian/rivianbugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:33Z"
+      "captured_at": "2026-12-09T22:03:17Z"
     },
     {
       "listing_id": "intigriti-b89f92cb496b8747",
@@ -99261,7 +99364,7 @@
       "name": "Uphold",
       "program_url": "https://app.intigriti.com/programs/Uphold/upholdcom",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:29Z"
+      "captured_at": "2026-12-09T22:00:11Z"
     },
     {
       "listing_id": "intigriti-bb81fb899e41a887",
@@ -99310,7 +99413,7 @@
       "name": "Altera",
       "program_url": "https://app.intigriti.com/programs/altera/altera",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:38Z"
+      "captured_at": "2026-12-09T22:00:21Z"
     },
     {
       "listing_id": "intigriti-bc5107b94ac916be",
@@ -99338,7 +99441,7 @@
       "name": "Arm",
       "program_url": "https://app.intigriti.com/programs/arm/arm",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:44Z"
+      "captured_at": "2026-12-09T22:00:27Z"
     },
     {
       "listing_id": "intigriti-beabd2ad0581e1a0",
@@ -99387,7 +99490,7 @@
       "name": "Dstny",
       "program_url": "https://app.intigriti.com/programs/dstny/dstnybugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:12Z"
+      "captured_at": "2026-12-09T22:01:56Z"
     },
     {
       "listing_id": "intigriti-bf5627ed97dc18ea",
@@ -99485,7 +99588,7 @@
       "name": "Soundtrack Technologies",
       "program_url": "https://app.intigriti.com/programs/syb/soundtrackyourbrand",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:51Z"
+      "captured_at": "2026-12-09T22:03:35Z"
     },
     {
       "listing_id": "intigriti-c1e7680283f3b791",
@@ -99650,7 +99753,7 @@
       "name": "VRT",
       "program_url": "https://app.intigriti.com/programs/vrtnv/vrtnv",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:21Z"
+      "captured_at": "2026-12-09T22:04:06Z"
     },
     {
       "listing_id": "intigriti-c825fcbd13fba543",
@@ -99706,7 +99809,7 @@
       "name": "De Volkskrant",
       "program_url": "https://app.intigriti.com/programs/dpgm/devolkskrant",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:53Z"
+      "captured_at": "2026-12-09T22:01:36Z"
     },
     {
       "listing_id": "intigriti-cac050d725fa29b1",
@@ -99993,7 +100096,7 @@
       "name": "Yahoo Bug Bounty",
       "program_url": "https://app.intigriti.com/programs/yahoo/yahoobugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:29Z"
+      "captured_at": "2026-12-09T22:04:12Z"
     },
     {
       "listing_id": "intigriti-ce47061ed8e1ea9b",
@@ -100063,7 +100166,7 @@
       "name": "Libelle",
       "program_url": "https://app.intigriti.com/programs/dpgm/libelle",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:03Z"
+      "captured_at": "2026-12-09T22:01:47Z"
     },
     {
       "listing_id": "intigriti-d32f03c94f468710",
@@ -100336,7 +100439,7 @@
       "name": "ICI PARIS XL",
       "program_url": "https://app.intigriti.com/programs/aswatson/iciparisxl",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:49Z"
+      "captured_at": "2026-12-09T22:00:31Z"
     },
     {
       "listing_id": "intigriti-d346f2c3e002e82e",
@@ -100490,7 +100593,7 @@
       "name": "Ninja Kiwi Games Bug Bounty program",
       "program_url": "https://app.intigriti.com/programs/ninjakiwigames/ninjakiwigames",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:14Z"
+      "captured_at": "2026-12-09T22:02:56Z"
     },
     {
       "listing_id": "intigriti-d53f4a5e29389737",
@@ -100539,7 +100642,7 @@
       "name": "Liferay DXP",
       "program_url": "https://app.intigriti.com/programs/liferay/liferaydxp",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:58Z"
+      "captured_at": "2026-12-09T22:02:43Z"
     },
     {
       "listing_id": "intigriti-d77b941b28bf7b97",
@@ -100672,7 +100775,7 @@
       "name": "Lansweeper Bug Bounty Program",
       "program_url": "https://app.intigriti.com/programs/lansweeper/lansweeper1",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:55Z"
+      "captured_at": "2026-12-09T22:02:39Z"
     },
     {
       "listing_id": "intigriti-db015fcfa248d8c2",
@@ -101113,7 +101216,7 @@
       "name": "Kinepolis Group",
       "program_url": "https://app.intigriti.com/programs/kinepolis/website",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:47Z"
+      "captured_at": "2026-12-09T22:02:29Z"
     },
     {
       "listing_id": "intigriti-e01da94530cd8bf0",
@@ -101210,7 +101313,7 @@
       "name": "PDQ bug bounty program",
       "program_url": "https://app.intigriti.com/programs/pdq/pdqcomprivate",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:19Z"
+      "captured_at": "2026-12-09T22:03:03Z"
     },
     {
       "listing_id": "intigriti-e2f3e3ddec74de2c",
@@ -101417,7 +101520,7 @@
       "name": "WP Engine Bug Bounty",
       "program_url": "https://app.intigriti.com/programs/wpengine/wpenginebugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:29:27Z"
+      "captured_at": "2026-12-09T22:04:11Z"
     },
     {
       "listing_id": "intigriti-e94903c743cf5371",
@@ -101970,7 +102073,7 @@
       "name": "Marionnaud",
       "program_url": "https://app.intigriti.com/programs/aswatson/marionnaud",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:53Z"
+      "captured_at": "2026-12-09T22:00:35Z"
     },
     {
       "listing_id": "intigriti-ea436f180ddfd4ad",
@@ -102040,7 +102143,7 @@
       "name": "Allegro",
       "program_url": "https://app.intigriti.com/programs/allegro/allegrobugbounty",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:25:36Z"
+      "captured_at": "2026-12-09T22:00:17Z"
     },
     {
       "listing_id": "intigriti-eec6a40c38d455c1",
@@ -102089,7 +102192,7 @@
       "name": "Tweakers",
       "program_url": "https://app.intigriti.com/programs/dpgm/tweakers",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:27:07Z"
+      "captured_at": "2026-12-09T22:01:51Z"
     },
     {
       "listing_id": "intigriti-f065597c6124c877",
@@ -102257,7 +102360,7 @@
       "name": "Tomorrowland",
       "program_url": "https://app.intigriti.com/programs/tomorrowland/tomorrowland",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:55Z"
+      "captured_at": "2026-12-09T22:03:39Z"
     },
     {
       "listing_id": "intigriti-f67fd7e02341ee40",
@@ -102362,6 +102465,13 @@
           "scope": "in"
         },
         {
+          "name": "*.circula.com",
+          "asset_type": "Wildcard",
+          "location": null,
+          "group": null,
+          "scope": "out"
+        },
+        {
           "name": "www.personio.de",
           "asset_type": "URL",
           "location": "http:// www.personio.de",
@@ -102411,7 +102521,7 @@
       "name": "Personio",
       "program_url": "https://app.intigriti.com/programs/personio/personio",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:28:21Z"
+      "captured_at": "2026-12-09T22:03:05Z"
     },
     {
       "listing_id": "intigriti-f6f7221a746d596f",
@@ -102565,7 +102675,7 @@
       "name": "Bpost",
       "program_url": "https://app.intigriti.com/programs/bpost/dummy",
       "directory_program_type": "paid_bounty",
-      "captured_at": "2026-12-08T19:26:20Z"
+      "captured_at": "2026-12-09T22:01:04Z"
     },
     {
       "listing_id": "intigriti-f80b2fe8a24e9060",
