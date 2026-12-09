@@ -22,10 +22,11 @@
   ],
   "summary": "One GitHub API allowed collaboration consent to change without the pull-request author's permission. A base-repository maintainer could consequently gain unauthorized write access to a contributor's branch. This second finding received its own researcher-reported USD 10,000 award.",
   "root_cause": "One API path omitted the pull-request-author entitlement required to change collaboration consent.",
-  "impact": "A base-repository maintainer could gain unauthorized write access to a contributor branch.",
+  "impact": "A base-repository maintainer could gain unauthorized write access to a contributor branch. On Enterprise Server, GitHub describes an authenticated repository maintainer and notes that disabling private-repository forking prevents this scenario.",
   "defensive_takeaways": [
     "Keep collaboration consent separate from ordinary metadata privileges.",
-    "Enforce identical ownership rules across API implementations."
+    "Enforce identical ownership rules across API implementations.",
+    "Use a supported, patched GitHub Enterprise Server release. Required pull-request reviews and status checks can help prevent unauthorized changes from merging, but they do not replace the fix."
   ],
   "reward": {
     "amount": 10000,
@@ -75,7 +76,7 @@
       "precision": "day",
       "basis": "explicit",
       "source_id": "primary",
-      "note": "github.com deployment; Enterprise Server releases followed March 2, 2021."
+      "note": "This is the GitHub.com fix date reported by the researcher. The first fixed GitHub Enterprise Server releases were 3.0.1, 2.22.7, 2.21.15 and 2.20.24 in early March 2021."
     },
     "paid": {
       "value": null,
@@ -113,7 +114,7 @@
       "title": "Messing with GitHub’s fork collaboration for fun and profit",
       "type": "researcher",
       "author": "Teddy Katz",
-      "retrieved_at": "2026-10-02T15:12:00Z",
+      "retrieved_at": "2026-12-09T14:26:42Z",
       "supports": [
         "reward",
         "dates",
@@ -129,7 +130,7 @@
       "title": "GitHub Enterprise Server 3.0.1 security fixes",
       "type": "vendor",
       "author": "GitHub",
-      "retrieved_at": "2026-10-02T15:12:00Z",
+      "retrieved_at": "2026-12-09T14:26:42Z",
       "supports": [
         "cve",
         "root_cause",
@@ -142,8 +143,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T15:12:00Z",
-    "method": "Primary public source read; individual award and source provenance verified. No target testing or exploit reproduction performed.",
+    "reviewed_at": "2026-12-09T14:26:42Z",
+    "method": "Rechecked the researcher’s dated disclosure and separate award entries, and matched this CVE to GitHub’s Enterprise Server security notes and first patched versions.",
     "limitations": [
       "Award remains researcher-reported; vendor release notes corroborate the distinct CVE and remediation."
     ]

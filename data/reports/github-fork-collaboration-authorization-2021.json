@@ -22,10 +22,11 @@
   ],
   "summary": "GitHub checked fork-collaboration permissions differently when a setting was created and when it was changed. This could give an unauthorized user write access to affected public forks. The researcher reports a USD 20,000 award for this first finding in the article.",
   "root_cause": "Permission checks differed between creation and modification of the same collaboration setting.",
-  "impact": "An unauthorized user could obtain write access to affected public forks.",
+  "impact": "An unauthorized user could obtain write access to affected public forks. For Enterprise Server, GitHub identified authentication and the ability to fork the repository as prerequisites.",
   "defensive_takeaways": [
     "Centralize entitlement checks across mutation paths.",
-    "Verify that only an authorized owner can grant collaboration privileges."
+    "Verify that only an authorized owner can grant collaboration privileges.",
+    "Use a supported, patched GitHub Enterprise Server release. Required pull-request reviews and status checks can help prevent unauthorized changes from merging, but they do not replace the fix."
   ],
   "reward": {
     "amount": 20000,
@@ -75,7 +76,7 @@
       "precision": "day",
       "basis": "explicit",
       "source_id": "primary",
-      "note": "github.com deployment; Enterprise Server releases followed March 2, 2021."
+      "note": "This is the GitHub.com fix date reported by the researcher. The first fixed GitHub Enterprise Server releases were 3.0.1, 2.22.7, 2.21.15 and 2.20.24 in early March 2021."
     },
     "paid": {
       "value": null,
@@ -113,7 +114,7 @@
       "title": "Messing with GitHub’s fork collaboration for fun and profit",
       "type": "researcher",
       "author": "Teddy Katz",
-      "retrieved_at": "2026-10-02T15:12:00Z",
+      "retrieved_at": "2026-12-09T14:26:42Z",
       "supports": [
         "reward",
         "dates",
@@ -122,13 +123,27 @@
         "remediation",
         "cve"
       ]
+    },
+    {
+      "id": "vendor-release",
+      "url": "https://docs.github.com/en/enterprise-server@3.0/admin/release-notes",
+      "title": "GitHub Enterprise Server 3.0.1 security fixes",
+      "type": "vendor",
+      "author": "GitHub",
+      "retrieved_at": "2026-12-09T14:26:42Z",
+      "supports": [
+        "cve",
+        "impact",
+        "remediation",
+        "dates"
+      ]
     }
   ],
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T15:12:00Z",
-    "method": "Primary public source read; individual award and source provenance verified. No target testing or exploit reproduction performed.",
+    "reviewed_at": "2026-12-09T14:26:42Z",
+    "method": "Rechecked the researcher’s dated disclosure and separate award entries, and matched this CVE to GitHub’s Enterprise Server security notes and first patched versions.",
     "limitations": [
       "Award is reported by the cited source; cash settlement is not independently audited."
     ]

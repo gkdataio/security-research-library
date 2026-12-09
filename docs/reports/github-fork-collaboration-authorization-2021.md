@@ -20,12 +20,13 @@ Permission checks differed between creation and modification of the same collabo
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-An unauthorized user could obtain write access to affected public forks\.
+An unauthorized user could obtain write access to affected public forks\. For Enterprise Server, GitHub identified authentication and the ability to fork the repository as prerequisites\.
 
 ## Defensive lessons
 
 - Centralize entitlement checks across mutation paths\.
 - Verify that only an authorized owner can grant collaboration privileges\.
+- Use a supported, patched GitHub Enterprise Server release\. Required pull-request reviews and status checks can help prevent unauthorized changes from merging, but they do not replace the fix\.
 
 ## Award and evidence
 
@@ -43,19 +44,20 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 - **public disclosure:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **reported:** 2021-01-22; precision: day; basis: explicit; source: [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) (source ID: primary).
 - **awarded:** 2021-03-02; precision: day; basis: explicit; source: [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) (source ID: primary).
-- **fixed:** 2021-01-27; precision: day; basis: explicit; source: [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) (source ID: primary). github\.com deployment; Enterprise Server releases followed March 2, 2021\.
+- **fixed:** 2021-01-27; precision: day; basis: explicit; source: [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) (source ID: primary). This is the GitHub\.com fix date reported by the researcher\. The first fixed GitHub Enterprise Server releases were 3\.0\.1, 2\.22\.7, 2\.21\.15 and 2\.20\.24 in early March 2021\.
 - **paid:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **award announced:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **mitigated:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 
 ## Verification limits
 
-Reviewed: 2026-10-02T15:12:00Z. Primary public source read; individual award and source provenance verified\. No target testing or exploit reproduction performed\.
+Reviewed: 2026-12-09T14:26:42Z. Rechecked the researcher’s dated disclosure and separate award entries, and matched this CVE to GitHub’s Enterprise Server security notes and first patched versions\.
 
 - Award is reported by the cited source; cash settlement is not independently audited\.
 
 ## Sources and attribution
 
-- [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) — Teddy Katz; source ID: primary; retrieved 2026-10-02T15:12:00Z.
+- [Messing with GitHub’s fork collaboration for fun and profit](<https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html>) — Teddy Katz; source ID: primary; retrieved 2026-12-09T14:26:42Z.
+- [GitHub Enterprise Server 3\.0\.1 security fixes](<https://docs.github.com/en/enterprise-server@3.0/admin/release-notes>) — GitHub; source ID: vendor-release; retrieved 2026-12-09T14:26:42Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
