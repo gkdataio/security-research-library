@@ -10,7 +10,7 @@ Search aliases: server-side-request-forgery.
 
 Publication groups use original selected-source publication dates, retaining their recorded precision and uncertainty. Learning relevance is editorial, not evidence that a vulnerability remains present. Review dates, CVE years and later page updates are not publication dates. [Date and classification rules](../vulnerability-navigation.md).
 
-On this page: [Award-backed reports](#award-reports) · [Educational case studies](#case-studies) · [Learning references](#learning)
+On this page: [Award-backed reports](#award-reports) · [Educational case studies](#case-studies) · [Learning references](#learning) · [Conceptual diagrams](#conceptual-diagrams)
 
 <a id="award-reports"></a>
 ## Award-backed reports
@@ -93,6 +93,13 @@ No mapped records with an established publication date in this year.
   Classification: Server-side request forgery \(SSRF\) (source explicit). OWASP explicitly provides server-side request forgery prevention guidance rather than an individual disclosure\.
   Evidence: [Server-Side Request Forgery Prevention Cheat Sheet](<https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html>); location: SSRF prevention guidance.
   2025–2026 learning relevance (editorial): Use destination-policy and network-isolation principles for service review; the living reference has no established original publication date\.
+
+<a id="conceptual-diagrams"></a>
+## Related conceptual diagrams
+
+These defensive diagrams illustrate ideas from the reports above. They do not depict vendor architecture.
+
+- [Layer server-request destination controls](<../diagram-gallery.md#server-request-destination-policy>)
 
 ---
 

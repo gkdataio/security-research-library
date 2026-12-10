@@ -12,7 +12,7 @@ Subtypes: [Blind XSS](<blind-xss.md>) · [Reflected XSS \(RXSS\)](<reflected-xss
 
 Publication groups use original selected-source publication dates, retaining their recorded precision and uncertainty. Learning relevance is editorial, not evidence that a vulnerability remains present. Review dates, CVE years and later page updates are not publication dates. [Date and classification rules](../vulnerability-navigation.md).
 
-On this page: [Award-backed reports](#award-reports) · [Educational case studies](#case-studies) · [Learning references](#learning)
+On this page: [Award-backed reports](#award-reports) · [Educational case studies](#case-studies) · [Learning references](#learning) · [Conceptual diagrams](#conceptual-diagrams)
 
 <a id="award-reports"></a>
 ## Award-backed reports
@@ -199,6 +199,13 @@ No mapped records with an established publication date in this year.
   Classification: Cross-site scripting \(XSS\) (source explicit). The guide explicitly addresses DOM-based XSS prevention when handling browser messages\.
   Evidence: [HTML5 Security Cheat Sheet: Web Messaging](<https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html>); location: Web Messaging guidance.
   2025–2026 learning relevance (editorial): Keep origin validation and safe handling of message content distinct; a living guide with unknown publication date is not a new disclosure\.
+
+<a id="conceptual-diagrams"></a>
+## Related conceptual diagrams
+
+These defensive diagrams illustrate ideas from the reports above. They do not depict vendor architecture.
+
+- [Browser messages need separate trust checks](<../diagram-gallery.md#browser-message-authority-boundaries>)
 
 ---
 

@@ -42,7 +42,7 @@ The library includes bug bounty writeups, vulnerability disclosures, learning re
 </p>
 <!-- END README BUTTONS: browse -->
 
-Choose a vulnerability type to find related reports, learning resources and diagrams. Type pages group 2025–2026 publications separately from older examples and those with unknown dates. Award-backed reports, educational case studies and learning references stay clearly labeled.
+Choose a vulnerability type to find related reports and learning resources, plus any diagrams linked to those reports. Type pages group 2025–2026 publications separately from older examples and those with unknown dates. Award-backed reports, educational case studies and learning references stay clearly labeled.
 
 Quick links: [Cross-site scripting (XSS)](docs/vulnerabilities/xss.md) ([Stored](docs/vulnerabilities/stored-xss.md) · [Reflected / RXSS](docs/vulnerabilities/reflected-xss.md) · [Blind](docs/vulnerabilities/blind-xss.md)) · [Server-side request forgery (SSRF)](docs/vulnerabilities/ssrf.md) · [Server-side template injection (SSTI)](docs/vulnerabilities/ssti.md)
 
