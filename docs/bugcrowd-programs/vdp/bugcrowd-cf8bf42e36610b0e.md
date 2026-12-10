@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T22:04:32Z.
+**Capture time:** 2026-12-10T23:49:29Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -18,15 +18,14 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/abinbev-vdp/changelog/d43acc32-046b-44b4-9fe3-7e0cc8818ab5.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/abinbev-vdp/changelog/0cc020a6-f0bf-4106-8942-2c4a2a311778.json>)
 
-## In-scope entries (359)
+## In-scope entries (358)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | \*\.ab-inbev\.com | website | https://www\.ab-inbev\.com/ | In scope | — |
 | \*\.somosmaz\.com | website | https://\*\.somosmaz\.com | In scope | — |
-| \*\.tapit\.com\.co | website | https://tapit\.com\.co | In scope | — |
 | \*\.modelorama\.com\.mx | website | https://www\.modelorama\.com\.mx/ | In scope | — |
 | \*\.membeers\.com/ | website | https://membeers\.com/ | In scope | — |
 | \*\.brewtech-abi\.com/ | website | https://www\.brewtech-abi\.com/ | In scope | — |

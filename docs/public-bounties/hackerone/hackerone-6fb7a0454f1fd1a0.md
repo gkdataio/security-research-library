@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:55:39Z.
+**Capture time:** 2026-12-10T23:40:39Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/hilton/assets/download_csv.csv>)
 
@@ -43,7 +43,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | resmax\.hilton\.com | URL | — | — | Bounty eligible |
 | \*\.hilton\.com\.cn | WILDCARD | — | — | Bounty eligible |
 
-## Out-of-scope entries (13)
+## Out-of-scope entries (14)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -60,6 +60,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | a1\.hilton\.com | URL | — | — | Not bounty eligible |
 | \*\.hamptonhotels\.com\.cn | WILDCARD | — | — | Not bounty eligible |
 | hhibeachandtennis\.com | URL | — | — | Not bounty eligible |
+| api\.groupsync\.com | URL | — | — | Not bounty eligible |
 
 **Limits**
 

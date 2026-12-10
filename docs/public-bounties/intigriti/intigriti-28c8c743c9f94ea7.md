@@ -10,17 +10,18 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T22:02:49Z.
+**Capture time:** 2026-12-10T23:47:46Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/mv/mobilevikings/detail>)
 
-## In-scope entries (18)
+## In-scope entries (19)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | mobilevikings\.be | URL | http://mobilevikings\.be | Tier 1 | — |
 | api\.unleashed\.be | URL | http://api\.unleashed\.be | Tier 1 | — |
 | uwa\.mobilevikings\.be | URL | http://uwa\.mobilevikings\.be | Tier 1 | — |
+| https://auth\.mobilevikings\.be | URL | https://auth\.mobilevikings\.be | Tier 1 | — |
 | jimmobile\.be | URL | http://jimmobile\.be | Tier 2 | — |
 | vpn\.mobilevikings\.be | URL | http://vpn\.mobilevikings\.be | Tier 2 | — |
 | \*\.mas\.mobilevikings\.be | Wildcard | — | Tier 3 | — |

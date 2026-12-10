@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:47:56Z.
+**Capture time:** 2026-12-10T23:32:54Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Hospitality.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/thefork-mbb-og/changelog/03044428-9524-46e6-8fb4-7b16a7a9032f.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/thefork-mbb-og/changelog/893d68d7-98d5-432d-811c-cf74f0620992.json>)
 
 ## In-scope entries (17)
 

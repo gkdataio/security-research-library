@@ -29,7 +29,7 @@
       "name": "Progress Software - WS_FTP VDP",
       "program_url": "https://bugcrowd.com/engagements/wsftp-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:54Z",
+      "captured_at": "2026-12-10T23:36:52Z",
       "published_asset_count": 2
     },
     {
@@ -59,7 +59,7 @@
       "name": "Sonic Healthcare Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/sonic-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:04Z",
+      "captured_at": "2026-12-10T23:31:02Z",
       "published_asset_count": 2
     },
     {
@@ -131,7 +131,7 @@
       "name": "RMIT University Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/rmit-university-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:43:50Z",
+      "captured_at": "2026-12-10T23:28:48Z",
       "published_asset_count": 8
     },
     {
@@ -191,7 +191,7 @@
       "name": "Candid VDP Pro Engagement",
       "program_url": "https://bugcrowd.com/engagements/candid-vdppro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:23:42Z",
+      "captured_at": "2026-12-10T23:08:40Z",
       "published_asset_count": 3
     },
     {
@@ -235,7 +235,7 @@
       "name": "Royal Automotive Club of Victoria (RACV) Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/racv-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:46Z",
+      "captured_at": "2026-12-10T23:27:44Z",
       "published_asset_count": 4
     },
     {
@@ -585,7 +585,7 @@
       "name": "Northwestern Mutual VDP",
       "program_url": "https://bugcrowd.com/engagements/northwestern-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:22Z",
+      "captured_at": "2026-12-10T23:23:20Z",
       "published_asset_count": 15
     },
     {
@@ -615,7 +615,7 @@
       "name": "McDonald's Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/mcdonalds",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:20Z",
+      "captured_at": "2026-12-10T23:21:18Z",
       "published_asset_count": 2
     },
     {
@@ -645,7 +645,7 @@
       "name": "Stryker",
       "program_url": "https://bugcrowd.com/engagements/stryker-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:12Z",
+      "captured_at": "2026-12-10T23:32:10Z",
       "published_asset_count": 2
     },
     {
@@ -766,7 +766,7 @@
       "name": "University of Melbourne Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/uni-melbourne-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:49:28Z",
+      "captured_at": "2026-12-10T23:34:26Z",
       "published_asset_count": 15
     },
     {
@@ -1006,7 +1006,7 @@
       "name": "Insignia Financial Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/insigniafinancial",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:32:28Z",
+      "captured_at": "2026-12-10T23:17:26Z",
       "published_asset_count": 32
     },
     {
@@ -1036,7 +1036,7 @@
       "name": "Deutsche Bank Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/deutschebank-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:04Z",
+      "captured_at": "2026-12-10T23:12:02Z",
       "published_asset_count": 2
     },
     {
@@ -1059,7 +1059,7 @@
       "name": "Bureau of Indian Affairs",
       "program_url": "https://bugcrowd.com/engagements/bia-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:21:50Z",
+      "captured_at": "2026-12-10T23:06:48Z",
       "published_asset_count": 1
     },
     {
@@ -1103,7 +1103,7 @@
       "name": "LegalZoom VDP",
       "program_url": "https://bugcrowd.com/engagements/legalzoom-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:34:28Z",
+      "captured_at": "2026-12-10T23:19:26Z",
       "published_asset_count": 4
     },
     {
@@ -1224,7 +1224,7 @@
       "name": "Blackbaud Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/blackbaud-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:22:30Z",
+      "captured_at": "2026-12-10T23:07:28Z",
       "published_asset_count": 15
     },
     {
@@ -1289,7 +1289,7 @@
       "name": "Ulta Beauty Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/ultabeauty-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:48:56Z",
+      "captured_at": "2026-12-10T23:33:54Z",
       "published_asset_count": 7
     },
     {
@@ -1546,7 +1546,7 @@
       "name": "Federal Trade Commission: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/ftc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:18Z",
+      "captured_at": "2026-12-10T23:15:16Z",
       "published_asset_count": 14
     },
     {
@@ -1611,7 +1611,7 @@
       "name": "Social Security Administration: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/ssa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:32Z",
+      "captured_at": "2026-12-10T23:31:30Z",
       "published_asset_count": 7
     },
     {
@@ -1823,7 +1823,7 @@
       "name": "Webflow Vulnerability Disclosure Pro Engagement",
       "program_url": "https://bugcrowd.com/engagements/webflow-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:34Z",
+      "captured_at": "2026-12-10T23:36:32Z",
       "published_asset_count": 28
     },
     {
@@ -1853,7 +1853,7 @@
       "name": "Millennium Challenge Corporation: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/mcc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:16Z",
+      "captured_at": "2026-12-10T23:21:14Z",
       "published_asset_count": 2
     },
     {
@@ -1953,7 +1953,7 @@
       "name": "Bupa Australia Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/bupa-aus-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:23:34Z",
+      "captured_at": "2026-12-10T23:08:32Z",
       "published_asset_count": 12
     },
     {
@@ -2312,7 +2312,7 @@
       "name": "Telefónica Germany",
       "program_url": "https://bugcrowd.com/engagements/telefonicavdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:32Z",
+      "captured_at": "2026-12-10T23:32:30Z",
       "published_asset_count": 49
     },
     {
@@ -2532,7 +2532,7 @@
       "name": "Hemi Labs VDP",
       "program_url": "https://bugcrowd.com/engagements/hemi",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:12Z",
+      "captured_at": "2026-12-10T23:16:10Z",
       "published_asset_count": 26
     },
     {
@@ -2611,7 +2611,7 @@
       "name": "Sunrun Vulnerability Disclosure Pro Engagement",
       "program_url": "https://bugcrowd.com/engagements/sunrun-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:16Z",
+      "captured_at": "2026-12-10T23:32:14Z",
       "published_asset_count": 9
     },
     {
@@ -2869,7 +2869,7 @@
       "name": "Eurofins Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/eurofins-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:08Z",
+      "captured_at": "2026-12-10T23:14:06Z",
       "published_asset_count": 1
     },
     {
@@ -2899,7 +2899,7 @@
       "name": "U.S. Fish and Wildlife Service",
       "program_url": "https://bugcrowd.com/engagements/fws-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:22Z",
+      "captured_at": "2026-12-10T23:15:20Z",
       "published_asset_count": 2
     },
     {
@@ -3102,16 +3102,16 @@
           "scope": "out"
         }
       ],
-      "source_url": "https://bugcrowd.com/engagements/petpooja-vdp-pro/changelog/9a16bb5d-a730-4647-9555-6b94dd0aba3b.json",
+      "source_url": "https://bugcrowd.com/engagements/petpooja-vdp-pro/changelog/fec5bf0e-3fc6-4612-b014-1c4ccdc9dd79.json",
       "source_method": "public_bugcrowd_scope_groups",
       "scope_groups": 3,
-      "published_at": "2026-10-06T10:22:09.729Z",
+      "published_at": "2026-12-10T03:39:22.014Z",
       "listing_id": "bugcrowd-28627fc78f00152f",
       "platform": "Bugcrowd",
       "name": "Petpooja Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/petpooja-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:10Z",
+      "captured_at": "2026-12-10T23:26:08Z",
       "published_asset_count": 28
     },
     {
@@ -3197,7 +3197,7 @@
       "name": "US Environmental Protection Agency Vulnerability Disclosure",
       "program_url": "https://bugcrowd.com/engagements/epa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:28:48Z",
+      "captured_at": "2026-12-10T23:13:46Z",
       "published_asset_count": 10
     },
     {
@@ -3396,7 +3396,7 @@
       "name": "Geotab: VDP",
       "program_url": "https://bugcrowd.com/engagements/geotab-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:42Z",
+      "captured_at": "2026-12-10T23:15:40Z",
       "published_asset_count": 23
     },
     {
@@ -3426,7 +3426,7 @@
       "name": "Progress Software - LoadMaster",
       "program_url": "https://bugcrowd.com/engagements/loadmaster-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:34:56Z",
+      "captured_at": "2026-12-10T23:19:54Z",
       "published_asset_count": 2
     },
     {
@@ -3540,7 +3540,7 @@
       "name": "Connecteam Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/connecteam-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:10Z",
+      "captured_at": "2026-12-10T23:11:08Z",
       "published_asset_count": 14
     },
     {
@@ -3591,7 +3591,7 @@
       "name": "State of Maryland Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/maryland-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:00Z",
+      "captured_at": "2026-12-10T23:20:58Z",
       "published_asset_count": 5
     },
     {
@@ -3656,7 +3656,7 @@
       "name": "Hack Me!",
       "program_url": "https://bugcrowd.com/engagements/hackme",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:04Z",
+      "captured_at": "2026-12-10T23:16:02Z",
       "published_asset_count": 7
     },
     {
@@ -3686,7 +3686,7 @@
       "name": "Bureau of Land Management",
       "program_url": "https://bugcrowd.com/engagements/blm-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:22:34Z",
+      "captured_at": "2026-12-10T23:07:32Z",
       "published_asset_count": 2
     },
     {
@@ -3821,7 +3821,7 @@
       "name": "Village Roadshow Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/village-roadshow-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:58Z",
+      "captured_at": "2026-12-10T23:35:56Z",
       "published_asset_count": 17
     },
     {
@@ -3858,7 +3858,7 @@
       "name": "Bureau of Reclamation",
       "program_url": "https://bugcrowd.com/engagements/usbr-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:12Z",
+      "captured_at": "2026-12-10T23:35:10Z",
       "published_asset_count": 3
     },
     {
@@ -3895,7 +3895,7 @@
       "name": "Zaxbys Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/zaxbys-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:52:18Z",
+      "captured_at": "2026-12-10T23:37:16Z",
       "published_asset_count": 3
     },
     {
@@ -4075,7 +4075,7 @@
       "name": "Gaming Corps Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/gamingcorps-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:26Z",
+      "captured_at": "2026-12-10T23:15:24Z",
       "published_asset_count": 1
     },
     {
@@ -4126,7 +4126,7 @@
       "name": "Monash University Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/monash-esf",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:48Z",
+      "captured_at": "2026-12-10T23:21:46Z",
       "published_asset_count": 5
     },
     {
@@ -4170,7 +4170,7 @@
       "name": "Department of Interior: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/doi-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:56Z",
+      "captured_at": "2026-12-10T23:12:54Z",
       "published_asset_count": 4
     },
     {
@@ -4530,7 +4530,7 @@
       "name": "The Kroger Co - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/kroger-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:33:52Z",
+      "captured_at": "2026-12-10T23:18:50Z",
       "published_asset_count": 46
     },
     {
@@ -4553,7 +4553,7 @@
       "name": "Trimble Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/trimble-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:48:32Z",
+      "captured_at": "2026-12-10T23:33:30Z",
       "published_asset_count": 1
     },
     {
@@ -4597,7 +4597,7 @@
       "name": "SeatGeek Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/seatgeek-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:40Z",
+      "captured_at": "2026-12-10T23:29:38Z",
       "published_asset_count": 4
     },
     {
@@ -4620,7 +4620,7 @@
       "name": "U. S. Wildland Fire Service - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/owf-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:50Z",
+      "captured_at": "2026-12-10T23:25:48Z",
       "published_asset_count": 1
     },
     {
@@ -4671,7 +4671,7 @@
       "name": "Ohio Attorney General's Office Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/ohio-ago-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:54Z",
+      "captured_at": "2026-12-10T23:23:52Z",
       "published_asset_count": 5
     },
     {
@@ -4708,7 +4708,7 @@
       "name": "Genius",
       "program_url": "https://bugcrowd.com/engagements/Genius-VDP",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:04:24Z",
+      "captured_at": "2026-12-10T23:49:21Z",
       "published_asset_count": 3
     },
     {
@@ -4759,7 +4759,7 @@
       "name": "Cisco ThousandEyes Vulnerability Disclosure Program (VDP)",
       "program_url": "https://bugcrowd.com/engagements/thousandeyes-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:48:08Z",
+      "captured_at": "2026-12-10T23:33:06Z",
       "published_asset_count": 5
     },
     {
@@ -4789,7 +4789,7 @@
       "name": "Office of Surface Mining Reclamation and Enforcement: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/osmre-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:22Z",
+      "captured_at": "2026-12-10T23:25:20Z",
       "published_asset_count": 2
     },
     {
@@ -4812,7 +4812,7 @@
       "name": "Samsonite Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/samsonite-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:16Z",
+      "captured_at": "2026-12-10T23:29:14Z",
       "published_asset_count": 1
     },
     {
@@ -4842,7 +4842,7 @@
       "name": "New Balance VDP",
       "program_url": "https://bugcrowd.com/engagements/newbalance-vdppro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:37:50Z",
+      "captured_at": "2026-12-10T23:22:48Z",
       "published_asset_count": 2
     },
     {
@@ -4879,7 +4879,7 @@
       "name": "TNS Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/tns-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:48:16Z",
+      "captured_at": "2026-12-10T23:33:14Z",
       "published_asset_count": 3
     },
     {
@@ -4909,7 +4909,7 @@
       "name": "U.S. Chemical Safety and Hazard Investigation Board - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/csb-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:40Z",
+      "captured_at": "2026-12-10T23:11:38Z",
       "published_asset_count": 2
     },
     {
@@ -4967,7 +4967,7 @@
       "name": "National Football League (NFL) Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/nfl-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:02Z",
+      "captured_at": "2026-12-10T23:23:00Z",
       "published_asset_count": 6
     },
     {
@@ -5102,7 +5102,7 @@
       "name": "Progress Software - DevTools",
       "program_url": "https://bugcrowd.com/engagements/devtools-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:24Z",
+      "captured_at": "2026-12-10T23:12:22Z",
       "published_asset_count": 17
     },
     {
@@ -5139,7 +5139,7 @@
       "name": "Adore Me Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/adoreme-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:04:48Z",
+      "captured_at": "2026-12-10T23:49:45Z",
       "published_asset_count": 3
     },
     {
@@ -5190,7 +5190,7 @@
       "name": "SmartThings Vulnerability Disclosure",
       "program_url": "https://bugcrowd.com/engagements/smartthings",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:45:48Z",
+      "captured_at": "2026-12-10T23:30:46Z",
       "published_asset_count": 5
     },
     {
@@ -5234,7 +5234,7 @@
       "name": "WestJet's Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/westjet-disclose",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:38Z",
+      "captured_at": "2026-12-10T23:36:36Z",
       "published_asset_count": 4
     },
     {
@@ -5257,7 +5257,7 @@
       "name": "Progress Software - Corporate Websites",
       "program_url": "https://bugcrowd.com/engagements/corporatewebsites-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:18Z",
+      "captured_at": "2026-12-10T23:11:16Z",
       "published_asset_count": 1
     },
     {
@@ -5574,7 +5574,7 @@
       "name": "Department of Homeland Security: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/dhs-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:32Z",
+      "captured_at": "2026-12-10T23:12:30Z",
       "published_asset_count": 43
     },
     {
@@ -5646,7 +5646,7 @@
       "name": "Flybuys Australia Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/flybuys-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:08Z",
+      "captured_at": "2026-12-10T23:15:06Z",
       "published_asset_count": 8
     },
     {
@@ -5669,7 +5669,7 @@
       "name": "Citi's Responsible Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/citi",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:25:02Z",
+      "captured_at": "2026-12-10T23:10:00Z",
       "published_asset_count": 1
     },
     {
@@ -5692,7 +5692,7 @@
       "name": "Gartner Responsible Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/gartner-disclosure",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:34Z",
+      "captured_at": "2026-12-10T23:15:32Z",
       "published_asset_count": 1
     },
     {
@@ -5715,7 +5715,7 @@
       "name": "Inter-American Foundation - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/iaf-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:52Z",
+      "captured_at": "2026-12-10T23:16:50Z",
       "published_asset_count": 1
     },
     {
@@ -5829,7 +5829,7 @@
       "name": "Universal Service Administrative Co Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/usac-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:04Z",
+      "captured_at": "2026-12-10T23:35:02Z",
       "published_asset_count": 14
     },
     {
@@ -5896,7 +5896,7 @@
       "name": "Labcorp's Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/labcorp-vdp1",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:34:00Z",
+      "captured_at": "2026-12-10T23:18:58Z",
       "published_asset_count": 3
     },
     {
@@ -5947,7 +5947,7 @@
       "name": "Figment Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/figment-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:36Z",
+      "captured_at": "2026-12-10T23:14:34Z",
       "published_asset_count": 5
     },
     {
@@ -5970,7 +5970,7 @@
       "name": "The Bureau of Indian Education Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/bie-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:21:54Z",
+      "captured_at": "2026-12-10T23:06:52Z",
       "published_asset_count": 1
     },
     {
@@ -6070,7 +6070,7 @@
       "name": "ANZ Responsible Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/anz-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:05:28Z",
+      "captured_at": "2026-12-10T23:50:25Z",
       "published_asset_count": 12
     },
     {
@@ -6100,7 +6100,7 @@
       "name": "Progress Software - WhatsUp Gold",
       "program_url": "https://bugcrowd.com/engagements/whatsupgold-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:46Z",
+      "captured_at": "2026-12-10T23:36:44Z",
       "published_asset_count": 2
     },
     {
@@ -6151,7 +6151,7 @@
       "name": "Progress Software - OpenEdge",
       "program_url": "https://bugcrowd.com/engagements/openedge-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:39:30Z",
+      "captured_at": "2026-12-10T23:24:28Z",
       "published_asset_count": 5
     },
     {
@@ -6209,7 +6209,7 @@
       "name": "OWASP Vulnerability Disclosure Program Engagement",
       "program_url": "https://bugcrowd.com/engagements/owasp-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:34Z",
+      "captured_at": "2026-12-10T23:25:32Z",
       "published_asset_count": 6
     },
     {
@@ -6442,7 +6442,7 @@
       "name": "Allstate Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/allstate-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:05:20Z",
+      "captured_at": "2026-12-10T23:50:17Z",
       "published_asset_count": 31
     },
     {
@@ -6563,7 +6563,7 @@
       "name": "Lumen VDP",
       "program_url": "https://bugcrowd.com/engagements/lumenvdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:12Z",
+      "captured_at": "2026-12-10T23:20:10Z",
       "published_asset_count": 15
     },
     {
@@ -6614,7 +6614,7 @@
       "name": "Cisco AppDynamics Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/appdynamics-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:05:32Z",
+      "captured_at": "2026-12-10T23:50:29Z",
       "published_asset_count": 5
     },
     {
@@ -6735,7 +6735,7 @@
       "name": "Virtru Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/virtru-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:06Z",
+      "captured_at": "2026-12-10T23:36:04Z",
       "published_asset_count": 15
     },
     {
@@ -6814,7 +6814,7 @@
       "name": "Bed Bath and Beyond, Inc. | Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/overstockvdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:30Z",
+      "captured_at": "2026-12-10T23:25:28Z",
       "published_asset_count": 9
     },
     {
@@ -6872,7 +6872,7 @@
       "name": "Defense Nuclear Facilities Safety Board - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/dnfsb-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:52Z",
+      "captured_at": "2026-12-10T23:12:50Z",
       "published_asset_count": 6
     },
     {
@@ -6944,7 +6944,7 @@
       "name": "Department of Veterans Affairs",
       "program_url": "https://bugcrowd.com/engagements/va-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:34Z",
+      "captured_at": "2026-12-10T23:35:32Z",
       "published_asset_count": 8
     },
     {
@@ -7009,7 +7009,7 @@
       "name": "Progress Software - DataDirect",
       "program_url": "https://bugcrowd.com/engagements/datadirect-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:48Z",
+      "captured_at": "2026-12-10T23:11:46Z",
       "published_asset_count": 7
     },
     {
@@ -7032,7 +7032,7 @@
       "name": "Anecdotes Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/anecdotes-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:05:24Z",
+      "captured_at": "2026-12-10T23:50:21Z",
       "published_asset_count": 1
     },
     {
@@ -7083,7 +7083,7 @@
       "name": "Kinaxis Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/kinaxis-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:33:32Z",
+      "captured_at": "2026-12-10T23:18:30Z",
       "published_asset_count": 5
     },
     {
@@ -7113,7 +7113,7 @@
       "name": "InterWell Health Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/interwell-health-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:32:40Z",
+      "captured_at": "2026-12-10T23:17:38Z",
       "published_asset_count": 2
     },
     {
@@ -7171,7 +7171,7 @@
       "name": "Zoopla Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/houseful-zoopla-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:32Z",
+      "captured_at": "2026-12-10T23:16:30Z",
       "published_asset_count": 6
     },
     {
@@ -7476,7 +7476,7 @@
       "name": "Westpac Banking Corporation Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/westpac-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:51:42Z",
+      "captured_at": "2026-12-10T23:36:40Z",
       "published_asset_count": 15
     },
     {
@@ -7534,7 +7534,7 @@
       "name": "LTK Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/ltk-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:00Z",
+      "captured_at": "2026-12-10T23:19:58Z",
       "published_asset_count": 6
     },
     {
@@ -7634,7 +7634,7 @@
       "name": "United States Department of Agriculture: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/usda-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:16Z",
+      "captured_at": "2026-12-10T23:35:14Z",
       "published_asset_count": 12
     },
     {
@@ -7762,7 +7762,7 @@
       "name": "Arrow Electronics VDP",
       "program_url": "https://bugcrowd.com/engagements/arrow-electronics-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:06:00Z",
+      "captured_at": "2026-12-10T23:50:57Z",
       "published_asset_count": 16
     },
     {
@@ -7792,7 +7792,7 @@
       "name": "Cisco Customer and Partner Experience Cloud",
       "program_url": "https://bugcrowd.com/engagements/cisco-cpx-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:48Z",
+      "captured_at": "2026-12-10T23:09:46Z",
       "published_asset_count": 2
     },
     {
@@ -7822,7 +7822,7 @@
       "name": "APRA Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/apra-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:05:48Z",
+      "captured_at": "2026-12-10T23:50:45Z",
       "published_asset_count": 2
     },
     {
@@ -7873,7 +7873,7 @@
       "name": "National Science Foundation - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/nsf-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:30Z",
+      "captured_at": "2026-12-10T23:23:28Z",
       "published_asset_count": 5
     },
     {
@@ -7896,7 +7896,7 @@
       "name": "OWASP Java HTML Sanitizer",
       "program_url": "https://bugcrowd.com/engagements/owaspjavasanitizer",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:46Z",
+      "captured_at": "2026-12-10T23:25:44Z",
       "published_asset_count": 1
     },
     {
@@ -7926,7 +7926,7 @@
       "name": "OWASP Java Encoder",
       "program_url": "https://bugcrowd.com/engagements/owaspjavaencoder",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:42Z",
+      "captured_at": "2026-12-10T23:25:40Z",
       "published_asset_count": 2
     },
     {
@@ -8000,7 +8000,7 @@
       "name": "Progress Software - Chef",
       "program_url": "https://bugcrowd.com/engagements/chef-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:24Z",
+      "captured_at": "2026-12-10T23:09:22Z",
       "published_asset_count": 5
     },
     {
@@ -8066,7 +8066,7 @@
       "name": "National Park Service",
       "program_url": "https://bugcrowd.com/engagements/nps-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:26Z",
+      "captured_at": "2026-12-10T23:23:24Z",
       "published_asset_count": 4
     },
     {
@@ -8089,7 +8089,7 @@
       "name": "Progress Software - Flowmon",
       "program_url": "https://bugcrowd.com/engagements/flowmon-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:30:04Z",
+      "captured_at": "2026-12-10T23:15:02Z",
       "published_asset_count": 1
     },
     {
@@ -8112,7 +8112,7 @@
       "name": "OWASP CSRFGuard",
       "program_url": "https://bugcrowd.com/engagements/owaspcrsfguard",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:38Z",
+      "captured_at": "2026-12-10T23:25:36Z",
       "published_asset_count": 1
     },
     {
@@ -8135,7 +8135,7 @@
       "name": "EXIM - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/exim-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:12Z",
+      "captured_at": "2026-12-10T23:14:10Z",
       "published_asset_count": 1
     },
     {
@@ -8165,7 +8165,7 @@
       "name": "Court Services and Offender Supervision Agency: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/csosa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:44Z",
+      "captured_at": "2026-12-10T23:11:42Z",
       "published_asset_count": 2
     },
     {
@@ -8188,7 +8188,7 @@
       "name": "National Indian Gaming Commission",
       "program_url": "https://bugcrowd.com/engagements/nigc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:06Z",
+      "captured_at": "2026-12-10T23:23:04Z",
       "published_asset_count": 1
     },
     {
@@ -8507,7 +8507,7 @@
       "name": "Bendigo Bank Responsible Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/bendigobank-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:21:46Z",
+      "captured_at": "2026-12-10T23:06:44Z",
       "published_asset_count": 23
     },
     {
@@ -8530,7 +8530,7 @@
       "name": "Ledn Vulnerability Disclosure Pro Engagement",
       "program_url": "https://bugcrowd.com/engagements/ledn-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:34:20Z",
+      "captured_at": "2026-12-10T23:19:18Z",
       "published_asset_count": 1
     },
     {
@@ -8574,7 +8574,7 @@
       "name": "Pretrial Services Agency for the District of Columbia",
       "program_url": "https://bugcrowd.com/engagements/psa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:26Z",
+      "captured_at": "2026-12-10T23:27:24Z",
       "published_asset_count": 4
     },
     {
@@ -8597,7 +8597,7 @@
       "name": "RSAC Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/rsac-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:04Z",
+      "captured_at": "2026-12-10T23:29:02Z",
       "published_asset_count": 1
     },
     {
@@ -8655,7 +8655,7 @@
       "name": "Kmart Group (Kmart, Target) Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/kmartaustralia-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:33:44Z",
+      "captured_at": "2026-12-10T23:18:42Z",
       "published_asset_count": 6
     },
     {
@@ -8895,7 +8895,7 @@
       "name": "Sprout Social",
       "program_url": "https://bugcrowd.com/engagements/sproutsocial",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:24Z",
+      "captured_at": "2026-12-10T23:31:22Z",
       "published_asset_count": 32
     },
     {
@@ -9090,7 +9090,7 @@
       "name": "Victoria's Secret Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/victoriassecret-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:54Z",
+      "captured_at": "2026-12-10T23:35:52Z",
       "published_asset_count": 5
     },
     {
@@ -9127,7 +9127,7 @@
       "name": "Telstra Health VDP",
       "program_url": "https://bugcrowd.com/engagements/telstra-health",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:36Z",
+      "captured_at": "2026-12-10T23:32:34Z",
       "published_asset_count": 3
     },
     {
@@ -9248,7 +9248,7 @@
       "name": "ROKT Vulnerability Disclosure",
       "program_url": "https://bugcrowd.com/engagements/rokt-pte-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:43:54Z",
+      "captured_at": "2026-12-10T23:28:52Z",
       "published_asset_count": 15
     },
     {
@@ -9376,7 +9376,7 @@
       "name": "NAB's Responsible Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/nationalaustraliabankog",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:37:24Z",
+      "captured_at": "2026-12-10T23:22:22Z",
       "published_asset_count": 16
     },
     {
@@ -9434,7 +9434,7 @@
       "name": "Despegar Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/despegar-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:00Z",
+      "captured_at": "2026-12-10T23:11:58Z",
       "published_asset_count": 6
     },
     {
@@ -9478,7 +9478,7 @@
       "name": "Progress Software – Podio",
       "program_url": "https://bugcrowd.com/engagements/progress-podio-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:06Z",
+      "captured_at": "2026-12-10T23:27:04Z",
       "published_asset_count": 4
     },
     {
@@ -10082,7 +10082,7 @@
       "name": "CoStar Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/costar-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:26Z",
+      "captured_at": "2026-12-10T23:11:24Z",
       "published_asset_count": 84
     },
     {
@@ -10126,7 +10126,7 @@
       "name": "Service NSW Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:56Z",
+      "captured_at": "2026-12-10T23:29:54Z",
       "published_asset_count": 4
     },
     {
@@ -10177,7 +10177,7 @@
       "name": "University of Canterbury Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/university-canterbury-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:49:52Z",
+      "captured_at": "2026-12-10T23:34:50Z",
       "published_asset_count": 5
     },
     {
@@ -10200,7 +10200,7 @@
       "name": "Progress Software RAG",
       "program_url": "https://bugcrowd.com/engagements/progresssoftware-rag",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:14Z",
+      "captured_at": "2026-12-10T23:27:12Z",
       "published_asset_count": 1
     },
     {
@@ -10223,7 +10223,7 @@
       "name": "Privacy and Civil Liberties Oversight Board: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/pclob-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:02Z",
+      "captured_at": "2026-12-10T23:26:00Z",
       "published_asset_count": 1
     },
     {
@@ -10429,7 +10429,7 @@
       "name": "Rakuten Group, Inc. Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/rakuten-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:58Z",
+      "captured_at": "2026-12-10T23:27:56Z",
       "published_asset_count": 24
     },
     {
@@ -10452,7 +10452,7 @@
       "name": "Postal Regulatory Commission Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/prc-vdp1",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:54Z",
+      "captured_at": "2026-12-10T23:26:52Z",
       "published_asset_count": 1
     },
     {
@@ -10482,7 +10482,7 @@
       "name": "Federal Housing Finance Agency Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/fhfa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:28Z",
+      "captured_at": "2026-12-10T23:14:26Z",
       "published_asset_count": 2
     },
     {
@@ -10624,7 +10624,7 @@
       "name": "Home Depot Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/home-depot-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:20Z",
+      "captured_at": "2026-12-10T23:16:18Z",
       "published_asset_count": 18
     },
     {
@@ -10654,7 +10654,7 @@
       "name": "Sky Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/sky-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:45:36Z",
+      "captured_at": "2026-12-10T23:30:34Z",
       "published_asset_count": 2
     },
     {
@@ -10684,7 +10684,7 @@
       "name": "Roobet Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/roobet-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:43:58Z",
+      "captured_at": "2026-12-10T23:28:56Z",
       "published_asset_count": 2
     },
     {
@@ -10771,7 +10771,7 @@
       "name": "Gusto VDP",
       "program_url": "https://bugcrowd.com/engagements/gusto-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:00Z",
+      "captured_at": "2026-12-10T23:15:58Z",
       "published_asset_count": 7
     },
     {
@@ -10850,7 +10850,7 @@
       "name": "Progress Software - ShareFile",
       "program_url": "https://bugcrowd.com/engagements/sharefile-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:45:00Z",
+      "captured_at": "2026-12-10T23:29:58Z",
       "published_asset_count": 9
     },
     {
@@ -11062,7 +11062,7 @@
       "name": "Seagate VDP",
       "program_url": "https://bugcrowd.com/engagements/seagate-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:37Z",
+      "captured_at": "2026-12-10T23:29:34Z",
       "published_asset_count": 28
     },
     {
@@ -11113,7 +11113,7 @@
       "name": "HealthifyMe's Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/healthifyme",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:08Z",
+      "captured_at": "2026-12-10T23:16:06Z",
       "published_asset_count": 5
     },
     {
@@ -11164,7 +11164,7 @@
       "name": "Bath & Body Works Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/bbw-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:21:38Z",
+      "captured_at": "2026-12-10T23:06:36Z",
       "published_asset_count": 5
     },
     {
@@ -11187,7 +11187,7 @@
       "name": "United States International Trade Commission - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/usitc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:30Z",
+      "captured_at": "2026-12-10T23:35:28Z",
       "published_asset_count": 1
     },
     {
@@ -11217,7 +11217,7 @@
       "name": "Cisco Meraki Responsible Disclosure",
       "program_url": "https://bugcrowd.com/engagements/cisco-meraki-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:52Z",
+      "captured_at": "2026-12-10T23:09:50Z",
       "published_asset_count": 2
     },
     {
@@ -11247,7 +11247,7 @@
       "name": "Lucid Motors Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/lucidmotors-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:04Z",
+      "captured_at": "2026-12-10T23:20:02Z",
       "published_asset_count": 2
     },
     {
@@ -11270,7 +11270,7 @@
       "name": "Umbrella Corporation Demo VDP",
       "program_url": "https://bugcrowd.com/engagements/umbrella-demo-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:49:16Z",
+      "captured_at": "2026-12-10T23:34:14Z",
       "published_asset_count": 1
     },
     {
@@ -11314,7 +11314,7 @@
       "name": "Keurig Dr Pepper Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/keurigdrpepper-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:33:24Z",
+      "captured_at": "2026-12-10T23:18:22Z",
       "published_asset_count": 4
     },
     {
@@ -11358,7 +11358,7 @@
       "name": "Progress Software - Corticon",
       "program_url": "https://bugcrowd.com/engagements/corticon-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:26:22Z",
+      "captured_at": "2026-12-10T23:11:20Z",
       "published_asset_count": 4
     },
     {
@@ -11395,7 +11395,7 @@
       "name": "Bord Gais Energy VDP",
       "program_url": "https://bugcrowd.com/engagements/bordgaisenergy",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:23:06Z",
+      "captured_at": "2026-12-10T23:08:04Z",
       "published_asset_count": 3
     },
     {
@@ -11432,7 +11432,7 @@
       "name": "Council of the Inspectors General on Integrity and Efficiency Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/cigie-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:44Z",
+      "captured_at": "2026-12-10T23:09:42Z",
       "published_asset_count": 3
     },
     {
@@ -11644,7 +11644,7 @@
       "name": "Minnesota Secretary of State VDP",
       "program_url": "https://bugcrowd.com/engagements/mn-secretary-of-state-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:40Z",
+      "captured_at": "2026-12-10T23:21:38Z",
       "published_asset_count": 28
     },
     {
@@ -11690,7 +11690,7 @@
       "name": "National Labor Relations Board: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/nlrb-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:14Z",
+      "captured_at": "2026-12-10T23:23:12Z",
       "published_asset_count": 1
     },
     {
@@ -11734,7 +11734,7 @@
       "name": "Marqeta Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/marqeta-vdp-public",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:52Z",
+      "captured_at": "2026-12-10T23:20:50Z",
       "published_asset_count": 4
     },
     {
@@ -11757,7 +11757,7 @@
       "name": "Stake Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/stake-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:44Z",
+      "captured_at": "2026-12-10T23:31:42Z",
       "published_asset_count": 1
     },
     {
@@ -12032,7 +12032,7 @@
       "name": "Assa Abloy America's",
       "program_url": "https://bugcrowd.com/engagements/assaabloy-americas-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:06:08Z",
+      "captured_at": "2026-12-10T23:51:05Z",
       "published_asset_count": 37
     },
     {
@@ -12335,7 +12335,7 @@
       "name": "Optus Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/optus-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:39:58Z",
+      "captured_at": "2026-12-10T23:24:56Z",
       "published_asset_count": 41
     },
     {
@@ -12911,7 +12911,7 @@
       "name": "U.S. Department of Commerce - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/usdoc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:20Z",
+      "captured_at": "2026-12-10T23:35:18Z",
       "published_asset_count": 80
     },
     {
@@ -13116,7 +13116,7 @@
       "name": "IAG Loyalty (Avios) Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/iagloyalty-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:32:00Z",
+      "captured_at": "2026-12-10T23:16:58Z",
       "published_asset_count": 27
     },
     {
@@ -13202,7 +13202,7 @@
       "name": "Centers for Medicare & Medicaid Services (CMS) - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/cms-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:25:26Z",
+      "captured_at": "2026-12-10T23:10:24Z",
       "published_asset_count": 10
     },
     {
@@ -13225,7 +13225,7 @@
       "name": "State of California VDP",
       "program_url": "https://bugcrowd.com/engagements/cdt-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:06Z",
+      "captured_at": "2026-12-10T23:09:04Z",
       "published_asset_count": 1
     },
     {
@@ -13269,7 +13269,7 @@
       "name": "U.S. Small Business Administration (SBA) Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/sba-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:32Z",
+      "captured_at": "2026-12-10T23:29:30Z",
       "published_asset_count": 4
     },
     {
@@ -13453,7 +13453,7 @@
       "name": "Progress Software - MarkLogic VDP",
       "program_url": "https://bugcrowd.com/engagements/marklogic-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:48Z",
+      "captured_at": "2026-12-10T23:20:46Z",
       "published_asset_count": 24
     },
     {
@@ -13483,7 +13483,7 @@
       "name": "Office of Natural Resources Revenue",
       "program_url": "https://bugcrowd.com/engagements/onrr-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:39:14Z",
+      "captured_at": "2026-12-10T23:24:12Z",
       "published_asset_count": 2
     },
     {
@@ -13618,7 +13618,7 @@
       "name": "DICK'S Sporting Goods",
       "program_url": "https://bugcrowd.com/engagements/dickssportinggoods",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:36Z",
+      "captured_at": "2026-12-10T23:12:34Z",
       "published_asset_count": 17
     },
     {
@@ -13655,7 +13655,7 @@
       "name": "Quitelike Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/quitelike-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:42:38Z",
+      "captured_at": "2026-12-10T23:27:36Z",
       "published_asset_count": 3
     },
     {
@@ -13727,7 +13727,7 @@
       "name": "Plusgrade Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/plusgrade-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:42Z",
+      "captured_at": "2026-12-10T23:26:40Z",
       "published_asset_count": 8
     },
     {
@@ -15416,7 +15416,7 @@
       "name": "Ziff Davis Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/ziffdavis-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:52:22Z",
+      "captured_at": "2026-12-10T23:37:20Z",
       "published_asset_count": 239
     },
     {
@@ -15467,7 +15467,7 @@
       "name": "Stability AI US Services Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/stability-ai-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:36Z",
+      "captured_at": "2026-12-10T23:31:34Z",
       "published_asset_count": 5
     },
     {
@@ -15497,7 +15497,7 @@
       "name": "HSBC Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/hsbc-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:40Z",
+      "captured_at": "2026-12-10T23:16:38Z",
       "published_asset_count": 2
     },
     {
@@ -15912,7 +15912,7 @@
       "name": "United Airlines",
       "program_url": "https://bugcrowd.com/engagements/united-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:49:44Z",
+      "captured_at": "2026-12-10T23:34:42Z",
       "published_asset_count": 57
     },
     {
@@ -16243,7 +16243,7 @@
       "name": "Nine Entertainment Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/nine-entertainment-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:10Z",
+      "captured_at": "2026-12-10T23:23:08Z",
       "published_asset_count": 45
     },
     {
@@ -16324,7 +16324,7 @@
       "name": "Federal Deposit Insurance Corporation - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/fdic-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:20Z",
+      "captured_at": "2026-12-10T23:14:18Z",
       "published_asset_count": 4
     },
     {
@@ -16396,7 +16396,7 @@
       "name": "United States Agency for Global Media Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/usagm-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:08Z",
+      "captured_at": "2026-12-10T23:35:06Z",
       "published_asset_count": 8
     },
     {
@@ -16440,7 +16440,7 @@
       "name": "Kick Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/kick-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:33:28Z",
+      "captured_at": "2026-12-10T23:18:26Z",
       "published_asset_count": 4
     },
     {
@@ -16484,7 +16484,7 @@
       "name": "Progress Software - MOVEit - VDP",
       "program_url": "https://bugcrowd.com/engagements/moveit-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:37:08Z",
+      "captured_at": "2026-12-10T23:22:06Z",
       "published_asset_count": 4
     },
     {
@@ -16591,7 +16591,7 @@
       "name": "EchoStar Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/dish-network-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:48Z",
+      "captured_at": "2026-12-10T23:12:46Z",
       "published_asset_count": 13
     },
     {
@@ -16635,7 +16635,7 @@
       "name": "Pension Benefit Guaranty Corporation VDP",
       "program_url": "https://bugcrowd.com/engagements/pbgc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:40:58Z",
+      "captured_at": "2026-12-10T23:25:56Z",
       "published_asset_count": 4
     },
     {
@@ -16672,7 +16672,7 @@
       "name": "Progress Software - Sitefinity",
       "program_url": "https://bugcrowd.com/engagements/sitefinity-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:45:16Z",
+      "captured_at": "2026-12-10T23:30:14Z",
       "published_asset_count": 3
     },
     {
@@ -16689,13 +16689,6 @@
           "name": "*.somosmaz.com",
           "asset_type": "website",
           "location": "https://*.somosmaz.com",
-          "group": "In scope",
-          "scope": "in"
-        },
-        {
-          "name": "*.tapit.com.co",
-          "asset_type": "website",
-          "location": "https://tapit.com.co",
           "group": "In scope",
           "scope": "in"
         },
@@ -19192,17 +19185,17 @@
           "scope": "in"
         }
       ],
-      "source_url": "https://bugcrowd.com/engagements/abinbev-vdp/changelog/d43acc32-046b-44b4-9fe3-7e0cc8818ab5.json",
+      "source_url": "https://bugcrowd.com/engagements/abinbev-vdp/changelog/0cc020a6-f0bf-4106-8942-2c4a2a311778.json",
       "source_method": "public_bugcrowd_scope_groups",
       "scope_groups": 1,
-      "published_at": "2025-12-12T12:43:30.599Z",
+      "published_at": "2026-12-10T15:45:32.610Z",
       "listing_id": "bugcrowd-cf8bf42e36610b0e",
       "platform": "Bugcrowd",
       "name": "AB InBev Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/abinbev-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:04:32Z",
-      "published_asset_count": 359
+      "captured_at": "2026-12-10T23:49:29Z",
+      "published_asset_count": 358
     },
     {
       "status": "captured",
@@ -19294,7 +19287,7 @@
       "name": "Absolute Software Vulnerability Disclosure Pro Engagement",
       "program_url": "https://bugcrowd.com/engagements/absolutesoftware-vdp-pro2",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T22:04:36Z",
+      "captured_at": "2026-12-10T23:49:33Z",
       "published_asset_count": 11
     },
     {
@@ -19674,7 +19667,7 @@
       "name": "Department of Labor",
       "program_url": "https://bugcrowd.com/engagements/dol-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:28:00Z",
+      "captured_at": "2026-12-10T23:12:58Z",
       "published_asset_count": 52
     },
     {
@@ -19781,7 +19774,7 @@
       "name": "Xero Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/xero-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:52:02Z",
+      "captured_at": "2026-12-10T23:37:00Z",
       "published_asset_count": 13
     },
     {
@@ -19832,7 +19825,7 @@
       "name": "Belong Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/belong-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:21:42Z",
+      "captured_at": "2026-12-10T23:06:40Z",
       "published_asset_count": 5
     },
     {
@@ -19897,7 +19890,7 @@
       "name": "OLX Group VDP",
       "program_url": "https://bugcrowd.com/engagements/olx-eu",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:39:06Z",
+      "captured_at": "2026-12-10T23:24:04Z",
       "published_asset_count": 7
     },
     {
@@ -20088,7 +20081,7 @@
       "name": "The NatWest Group Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/natwest-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:37:28Z",
+      "captured_at": "2026-12-10T23:22:26Z",
       "published_asset_count": 25
     },
     {
@@ -20272,7 +20265,7 @@
       "name": "U.S. Geological Survey",
       "program_url": "https://bugcrowd.com/engagements/usgs-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:50:26Z",
+      "captured_at": "2026-12-10T23:35:24Z",
       "published_asset_count": 24
     },
     {
@@ -20995,7 +20988,7 @@
       "name": "Department of the Treasury: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/treasury-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:48:24Z",
+      "captured_at": "2026-12-10T23:33:22Z",
       "published_asset_count": 101
     },
     {
@@ -21018,7 +21011,7 @@
       "name": "U.S International Development Finance Corporation - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/dfc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:27:28Z",
+      "captured_at": "2026-12-10T23:12:26Z",
       "published_asset_count": 1
     },
     {
@@ -21246,7 +21239,7 @@
       "name": "Equal Employment Opportunity Commission: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/eeoc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:28:24Z",
+      "captured_at": "2026-12-10T23:13:22Z",
       "published_asset_count": 12
     },
     {
@@ -21901,7 +21894,7 @@
       "name": "eMAG Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/emag-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:28:36Z",
+      "captured_at": "2026-12-10T23:13:34Z",
       "published_asset_count": 6
     },
     {
@@ -21952,7 +21945,7 @@
       "name": "State Farm VDP",
       "program_url": "https://bugcrowd.com/engagements/statefarm-esf",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:46:48Z",
+      "captured_at": "2026-12-10T23:31:46Z",
       "published_asset_count": 5
     },
     {
@@ -22129,7 +22122,7 @@
       "name": "Santos Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/santos-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:44:20Z",
+      "captured_at": "2026-12-10T23:29:18Z",
       "published_asset_count": 23
     },
     {
@@ -22180,7 +22173,7 @@
       "name": "JLL Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/jll-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:32:56Z",
+      "captured_at": "2026-12-10T23:17:54Z",
       "published_asset_count": 5
     },
     {
@@ -22246,7 +22239,7 @@
       "name": "BNZ Responsible Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/bnz",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:22:54Z",
+      "captured_at": "2026-12-10T23:07:52Z",
       "published_asset_count": 3
     },
     {
@@ -22304,7 +22297,7 @@
       "name": "CIBC VDP",
       "program_url": "https://bugcrowd.com/engagements/cibc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:40Z",
+      "captured_at": "2026-12-10T23:09:38Z",
       "published_asset_count": 6
     },
     {
@@ -22327,7 +22320,7 @@
       "name": "Phyn - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/phyn-belkin-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:18Z",
+      "captured_at": "2026-12-10T23:26:16Z",
       "published_asset_count": 1
     },
     {
@@ -22364,7 +22357,7 @@
       "name": "National Aeronautics and Space Administration (NASA) - Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/nasa-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:37:22Z",
+      "captured_at": "2026-12-10T23:22:18Z",
       "published_asset_count": 3
     },
     {
@@ -22464,7 +22457,7 @@
       "name": "Telstra VDP",
       "program_url": "https://bugcrowd.com/engagements/telstra-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:40Z",
+      "captured_at": "2026-12-10T23:32:38Z",
       "published_asset_count": 12
     },
     {
@@ -22684,7 +22677,7 @@
       "name": "Macquarie Group Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/macquarie-group-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:35:20Z",
+      "captured_at": "2026-12-10T23:20:18Z",
       "published_asset_count": 26
     },
     {
@@ -22707,7 +22700,7 @@
       "name": "National Transportation Safety Board: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/ntsb-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:38:34Z",
+      "captured_at": "2026-12-10T23:23:32Z",
       "published_asset_count": 1
     },
     {
@@ -22744,7 +22737,7 @@
       "name": "IAG Transform Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/iag-transform-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:31:56Z",
+      "captured_at": "2026-12-10T23:16:54Z",
       "published_asset_count": 3
     },
     {
@@ -22991,7 +22984,7 @@
       "name": "Cengage VDP",
       "program_url": "https://bugcrowd.com/engagements/cengage-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:24:14Z",
+      "captured_at": "2026-12-10T23:09:12Z",
       "published_asset_count": 33
     },
     {
@@ -23035,7 +23028,7 @@
       "name": "PostHog Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/posthog-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:41:50Z",
+      "captured_at": "2026-12-10T23:26:48Z",
       "published_asset_count": 4
     },
     {
@@ -23268,7 +23261,7 @@
       "name": "Federal Communications Commission: Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/fcc-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:29:16Z",
+      "captured_at": "2026-12-10T23:14:14Z",
       "published_asset_count": 31
     },
     {
@@ -23426,7 +23419,7 @@
       "name": "StrongDM Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/strongdm",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:47:08Z",
+      "captured_at": "2026-12-10T23:32:06Z",
       "published_asset_count": 16
     },
     {
@@ -23484,7 +23477,7 @@
       "name": "Shuffle Vulnerability Disclosure Program",
       "program_url": "https://bugcrowd.com/engagements/shuffle-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:45:08Z",
+      "captured_at": "2026-12-10T23:30:06Z",
       "published_asset_count": 6
     },
     {
@@ -24004,7 +23997,7 @@
       "name": "McKesson Vulnerability Disclosure Program (VDP) Engagement",
       "program_url": "https://bugcrowd.com/engagements/mckesson-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:36:24Z",
+      "captured_at": "2026-12-10T23:21:22Z",
       "published_asset_count": 72
     },
     {
@@ -24225,7 +24218,7 @@
       "name": "Unisys Vulnerability Disclosure Engagement",
       "program_url": "https://bugcrowd.com/engagements/unisys-vdp-pro",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:49:40Z",
+      "captured_at": "2026-12-10T23:34:38Z",
       "published_asset_count": 2
     },
     {
@@ -24283,7 +24276,7 @@
       "name": "Lenovo Responsible Disclosure",
       "program_url": "https://bugcrowd.com/engagements/lenovoresponsibledisclosure",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:34:32Z",
+      "captured_at": "2026-12-10T23:19:30Z",
       "published_asset_count": 6
     },
     {
@@ -24306,7 +24299,7 @@
       "name": "U.S. Securities and Exchange Commission (SEC) - Vulnerability Disclosure Program",
       "program_url": "https://gov.bugcrowd.net/engagements/sec-vdp",
       "directory_program_type": "vulnerability_disclosure",
-      "captured_at": "2026-12-09T21:52:40Z",
+      "captured_at": "2026-12-10T23:37:38Z",
       "published_asset_count": 1
     },
     {

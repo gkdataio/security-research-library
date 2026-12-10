@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:33:20Z.
+**Capture time:** 2026-12-10T23:18:18Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Computer Software.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/keepersecurity/changelog/0c2e8a25-07ad-4b8d-8846-a8a763faad93.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/keepersecurity/changelog/5409b477-e699-46b9-8370-94aeabb79611.json>)
 
 ## In-scope entries (22)
 
@@ -41,11 +41,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | Keeper Gateway | api | https://docs\.keeper\.io/en/keeperpam/privileged-access-manager/getting-started/gateways | In Scope | — |
 | SSO Connect Cloud and Automator Service | api | https://docs\.keeper\.io/sso-connect-cloud/ | In Scope | — |
 | SSO Connect On-Prem | api | https://docs\.keeper\.io/sso-connect-guide/ | In Scope | — |
-| Keeper Commander CLI/SDK | api | https://docs\.keeper\.io/en/keeperpam/commander-cli/overview | In Scope | — |
 | KeeperChat for Windows | other | https://www\.microsoft\.com/en-us/p/keeperchat/9pdqtcpn4kxn\#activetab=pivot:overviewtab | In Scope | — |
 | KeeperChat for iOS | ios | https://apps\.apple\.com/app/id1216446440 | In Scope | — |
 | KeeperChat for Android | android | https://play\.google\.com/store/apps/details?id=com\.keepersecurity\.chat&amp;hl=en\_US&amp;gl=US | In Scope | — |
 | KeeperChat for Mac | other | https://apps\.apple\.com/us/app/keeperchat/id1273303729?mt=12 | In Scope | — |
+| Keeper Commander CLI/SDK | api | https://docs\.keeper\.io/en/keeperpam/commander-cli/overview | In Scope | — |
 
 ## Out-of-scope entries (0)
 

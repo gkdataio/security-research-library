@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** verified policy record.
 
-**Capture time:** 2026-12-09T21:51:30Z.
+**Capture time:** 2026-12-10T23:36:28Z.
 
 **Directory category:** Bug Bounty.
 

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:32:36Z.
+**Capture time:** 2026-12-10T23:17:34Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,9 +18,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Technology.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/internetbrands-public/changelog/639b5d86-7109-41b0-9d90-9e4a1bb087f0.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/internetbrands-public/changelog/fc6cc9c0-2007-4f80-8987-e31865893d40.json>)
 
-## In-scope entries (24)
+## In-scope entries (23)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://www\.globalacademycme\.com | website | https://www\.globalacademycme\.com | In Scope | — |
 | https://www\.webmd\.com | website | https://www\.webmd\.com | In Scope | — |
 | https://login\.medscape\.com | website | https://login\.medscape\.com | In Scope | — |
-| https://portalv2\.lh360\.com | website | https://portalv2\.lh360\.com | In Scope | — |
 | https://www\.demandforced3\.com/ | website | https://www\.demandforced3\.com/ | In Scope | — |
 | https://www\.internetbrands\.com | other | https://www\.internetbrands\.com | In Scope | — |
 | https://ibconnect\.internetbrands\.com | other | https://ibconnect\.internetbrands\.com | In Scope | — |

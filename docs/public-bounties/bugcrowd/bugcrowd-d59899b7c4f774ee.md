@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:40:14Z.
+**Capture time:** 2026-12-10T23:25:12Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Utilities.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/originenergy-og1/changelog/0596f021-4ec5-453c-8ab9-08340895d163.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/originenergy-og1/changelog/eb756b56-33ec-4e8b-bdff-4b77cbeffa8f.json>)
 
 ## In-scope entries (23)
 

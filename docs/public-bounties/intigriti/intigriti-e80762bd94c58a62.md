@@ -12,7 +12,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Capture time:** 2026-10-03T15:51:33Z.
 
-**Latest refresh failed (2026-12-09T22:03:45Z):** Missing or ambiguous complete SSR asset table. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
+**Latest refresh failed (2026-12-10T23:48:42Z):** Missing or ambiguous complete SSR asset table. The capture status, rows and date on this page are retained evidence, not a current scope verification. [Refresh audit](<../../../data/scope-refresh-status.json>).
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/ubisoft/ubisoftgamesecbbp/preview/detail>)
 

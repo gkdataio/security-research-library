@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T22:01:29Z.
+**Capture time:** 2026-12-10T23:46:26Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/digitalocean/digitalocean/detail>)
 

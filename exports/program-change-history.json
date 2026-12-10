@@ -18076,6 +18076,744 @@
           ]
         }
       ]
+    },
+    {
+      "id": "4797595bed6cdebee482530cc09b5ff0bcb65392f0e35750176c18ab2e77384a",
+      "recorded_at": "2026-12-10T23:51:42Z",
+      "baseline_commit": "111a59c2cc07781d8645575adb116f3bed020e8b",
+      "baseline_digest": "4c7d733f2b4c6e03e56694b7d82899be2b24f3436e518b3d49694c76d0df0e27",
+      "current_digest": "8fdbfad928f1c6610bd8c7cd5d4034233ee426b85e9c23a112f65104c36d192c",
+      "changes": [
+        {
+          "key": "listing:bugcrowd-28627fc78f00152f",
+          "name": "Petpooja Vulnerability Disclosure Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/petpooja-vdp-pro",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-06T10:22:09.729Z",
+              "after": "2026-12-10T03:39:22.014Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/petpooja-vdp-pro/changelog/9a16bb5d-a730-4647-9555-6b94dd0aba3b.json",
+              "after": "https://bugcrowd.com/engagements/petpooja-vdp-pro/changelog/fec5bf0e-3fc6-4612-b014-1c4ccdc9dd79.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-65fd0d2e30008d52",
+          "name": "Internet Brands Public",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/internetbrands-public",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "website",
+                  "group": "In Scope",
+                  "location": "https://portalv2.lh360.com",
+                  "name": "https://portalv2.lh360.com",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-12-03T21:30:07.381Z",
+              "after": "2026-12-10T16:51:54.106Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/internetbrands-public/changelog/639b5d86-7109-41b0-9d90-9e4a1bb087f0.json",
+              "after": "https://bugcrowd.com/engagements/internetbrands-public/changelog/fc6cc9c0-2007-4f80-8987-e31865893d40.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-771bcebd44ede4d6",
+          "name": "Keeper Security Public Bounty Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/keepersecurity",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-05-19T01:37:38.093Z",
+              "after": "2026-12-09T23:14:16.907Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/keepersecurity/changelog/0c2e8a25-07ad-4b8d-8846-a8a763faad93.json",
+              "after": "https://bugcrowd.com/engagements/keepersecurity/changelog/5409b477-e699-46b9-8370-94aeabb79611.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-9052f631389a67cb",
+          "name": "T-Mobile",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/t-mobile",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-19T23:12:02.696Z",
+              "after": "2026-12-09T22:54:13.455Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/t-mobile/changelog/dd6629c8-185c-460d-be30-892cbb48e255.json",
+              "after": "https://bugcrowd.com/engagements/t-mobile/changelog/048ae878-5cab-46e9-be5c-532ca2ceb900.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-9e66537b932e44c2",
+          "name": "Optus Managed Bug Bounty",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/optus-mbb-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-11-12T03:47:12.712Z",
+              "after": "2026-12-10T02:41:35.994Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/optus-mbb-og/changelog/f038b67d-2ee9-45dc-b196-835db3dbc7c5.json",
+              "after": "https://bugcrowd.com/engagements/optus-mbb-og/changelog/289a0d52-c9ff-40e7-a93a-7b6a8979c3bb.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-cf8bf42e36610b0e",
+          "name": "AB InBev Vulnerability Disclosure Program",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/abinbev-vdp",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "website",
+                  "group": "In scope",
+                  "location": "https://tapit.com.co",
+                  "name": "*.tapit.com.co",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2025-12-12T12:43:30.599Z",
+              "after": "2026-12-10T15:45:32.610Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/abinbev-vdp/changelog/d43acc32-046b-44b4-9fe3-7e0cc8818ab5.json",
+              "after": "https://bugcrowd.com/engagements/abinbev-vdp/changelog/0cc020a6-f0bf-4106-8942-2c4a2a311778.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-d377eb320facc933",
+          "name": "TheFork Managed Bug Bounty Engagement",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/thefork-mbb-og",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-07-08T11:51:29.717Z",
+              "after": "2026-12-10T16:19:48.284Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/thefork-mbb-og/changelog/03044428-9524-46e6-8fb4-7b16a7a9032f.json",
+              "after": "https://bugcrowd.com/engagements/thefork-mbb-og/changelog/893d68d7-98d5-432d-811c-cf74f0620992.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-d59899b7c4f774ee",
+          "name": "Origin Energy",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/originenergy-og1",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.published_at",
+              "before": "2026-08-10T08:13:09.092Z",
+              "after": "2026-12-10T09:24:33.309Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/originenergy-og1/changelog/0596f021-4ec5-453c-8ab9-08340895d163.json",
+              "after": "https://bugcrowd.com/engagements/originenergy-og1/changelog/eb756b56-33ec-4e8b-bdff-4b77cbeffa8f.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:bugcrowd-d9e0b06dc68f5a80",
+          "name": "Viator",
+          "platform": "Bugcrowd",
+          "program_url": "https://bugcrowd.com/engagements/viator",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "website",
+                  "group": "Viator Out of Scope Targets",
+                  "location": null,
+                  "name": "mam.viator.com",
+                  "scope": "out"
+                }
+              ]
+            },
+            {
+              "field": "capture.published_at",
+              "before": "2026-10-06T09:27:53.187Z",
+              "after": "2026-12-10T11:31:44.255Z"
+            },
+            {
+              "field": "capture.source_url",
+              "before": "https://bugcrowd.com/engagements/viator/changelog/949c64c5-03c7-4d2f-b2bb-f7b553035db8.json",
+              "after": "https://bugcrowd.com/engagements/viator/changelog/6fd80759-6cf9-41d0-a7b5-7bf9b2354531.json"
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-138ac4fca16a5da5",
+          "name": "Wells Fargo Bounty",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/wellsfargo-bbp?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "apigw-uat-v1.wellsfargo.com",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "apigw-v1.wellsfargo.com",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-4636d52dbfb788be",
+          "name": "Anthropic",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/anthropic?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "OTHER",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "Claude Duet",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-6fb7a0454f1fd1a0",
+          "name": "Hilton",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/hilton?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "api.groupsync.com",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-8912ab2c0977be9a",
+          "name": "Twilio",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/twilio?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/segmentio",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/sendgrid",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/is-agent",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-android",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-browser",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-dotnet",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-go",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ios",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ios-dfp",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-java",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-management-go",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-management-python",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-mobile",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-node",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-php",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-python",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ruby",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-rust",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/terraform-provider-stytch",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/twilio",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/twilio-labs",
+                  "scope": "in"
+                }
+              ],
+              "added": []
+            },
+            {
+              "field": "capture.out_of_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/segmentio",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/sendgrid",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/is-agent",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-android",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-browser",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-dotnet",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-go",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ios",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ios-dfp",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-java",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-management-go",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-management-python",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-mobile",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-node",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-php",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-python",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-ruby",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/stytch-rust",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/stytchauth/terraform-provider-stytch",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/twilio",
+                  "scope": "out"
+                },
+                {
+                  "asset_type": "SOURCE_CODE",
+                  "bounty_eligible": false,
+                  "group": null,
+                  "location": null,
+                  "name": "github.com/twilio-labs",
+                  "scope": "out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:hackerone-f46392a06bbe04ba",
+          "name": "Yuga Labs",
+          "platform": "HackerOne",
+          "program_url": "https://hackerone.com/yuga_labs?type=team",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "SMART_CONTRACT",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "assets.mudwater.bayc.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "mudwater.bayc.com",
+                  "scope": "in"
+                },
+                {
+                  "asset_type": "URL",
+                  "bounty_eligible": true,
+                  "group": null,
+                  "location": null,
+                  "name": "mudwater.game",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "listing:intigriti-28c8c743c9f94ea7",
+          "name": "Mobile Vikings",
+          "platform": "Intigriti",
+          "program_url": "https://app.intigriti.com/programs/mv/mobilevikings",
+          "kind": "changed",
+          "fields": [
+            {
+              "field": "capture.in_scope",
+              "removed": [],
+              "added": [
+                {
+                  "asset_type": "URL",
+                  "group": "Tier 1",
+                  "location": "https://auth.mobilevikings.be",
+                  "name": "https://auth.mobilevikings.be",
+                  "scope": "in"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

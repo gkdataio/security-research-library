@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:53:11Z.
+**Capture time:** 2026-12-10T23:38:08Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/anthropic/assets/download_csv.csv>)
 
-## In-scope entries (14)
+## In-scope entries (15)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | anthropic\.atlassian\.com | URL | — | — | Bounty eligible |
 | Claude Desktop Extensions and Claude\.ai MCP servers | OTHER | — | — | Bounty eligible |
 | Claude in Chrome | OTHER | — | — | Bounty eligible |
+| Claude Duet | OTHER | — | — | Bounty eligible |
 
 ## Out-of-scope entries (1)
 

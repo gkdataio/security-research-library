@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:59:41Z.
+**Capture time:** 2026-12-10T23:44:41Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/wellsfargo-bbp/assets/download_csv.csv>)
 
@@ -33,9 +33,12 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | homeloans\.wellsfargo\.com | URL | — | — | Not bounty eligible |
 | accountoffers\.wellsfargo\.com | URL | — | — | Not bounty eligible |
 
-## Out-of-scope entries (0)
+## Out-of-scope entries (2)
 
-No explicit asset rows were captured in this category. The policy may still impose exclusions.
+| Asset | Type | Location | Group | Qualification |
+| --- | --- | --- | --- | --- |
+| apigw-v1\.wellsfargo\.com | URL | — | — | Not bounty eligible |
+| apigw-uat-v1\.wellsfargo\.com | URL | — | — | Not bounty eligible |
 
 **Limits**
 

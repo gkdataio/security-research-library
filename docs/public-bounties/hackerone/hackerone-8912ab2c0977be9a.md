@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:59:11Z.
+**Capture time:** 2026-12-10T23:44:11Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/twilio/assets/download_csv.csv>)
 
-## In-scope entries (84)
+## In-scope entries (63)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -51,27 +51,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | events\.twilio\.com | API | — | — | Bounty eligible |
 | flex-api\.twilio\.com | API | — | — | Bounty eligible |
 | frontline-api\.twilio\.com | API | — | — | Bounty eligible |
-| github\.com/segmentio | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/sendgrid | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/is-agent | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-android | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-browser | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-dotnet | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-go | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-ios | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-ios-dfp | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-java | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-management-go | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-management-python | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-mobile | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-node | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-php | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-python | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-ruby | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/stytch-rust | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/stytchauth/terraform-provider-stytch | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/twilio | SOURCE\_CODE | — | — | Bounty eligible |
-| github\.com/twilio-labs | SOURCE\_CODE | — | — | Bounty eligible |
 | iam\.twilio\.com | API | — | — | Bounty eligible |
 | insights\.twilio\.com | API | — | — | Bounty eligible |
 | intelligence\.twilio\.com | API | — | — | Bounty eligible |
@@ -103,7 +82,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | 1console\.twilio\.com | URL | — | — | Bounty eligible |
 | verify\.twilio\.com | API | — | — | Bounty eligible |
 
-## Out-of-scope entries (29)
+## Out-of-scope entries (50)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -124,6 +103,27 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | twiliotraining\.com | URL | — | — | Not bounty eligible |
 | zipwhip\.com | URL | — | — | Not bounty eligible |
 | jobs\.twilio\.com | URL | — | — | Not bounty eligible |
+| github\.com/segmentio | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/sendgrid | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/is-agent | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-android | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-browser | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-dotnet | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-go | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-ios | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-ios-dfp | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-java | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-management-go | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-management-python | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-mobile | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-node | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-php | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-python | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-ruby | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/stytch-rust | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/stytchauth/terraform-provider-stytch | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/twilio | SOURCE\_CODE | — | — | Not bounty eligible |
+| github\.com/twilio-labs | SOURCE\_CODE | — | — | Not bounty eligible |
 | apjevents\.twilio\.com | URL | — | — | Not bounty eligible |
 | portal\.partnerships\.twilio\.com | URL | — | — | Not bounty eligible |
 | partners\.segment\.com | URL | — | — | Not bounty eligible |

@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-09T21:50:46Z.
+**Capture time:** 2026-12-10T23:35:44Z.
 
 **Directory category:** Bug Bounty.
 
@@ -18,7 +18,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Industry:** Consumer Services.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/viator/changelog/949c64c5-03c7-4d2f-b2bb-f7b553035db8.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/viator/changelog/6fd80759-6cf9-41d0-a7b5-7bf9b2354531.json>)
 
 ## In-scope entries (11)
 
@@ -36,7 +36,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | partnerhelp\.viator\.com/ | website | https://partnerhelp\.viator\.com/ | Viator In Scope Targets  | — |
 | \*\.viator\.com | website | https://\*\.viator\.com | Viator In Scope Targets  | — |
 
-## Out-of-scope entries (8)
+## Out-of-scope entries (9)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | partnerresources\.viator\.com | website | — | Viator Out of Scope Targets | — |
 | api\.tapayments\.com | other | — | Viator Out of Scope Targets | — |
 | \*\.rc\.viatorinc\.com | other | — | Viator Out of Scope Targets | — |
+| mam\.viator\.com | website | — | Viator Out of Scope Targets | — |
 
 **Limits**
 
