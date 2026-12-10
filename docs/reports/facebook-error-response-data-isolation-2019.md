@@ -20,12 +20,12 @@ An error-handling configuration could include unintended application data in a r
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-A copyright-management request could return data fragments not intended for the requester\. The award reflected the vendor’s assessment of potential wider impact\.
+Facebook said a copyright-management error response could have returned unintended data fragments\. The vendor assessed broader potential impact when setting the award, but did not document a wider disclosure\.
 
 ## Defensive lessons
 
 - Apply data-minimization rules to error responses as well as successful responses\.
-- Review shared exception-handling behavior after an endpoint-level fix\.
+- After fixing a single response, check whether the same error-handling framework could expose data elsewhere\. Facebook reported an initial fix within hours and a broader framework fix after that review\.
 
 ## Award and evidence
 
@@ -50,7 +50,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T18:24:00Z. Read the official vendor retrospective and its explicit US-dollar per-report payment\. Summaries retain the vendor’s bounded impact statement\.
+Reviewed: 2026-12-10T14:18:52Z. Re-read Facebook’s official Spanish-language retrospective\. Checked the USD 65,000 payment, the scope of the reported finding, and the initial and follow-up remediation\. No target testing performed\.
 
 - Historical case; exact award, settlement and deployment dates are unknown\.
 - The source gives a high-level finding, not a complete technical advisory\.
@@ -61,6 +61,6 @@ Reviewed: 2026-10-02T18:24:00Z. Read the official vendor retrospective and its e
 
 ## Sources and attribution
 
-- [2019 Bug Bounty highlights, official Spanish edition](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: vendor-retrospective; retrieved 2026-10-02T18:24:00Z.
+- [2019 Bug Bounty highlights, official Spanish edition](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: vendor-retrospective; retrieved 2026-12-10T14:18:52Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

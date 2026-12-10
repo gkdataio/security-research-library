@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-09T14:26:42Z",
+  "latest_reviewed_at": "2026-12-10T14:18:52Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -8708,10 +8708,10 @@
       ],
       "summary": "Facebook error responses could include application data that the requester should not receive. The initial finding led Facebook to review a broader error-handling problem. Facebook confirms a USD 65,000 payment for the report.",
       "root_cause": "An error-handling configuration could include unintended application data in a response; subsequent review found a broader framework issue.",
-      "impact": "A copyright-management request could return data fragments not intended for the requester. The award reflected the vendor’s assessment of potential wider impact.",
+      "impact": "Facebook said a copyright-management error response could have returned unintended data fragments. The vendor assessed broader potential impact when setting the award, but did not document a wider disclosure.",
       "defensive_takeaways": [
         "Apply data-minimization rules to error responses as well as successful responses.",
-        "Review shared exception-handling behavior after an endpoint-level fix."
+        "After fixing a single response, check whether the same error-handling framework could expose data elsewhere. Facebook reported an initial fix within hours and a broader framework fix after that review."
       ],
       "reward": {
         "amount": 65000,
@@ -8799,7 +8799,7 @@
           "title": "2019 Bug Bounty highlights, official Spanish edition",
           "type": "vendor",
           "author": "Dan Gurfinkel / Facebook",
-          "retrieved_at": "2026-10-02T18:24:00Z",
+          "retrieved_at": "2026-12-10T14:18:52Z",
           "supports": [
             "reward",
             "dates",
@@ -8812,8 +8812,8 @@
       "primary_source_id": "vendor-retrospective",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T18:24:00Z",
-        "method": "Read the official vendor retrospective and its explicit US-dollar per-report payment. Summaries retain the vendor’s bounded impact statement.",
+        "reviewed_at": "2026-12-10T14:18:52Z",
+        "method": "Re-read Facebook’s official Spanish-language retrospective. Checked the USD 65,000 payment, the scope of the reported finding, and the initial and follow-up remediation. No target testing performed.",
         "limitations": [
           "Historical case; exact award, settlement and deployment dates are unknown.",
           "The source gives a high-level finding, not a complete technical advisory."
@@ -10976,10 +10976,11 @@
       ],
       "summary": "Safari could apply a website's existing camera and microphone permissions to the wrong website context. Ryan Pickren reports a USD 75,000 award for the combined findings, rather than a separate award for each bug.",
       "root_cause": "URL parsing, origin identity, and secure-context decisions were inconsistent with the identity used for stored permissions. Defensive design should use one coherent origin model across permission enforcement.",
-      "impact": "Unauthorized camera and microphone access under previously granted website permissions.",
+      "impact": "Pickren demonstrated camera access in a browser that had already granted media permission to a trusted site. The permission error could also affect microphone access; the demonstration does not establish access without a prior grant.",
       "defensive_takeaways": [
-        "Use one coherent origin model for permission enforcement.",
-        "Invalidate persistent consent when the underlying resource or trust context materially changes."
+        "Use one consistent definition of a website’s origin when checking stored permissions.",
+        "Invalidate stored permission when the trust context changes.",
+        "Apple documented fixes for the three listed vulnerabilities in Safari 13.0.5. Use a currently supported, updated release."
       ],
       "reward": {
         "amount": 75000,
@@ -11067,7 +11068,7 @@
           "title": "Safari origin confusion undermined stored media permissions",
           "type": "researcher",
           "author": "Ryan Pickren",
-          "retrieved_at": "2026-10-02T14:43:00Z",
+          "retrieved_at": "2026-12-10T14:18:52Z",
           "supports": [
             "reward",
             "dates",
@@ -11081,7 +11082,7 @@
           "title": "Apple security release advisory",
           "type": "vendor",
           "author": "Apple",
-          "retrieved_at": "2026-10-02T14:43:00Z",
+          "retrieved_at": "2026-12-10T14:18:52Z",
           "supports": [
             "dates",
             "cve",
@@ -11092,8 +11093,8 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:43:00Z",
-        "method": "Primary public sources read; individual reward, dates, and attribution reviewed. No target testing performed.",
+        "reviewed_at": "2026-12-10T14:18:52Z",
+        "method": "Re-read Ryan Pickren’s published overview and Apple’s Safari 13.0.5 security advisory. Checked the three CVEs, release timing, prior permission in the demonstration, and researcher-reported award. No target testing performed.",
         "limitations": [
           "One reported chain, not a $75,000 award for each CVE",
           "Broader project found seven bugs; source attributes this award to the camera exploit",

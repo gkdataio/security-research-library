@@ -20,12 +20,13 @@ URL parsing, origin identity, and secure-context decisions were inconsistent wit
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-Unauthorized camera and microphone access under previously granted website permissions\.
+Pickren demonstrated camera access in a browser that had already granted media permission to a trusted site\. The permission error could also affect microphone access; the demonstration does not establish access without a prior grant\.
 
 ## Defensive lessons
 
-- Use one coherent origin model for permission enforcement\.
-- Invalidate persistent consent when the underlying resource or trust context materially changes\.
+- Use one consistent definition of a website’s origin when checking stored permissions\.
+- Invalidate stored permission when the trust context changes\.
+- Apple documented fixes for the three listed vulnerabilities in Safari 13\.0\.5\. Use a currently supported, updated release\.
 
 ## Award and evidence
 
@@ -50,7 +51,7 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:43:00Z. Primary public sources read; individual reward, dates, and attribution reviewed\. No target testing performed\.
+Reviewed: 2026-12-10T14:18:52Z. Re-read Ryan Pickren’s published overview and Apple’s Safari 13\.0\.5 security advisory\. Checked the three CVEs, release timing, prior permission in the demonstration, and researcher-reported award\. No target testing performed\.
 
 - One reported chain, not a $75,000 award for each CVE
 - Broader project found seven bugs; source attributes this award to the camera exploit
@@ -59,7 +60,7 @@ Reviewed: 2026-10-02T14:43:00Z. Primary public sources read; individual reward, 
 
 ## Sources and attribution
 
-- [Safari origin confusion undermined stored media permissions](<https://www.ryanpickren.com/webcam-hacking-overview>) — Ryan Pickren; source ID: primary; retrieved 2026-10-02T14:43:00Z.
-- [Apple security release advisory](<https://support.apple.com/en-sa/103780>) — Apple; source ID: source-2; retrieved 2026-10-02T14:43:00Z.
+- [Safari origin confusion undermined stored media permissions](<https://www.ryanpickren.com/webcam-hacking-overview>) — Ryan Pickren; source ID: primary; retrieved 2026-12-10T14:18:52Z.
+- [Apple security release advisory](<https://support.apple.com/en-sa/103780>) — Apple; source ID: source-2; retrieved 2026-12-10T14:18:52Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
