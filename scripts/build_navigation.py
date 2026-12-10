@@ -223,7 +223,7 @@ def build(root=ROOT):
     from category_navigation import category_pages
     pages.update(category_pages(root, reports, resources, diagrams, skills, taxonomy, text, link))
     from vulnerability_navigation import vulnerability_pages
-    pages.update(vulnerability_pages(root, reports, resources, taxonomy, text, link))
+    pages.update(vulnerability_pages(root, reports, resources, diagrams, taxonomy, text, link))
     for name in ('docs/reports.md', 'docs/report-topics.md', 'docs/resource-index.md',
                  'docs/resource-topics.md', 'docs/diagram-gallery.md'):
         lines = pages[name].splitlines()
