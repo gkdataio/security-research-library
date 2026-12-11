@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-10T14:18:52Z",
+  "latest_reviewed_at": "2026-12-11T14:56:40Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -9301,7 +9301,7 @@
       ],
       "summary": "Shopify Exchange's screenshot service could reach internal infrastructure that externally influenced work should not access. Shopify confirms reported root-access capability within one infrastructure subset, explicitly excluding Shopify core; the report does not establish compromise of every container. Shopify awarded USD 25,000 for the finding.",
       "root_cause": "Server-side fetching crossed the boundary between externally influenced screenshot work and internal infrastructure. The vendor’s remediation targeted metadata access and internal destinations; its retrospective omits authentication prerequisites and the researcher’s reasoning process.",
-      "impact": "Shopify confirms reported root-access capability across containers in the affected subset, explicitly excluding Shopify core. The retrospective does not establish compromise of every container or quantify exposed data. The service was disabled within an hour; infrastructure review preceded metadata shielding and internal-address restrictions.",
+      "impact": "Shopify says the report showed root access was possible in one infrastructure subset, which did not include Shopify core. That capability does not establish that every container was compromised or that data was taken. Shopify disabled the screenshot service within an hour of receiving the report. After auditing its services, it blocked access to infrastructure metadata and restricted requests to internal addresses across its infrastructure.",
       "defensive_takeaways": [
         "Editorial lesson: separately enforce request-destination policy, workload privilege and infrastructure segmentation; each limits a different boundary.",
         "Editorial lesson: treat metadata as privileged infrastructure data and deny unneeded service access.",
@@ -9319,7 +9319,7 @@
         "evidence_quote": "SSRF in Exchange leads to ROOT access in all instances - Bounty: $25,000",
         "evidence_location": "Top Three Interesting Bugs, first entry",
         "usd_equivalent": null,
-        "notes": "Vendor retrospective explicitly ties this amount to one report. Original report, award, and fix dates are not supplied."
+        "notes": "Shopify’s retrospective ties the amount to one report and describes its program totals in USD. It does not establish the date of the report, award, fix or payment."
       },
       "dates": {
         "published": {
@@ -9393,7 +9393,7 @@
           "title": "One Million Dollars in Bug Bounties",
           "type": "vendor",
           "author": "Peter Yaworski / Shopify",
-          "retrieved_at": "2026-10-02T23:00:55Z",
+          "retrieved_at": "2026-12-11T14:56:40Z",
           "supports": [
             "reward",
             "dates",
@@ -9406,8 +9406,8 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T23:00:55Z",
-        "method": "Reread the vendor retrospective, including its impact boundary and remediation account. No target testing.",
+        "reviewed_at": "2026-12-11T14:56:40Z",
+        "method": "Reread Shopify’s public retrospective and checked the award, affected infrastructure boundary, mitigation timing and follow-up controls. The underlying report was not reread; no target testing.",
         "limitations": [
           "The publication date is retrospective, not the original discovery date.",
           "Underlying report details were not independently reread; no additional exploit prerequisites or investigative chronology are asserted."
@@ -9438,7 +9438,7 @@
       ],
       "summary": "Shopify's automatic conversion of ordinary accounts into collaborator accounts could grant store access without the merchant's approval. Shopify confirms a $20,000 award and unintended access in a partner-account context. Its retrospective does not establish the exact permissions obtained or any data extraction.",
       "root_cause": "Account-conversion logic did not preserve the distinction between identity linkage and authorization to collaborate on a merchant’s store. The vendor attributes the issue to automatic conversion of ordinary accounts into collaborator accounts.",
-      "impact": "The vendor confirms unintended store access without merchant interaction in a partner-account context, and says it fixed the issue within hours. Its retrospective does not establish data extraction, the exact permissions obtained or the researcher’s discovery process.",
+      "impact": "Shopify confirms that a partner could gain store access without merchant interaction. It says it fixed the issue within hours by checking that the existing account was a valid store user account before converting it. Its retrospectives do not establish the exact permissions obtained or any data extraction.",
       "defensive_takeaways": [
         "Editorial lesson: require an independently verified entitlement for each role transition; matching identity attributes do not prove resource access rights.",
         "Editorial lesson: preserve merchant approval when accounts are linked, merged or automatically converted.",
@@ -9530,7 +9530,7 @@
           "title": "2017 Bug Bounty Year in Review",
           "type": "vendor",
           "author": "Peter Yaworski / Shopify",
-          "retrieved_at": "2026-10-03T02:32:41Z",
+          "retrieved_at": "2026-12-11T14:56:40Z",
           "supports": [
             "reward",
             "dates",
@@ -9545,17 +9545,29 @@
           "title": "Vulnerability Disclosure Standards",
           "type": "platform",
           "author": "HackerOne",
-          "retrieved_at": "2026-10-03T02:32:41Z",
+          "retrieved_at": "2026-12-11T14:56:40Z",
           "supports": [
             "reward"
+          ]
+        },
+        {
+          "id": "vendor-follow-up",
+          "url": "https://shopify.engineering/one-million-dollars-in-bug-bounties",
+          "title": "One Million Dollars in Bug Bounties",
+          "type": "vendor",
+          "author": "Peter Yaworski / Shopify",
+          "retrieved_at": "2026-12-11T14:56:40Z",
+          "supports": [
+            "reward",
+            "remediation"
           ]
         }
       ],
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-03T02:32:41Z",
-        "method": "Read public primary-source text and checked award scope, provenance and dates. No target testing.",
+        "reviewed_at": "2026-12-11T14:56:40Z",
+        "method": "Reread both Shopify retrospectives and checked HackerOne’s current currency wording. Shopify’s follow-up describes the account verification added in the fix. No target testing.",
         "limitations": [
           "The underlying linked HackerOne report was JavaScript-only in text retrieval and was not independently reviewed.",
           "Currency context is platform-wide and later than the award; no independent payment audit is claimed.",
@@ -11130,7 +11142,7 @@
       ],
       "summary": "Permission to open shared iCloud content could remain valid after that content changed, and Safari did not consistently keep website permissions separate. Ryan Pickren reports a USD 100,500 award for the combined findings, rather than a separate award for each bug.",
       "root_cause": "Consent to open shared content remained effective after material content changes, and cross-application trust handling failed to preserve browser isolation. Review whether persisted consent remains valid as shared resources evolve.",
-      "impact": "The researcher reports access across website security contexts and media permissions; additional research covered local-file exposure.",
+      "impact": "Pickren demonstrated camera access across website trust boundaries. The broader research also discussed microphone and local-file exposure; that does not establish that either was demonstrated in the camera case. Apple lists CVE-2021-30861 in Safari 15 for Big Sur and Catalina (September 20, 2021) and macOS Monterey 12.0.1 (October 25, 2021). It lists CVE-2021-30975 in macOS Monterey 12.1 (December 13, 2021). These are historical release dates for the named fixes, not a fix date for the whole set of findings.",
       "defensive_takeaways": [
         "Use one coherent origin model for permission enforcement.",
         "Invalidate persistent consent when the underlying resource or trust context materially changes."
@@ -11221,7 +11233,7 @@
           "title": "iCloud sharing consent and Safari trust boundaries failed together",
           "type": "researcher",
           "author": "Ryan Pickren",
-          "retrieved_at": "2026-10-02T14:43:00Z",
+          "retrieved_at": "2026-12-11T14:56:40Z",
           "supports": [
             "reward",
             "dates",
@@ -11248,7 +11260,20 @@
           "title": "Apple security release advisory",
           "type": "vendor",
           "author": "Apple",
-          "retrieved_at": "2026-10-02T14:43:00Z",
+          "retrieved_at": "2026-12-11T14:56:40Z",
+          "supports": [
+            "dates",
+            "cve",
+            "remediation"
+          ]
+        },
+        {
+          "id": "apple-monterey-12-1",
+          "url": "https://support.apple.com/en-us/102874",
+          "title": "Apple security content of macOS Monterey 12.1",
+          "type": "vendor",
+          "author": "Apple",
+          "retrieved_at": "2026-12-11T14:56:40Z",
           "supports": [
             "dates",
             "cve",
@@ -11259,12 +11284,12 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:43:00Z",
-        "method": "Primary public sources read; individual reward, dates, and attribution reviewed. No target testing performed.",
+        "reviewed_at": "2026-12-11T14:56:40Z",
+        "method": "Reread Pickren’s public account and matched the two named CVEs to Apple’s historical release bulletins. No target testing.",
         "limitations": [
           "One award for a reported chain; not a separate award per CVE",
           "Broader research included four bugs, only two used for the camera demonstration",
-          "Complete remediation and payment dates are not stated; page says all issues patched by early 2022",
+          "Pickren says all issues were patched by early 2022. Apple’s release dates cover the two named CVEs only; an exact set-wide fix date and a payment date are not established.",
           "Publication date is unknown in the primary source, so recency is explicitly uncertain."
         ]
       },

@@ -24,7 +24,7 @@
   ],
   "summary": "Permission to open shared iCloud content could remain valid after that content changed, and Safari did not consistently keep website permissions separate. Ryan Pickren reports a USD 100,500 award for the combined findings, rather than a separate award for each bug.",
   "root_cause": "Consent to open shared content remained effective after material content changes, and cross-application trust handling failed to preserve browser isolation. Review whether persisted consent remains valid as shared resources evolve.",
-  "impact": "The researcher reports access across website security contexts and media permissions; additional research covered local-file exposure.",
+  "impact": "Pickren demonstrated camera access across website trust boundaries. The broader research also discussed microphone and local-file exposure; that does not establish that either was demonstrated in the camera case. Apple lists CVE-2021-30861 in Safari 15 for Big Sur and Catalina (September 20, 2021) and macOS Monterey 12.0.1 (October 25, 2021). It lists CVE-2021-30975 in macOS Monterey 12.1 (December 13, 2021). These are historical release dates for the named fixes, not a fix date for the whole set of findings.",
   "defensive_takeaways": [
     "Use one coherent origin model for permission enforcement.",
     "Invalidate persistent consent when the underlying resource or trust context materially changes."
@@ -115,7 +115,7 @@
       "title": "iCloud sharing consent and Safari trust boundaries failed together",
       "type": "researcher",
       "author": "Ryan Pickren",
-      "retrieved_at": "2026-10-02T14:43:00Z",
+      "retrieved_at": "2026-12-11T14:56:40Z",
       "supports": [
         "reward",
         "dates",
@@ -142,7 +142,20 @@
       "title": "Apple security release advisory",
       "type": "vendor",
       "author": "Apple",
-      "retrieved_at": "2026-10-02T14:43:00Z",
+      "retrieved_at": "2026-12-11T14:56:40Z",
+      "supports": [
+        "dates",
+        "cve",
+        "remediation"
+      ]
+    },
+    {
+      "id": "apple-monterey-12-1",
+      "url": "https://support.apple.com/en-us/102874",
+      "title": "Apple security content of macOS Monterey 12.1",
+      "type": "vendor",
+      "author": "Apple",
+      "retrieved_at": "2026-12-11T14:56:40Z",
       "supports": [
         "dates",
         "cve",
@@ -153,12 +166,12 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T14:43:00Z",
-    "method": "Primary public sources read; individual reward, dates, and attribution reviewed. No target testing performed.",
+    "reviewed_at": "2026-12-11T14:56:40Z",
+    "method": "Reread Pickren’s public account and matched the two named CVEs to Apple’s historical release bulletins. No target testing.",
     "limitations": [
       "One award for a reported chain; not a separate award per CVE",
       "Broader research included four bugs, only two used for the camera demonstration",
-      "Complete remediation and payment dates are not stated; page says all issues patched by early 2022",
+      "Pickren says all issues were patched by early 2022. Apple’s release dates cover the two named CVEs only; an exact set-wide fix date and a payment date are not established.",
       "Publication date is unknown in the primary source, so recency is explicitly uncertain."
     ]
   },

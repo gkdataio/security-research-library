@@ -20,7 +20,7 @@ Server-side fetching crossed the boundary between externally influenced screensh
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-Shopify confirms reported root-access capability across containers in the affected subset, explicitly excluding Shopify core\. The retrospective does not establish compromise of every container or quantify exposed data\. The service was disabled within an hour; infrastructure review preceded metadata shielding and internal-address restrictions\.
+Shopify says the report showed root access was possible in one infrastructure subset, which did not include Shopify core\. That capability does not establish that every container was compromised or that data was taken\. Shopify disabled the screenshot service within an hour of receiving the report\. After auditing its services, it blocked access to infrastructure metadata and restricted requests to internal addresses across its infrastructure\.
 
 ## Defensive lessons
 
@@ -32,7 +32,7 @@ Shopify confirms reported root-access capability across containers in the affect
 
 **USD 25,000** — bug\_bounty; single\_report; status: awarded.
 
-Evidence level: vendor\_confirmed. Vendor retrospective explicitly ties this amount to one report\. Original report, award, and fix dates are not supplied\.
+Evidence level: vendor\_confirmed. Shopify’s retrospective ties the amount to one report and describes its program totals in USD\. It does not establish the date of the report, award, fix or payment\.
 
 Exact source quotation and location remain in the [canonical record](<../../data/reports/shopify-exchange-request-isolation-2019.json>).
 
@@ -51,7 +51,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T23:00:55Z. Reread the vendor retrospective, including its impact boundary and remediation account\. No target testing\.
+Reviewed: 2026-12-11T14:56:40Z. Reread Shopify’s public retrospective and checked the award, affected infrastructure boundary, mitigation timing and follow-up controls\. The underlying report was not reread; no target testing\.
 
 - The publication date is retrospective, not the original discovery date\.
 - Underlying report details were not independently reread; no additional exploit prerequisites or investigative chronology are asserted\.
@@ -62,6 +62,6 @@ Reviewed: 2026-10-02T23:00:55Z. Reread the vendor retrospective, including its i
 
 ## Sources and attribution
 
-- [One Million Dollars in Bug Bounties](<https://shopify.engineering/one-million-dollars-in-bug-bounties>) — Peter Yaworski / Shopify; source ID: primary; retrieved 2026-10-02T23:00:55Z.
+- [One Million Dollars in Bug Bounties](<https://shopify.engineering/one-million-dollars-in-bug-bounties>) — Peter Yaworski / Shopify; source ID: primary; retrieved 2026-12-11T14:56:40Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

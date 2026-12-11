@@ -20,7 +20,7 @@ Consent to open shared content remained effective after material content changes
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-The researcher reports access across website security contexts and media permissions; additional research covered local-file exposure\.
+Pickren demonstrated camera access across website trust boundaries\. The broader research also discussed microphone and local-file exposure; that does not establish that either was demonstrated in the camera case\. Apple lists CVE-2021-30861 in Safari 15 for Big Sur and Catalina \(September 20, 2021\) and macOS Monterey 12\.0\.1 \(October 25, 2021\)\. It lists CVE-2021-30975 in macOS Monterey 12\.1 \(December 13, 2021\)\. These are historical release dates for the named fixes, not a fix date for the whole set of findings\.
 
 ## Defensive lessons
 
@@ -50,17 +50,18 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:43:00Z. Primary public sources read; individual reward, dates, and attribution reviewed\. No target testing performed\.
+Reviewed: 2026-12-11T14:56:40Z. Reread Pickren’s public account and matched the two named CVEs to Apple’s historical release bulletins\. No target testing\.
 
 - One award for a reported chain; not a separate award per CVE
 - Broader research included four bugs, only two used for the camera demonstration
-- Complete remediation and payment dates are not stated; page says all issues patched by early 2022
+- Pickren says all issues were patched by early 2022\. Apple’s release dates cover the two named CVEs only; an exact set-wide fix date and a payment date are not established\.
 - Publication date is unknown in the primary source, so recency is explicitly uncertain\.
 
 ## Sources and attribution
 
-- [iCloud sharing consent and Safari trust boundaries failed together](<https://www.ryanpickren.com/safari-uxss>) — Ryan Pickren; source ID: primary; retrieved 2026-10-02T14:43:00Z.
+- [iCloud sharing consent and Safari trust boundaries failed together](<https://www.ryanpickren.com/safari-uxss>) — Ryan Pickren; source ID: primary; retrieved 2026-12-11T14:56:40Z.
 - [Apple security release advisory](<https://support.apple.com/en-us/103237>) — Apple; source ID: source-2; retrieved 2026-10-02T14:43:00Z.
-- [Apple security release advisory](<https://support.apple.com/en-us/103236>) — Apple; source ID: source-3; retrieved 2026-10-02T14:43:00Z.
+- [Apple security release advisory](<https://support.apple.com/en-us/103236>) — Apple; source ID: source-3; retrieved 2026-12-11T14:56:40Z.
+- [Apple security content of macOS Monterey 12\.1](<https://support.apple.com/en-us/102874>) — Apple; source ID: apple-monterey-12-1; retrieved 2026-12-11T14:56:40Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
