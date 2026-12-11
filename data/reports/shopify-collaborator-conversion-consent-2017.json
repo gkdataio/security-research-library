@@ -21,7 +21,7 @@
   ],
   "summary": "Shopify's automatic conversion of ordinary accounts into collaborator accounts could grant store access without the merchant's approval. Shopify confirms a $20,000 award and unintended access in a partner-account context. Its retrospective does not establish the exact permissions obtained or any data extraction.",
   "root_cause": "Account-conversion logic did not preserve the distinction between identity linkage and authorization to collaborate on a merchant’s store. The vendor attributes the issue to automatic conversion of ordinary accounts into collaborator accounts.",
-  "impact": "The vendor confirms unintended store access without merchant interaction in a partner-account context, and says it fixed the issue within hours. Its retrospective does not establish data extraction, the exact permissions obtained or the researcher’s discovery process.",
+  "impact": "Shopify confirms that a partner could gain store access without merchant interaction. It says it fixed the issue within hours by checking that the existing account was a valid store user account before converting it. Its retrospectives do not establish the exact permissions obtained or any data extraction.",
   "defensive_takeaways": [
     "Editorial lesson: require an independently verified entitlement for each role transition; matching identity attributes do not prove resource access rights.",
     "Editorial lesson: preserve merchant approval when accounts are linked, merged or automatically converted.",
@@ -113,7 +113,7 @@
       "title": "2017 Bug Bounty Year in Review",
       "type": "vendor",
       "author": "Peter Yaworski / Shopify",
-      "retrieved_at": "2026-10-03T02:32:41Z",
+      "retrieved_at": "2026-12-11T14:56:40Z",
       "supports": [
         "reward",
         "dates",
@@ -128,17 +128,29 @@
       "title": "Vulnerability Disclosure Standards",
       "type": "platform",
       "author": "HackerOne",
-      "retrieved_at": "2026-10-03T02:32:41Z",
+      "retrieved_at": "2026-12-11T14:56:40Z",
       "supports": [
         "reward"
+      ]
+    },
+    {
+      "id": "vendor-follow-up",
+      "url": "https://shopify.engineering/one-million-dollars-in-bug-bounties",
+      "title": "One Million Dollars in Bug Bounties",
+      "type": "vendor",
+      "author": "Peter Yaworski / Shopify",
+      "retrieved_at": "2026-12-11T14:56:40Z",
+      "supports": [
+        "reward",
+        "remediation"
       ]
     }
   ],
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-03T02:32:41Z",
-    "method": "Read public primary-source text and checked award scope, provenance and dates. No target testing.",
+    "reviewed_at": "2026-12-11T14:56:40Z",
+    "method": "Reread both Shopify retrospectives and checked HackerOne’s current currency wording. Shopify’s follow-up describes the account verification added in the fix. No target testing.",
     "limitations": [
       "The underlying linked HackerOne report was JavaScript-only in text retrieval and was not independently reviewed.",
       "Currency context is platform-wide and later than the award; no independent payment audit is claimed.",

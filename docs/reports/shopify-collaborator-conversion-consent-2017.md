@@ -20,7 +20,7 @@ Account-conversion logic did not preserve the distinction between identity linka
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-The vendor confirms unintended store access without merchant interaction in a partner-account context, and says it fixed the issue within hours\. Its retrospective does not establish data extraction, the exact permissions obtained or the researcher’s discovery process\.
+Shopify confirms that a partner could gain store access without merchant interaction\. It says it fixed the issue within hours by checking that the existing account was a valid store user account before converting it\. Its retrospectives do not establish the exact permissions obtained or any data extraction\.
 
 ## Defensive lessons
 
@@ -51,7 +51,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-03T02:32:41Z. Read public primary-source text and checked award scope, provenance and dates\. No target testing\.
+Reviewed: 2026-12-11T14:56:40Z. Reread both Shopify retrospectives and checked HackerOne’s current currency wording\. Shopify’s follow-up describes the account verification added in the fix\. No target testing\.
 
 - The underlying linked HackerOne report was JavaScript-only in text retrieval and was not independently reviewed\.
 - Currency context is platform-wide and later than the award; no independent payment audit is claimed\.
@@ -59,7 +59,8 @@ Reviewed: 2026-10-03T02:32:41Z. Read public primary-source text and checked awar
 
 ## Sources and attribution
 
-- [2017 Bug Bounty Year in Review](<https://shopify.engineering/bug-bounty-year-in-review>) — Peter Yaworski / Shopify; source ID: primary; retrieved 2026-10-03T02:32:41Z.
-- [Vulnerability Disclosure Standards](<https://www.hackerone.com/terms/disclosure-guidelines>) — HackerOne; source ID: platform-currency; retrieved 2026-10-03T02:32:41Z.
+- [2017 Bug Bounty Year in Review](<https://shopify.engineering/bug-bounty-year-in-review>) — Peter Yaworski / Shopify; source ID: primary; retrieved 2026-12-11T14:56:40Z.
+- [Vulnerability Disclosure Standards](<https://www.hackerone.com/terms/disclosure-guidelines>) — HackerOne; source ID: platform-currency; retrieved 2026-12-11T14:56:40Z.
+- [One Million Dollars in Bug Bounties](<https://shopify.engineering/one-million-dollars-in-bug-bounties>) — Peter Yaworski / Shopify; source ID: vendor-follow-up; retrieved 2026-12-11T14:56:40Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

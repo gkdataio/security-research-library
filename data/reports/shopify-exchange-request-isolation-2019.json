@@ -21,7 +21,7 @@
   ],
   "summary": "Shopify Exchange's screenshot service could reach internal infrastructure that externally influenced work should not access. Shopify confirms reported root-access capability within one infrastructure subset, explicitly excluding Shopify core; the report does not establish compromise of every container. Shopify awarded USD 25,000 for the finding.",
   "root_cause": "Server-side fetching crossed the boundary between externally influenced screenshot work and internal infrastructure. The vendor’s remediation targeted metadata access and internal destinations; its retrospective omits authentication prerequisites and the researcher’s reasoning process.",
-  "impact": "Shopify confirms reported root-access capability across containers in the affected subset, explicitly excluding Shopify core. The retrospective does not establish compromise of every container or quantify exposed data. The service was disabled within an hour; infrastructure review preceded metadata shielding and internal-address restrictions.",
+  "impact": "Shopify says the report showed root access was possible in one infrastructure subset, which did not include Shopify core. That capability does not establish that every container was compromised or that data was taken. Shopify disabled the screenshot service within an hour of receiving the report. After auditing its services, it blocked access to infrastructure metadata and restricted requests to internal addresses across its infrastructure.",
   "defensive_takeaways": [
     "Editorial lesson: separately enforce request-destination policy, workload privilege and infrastructure segmentation; each limits a different boundary.",
     "Editorial lesson: treat metadata as privileged infrastructure data and deny unneeded service access.",
@@ -39,7 +39,7 @@
     "evidence_quote": "SSRF in Exchange leads to ROOT access in all instances - Bounty: $25,000",
     "evidence_location": "Top Three Interesting Bugs, first entry",
     "usd_equivalent": null,
-    "notes": "Vendor retrospective explicitly ties this amount to one report. Original report, award, and fix dates are not supplied."
+    "notes": "Shopify’s retrospective ties the amount to one report and describes its program totals in USD. It does not establish the date of the report, award, fix or payment."
   },
   "dates": {
     "published": {
@@ -113,7 +113,7 @@
       "title": "One Million Dollars in Bug Bounties",
       "type": "vendor",
       "author": "Peter Yaworski / Shopify",
-      "retrieved_at": "2026-10-02T23:00:55Z",
+      "retrieved_at": "2026-12-11T14:56:40Z",
       "supports": [
         "reward",
         "dates",
@@ -126,8 +126,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T23:00:55Z",
-    "method": "Reread the vendor retrospective, including its impact boundary and remediation account. No target testing.",
+    "reviewed_at": "2026-12-11T14:56:40Z",
+    "method": "Reread Shopify’s public retrospective and checked the award, affected infrastructure boundary, mitigation timing and follow-up controls. The underlying report was not reread; no target testing.",
     "limitations": [
       "The publication date is retrospective, not the original discovery date.",
       "Underlying report details were not independently reread; no additional exploit prerequisites or investigative chronology are asserted."
