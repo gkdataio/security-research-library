@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-11T14:56:40Z",
+  "latest_reviewed_at": "2026-12-12T14:06:32Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -753,7 +753,7 @@
           "precision": null,
           "basis": "not_reported",
           "source_id": null,
-          "note": "Vendor CNA lists fixed versions, but an exact release/deployment date was not established."
+          "note": "The vendor’s CVE record lists these unaffected desktop versions: macOS 26.519.22136, Windows 26.519.21041, and Microsoft Store 26.519.2081.0. It also lists Codex CLI 0.131.0 as unaffected on Windows, macOS, and Linux. The exact release or deployment date was not established."
         },
         "paid": {
           "value": null,
@@ -791,7 +791,7 @@
           "title": "OpenAI CNA record for CVE-2026-19592",
           "type": "vendor",
           "author": "OpenAI CNA, distributed through the CVE Program",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -806,7 +806,7 @@
           "title": "Pwn2Own Berlin 2026 daily results",
           "type": "competition_organizer",
           "author": "Dustin Childs / Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward",
             "dates",
@@ -819,7 +819,7 @@
           "title": "Pwn2Own Berlin 2026 rules",
           "type": "competition_organizer",
           "author": "Trend Micro Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward"
           ]
@@ -830,7 +830,7 @@
           "title": "ZDI-26-650 Codex advisory",
           "type": "competition_organizer",
           "author": "Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -843,8 +843,8 @@
       "primary_source_id": "vendor-cna",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T17:23:00Z",
-        "method": "Matched organizer result to the credited team, product and distinct CVE in the vendor CNA and Pwn2Own-tagged ZDI advisory; checked official currency and one-entry-per-target rules.",
+        "reviewed_at": "2026-12-12T14:06:32Z",
+        "method": "Rechecked the vendor CVE record’s affected and unaffected versions, ZDI’s advisory, and the organizer’s dated result and USD prize rules. No target testing.",
         "limitations": [
           "Competition award, not an ordinary vendor bounty or a team’s total earnings.",
           "Original organizer submission and cash-transfer dates are unknown.",
@@ -939,7 +939,7 @@
           "precision": null,
           "basis": "not_reported",
           "source_id": null,
-          "note": "Vendor CNA lists fixed versions, but an exact release/deployment date was not established."
+          "note": "The vendor’s CVE record lists these unaffected desktop versions: macOS 26.519.22136, Windows 26.519.21041, and Microsoft Store 26.519.2081.0. This record does not list Codex CLI as affected. The exact release or deployment date was not established."
         },
         "paid": {
           "value": null,
@@ -977,7 +977,7 @@
           "title": "OpenAI CNA record for CVE-2026-19590",
           "type": "vendor",
           "author": "OpenAI CNA, distributed through the CVE Program",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -992,7 +992,7 @@
           "title": "Pwn2Own Berlin 2026 daily results",
           "type": "competition_organizer",
           "author": "Dustin Childs / Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward",
             "dates",
@@ -1005,7 +1005,7 @@
           "title": "Pwn2Own Berlin 2026 rules",
           "type": "competition_organizer",
           "author": "Trend Micro Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward"
           ]
@@ -1016,7 +1016,7 @@
           "title": "ZDI-26-648 Codex advisory",
           "type": "competition_organizer",
           "author": "Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1029,8 +1029,8 @@
       "primary_source_id": "vendor-cna",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T17:23:00Z",
-        "method": "Matched organizer result to the credited team, product and distinct CVE in the vendor CNA and Pwn2Own-tagged ZDI advisory; checked official currency and one-entry-per-target rules.",
+        "reviewed_at": "2026-12-12T14:06:32Z",
+        "method": "Rechecked the vendor CVE record’s affected and unaffected versions, ZDI’s advisory, and the organizer’s dated result and USD prize rules. No target testing.",
         "limitations": [
           "Competition award, not an ordinary vendor bounty or a team’s total earnings.",
           "Original organizer submission and cash-transfer dates are unknown.",
@@ -1128,7 +1128,7 @@
           "precision": null,
           "basis": "not_reported",
           "source_id": null,
-          "note": "Vendor CNA lists fixed versions, but an exact release/deployment date was not established."
+          "note": "The vendor’s CVE record lists these unaffected desktop versions: macOS 26.519.22136, Windows 26.519.21041, and Microsoft Store 26.519.2081.0. It also lists Codex CLI 0.131.0 as unaffected on Windows, macOS, and Linux. The exact release or deployment date was not established."
         },
         "paid": {
           "value": null,
@@ -1166,7 +1166,7 @@
           "title": "OpenAI CNA record for CVE-2026-19591",
           "type": "vendor",
           "author": "OpenAI CNA, distributed through the CVE Program",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1181,7 +1181,7 @@
           "title": "Pwn2Own Berlin 2026 daily results",
           "type": "competition_organizer",
           "author": "Dustin Childs / Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward",
             "dates",
@@ -1194,7 +1194,7 @@
           "title": "Pwn2Own Berlin 2026 rules",
           "type": "competition_organizer",
           "author": "Trend Micro Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "reward"
           ]
@@ -1205,7 +1205,7 @@
           "title": "ZDI-26-649 Codex advisory",
           "type": "competition_organizer",
           "author": "Zero Day Initiative",
-          "retrieved_at": "2026-10-02T17:23:00Z",
+          "retrieved_at": "2026-12-12T14:06:32Z",
           "supports": [
             "dates",
             "root_cause",
@@ -1218,8 +1218,8 @@
       "primary_source_id": "vendor-cna",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T17:23:00Z",
-        "method": "Matched organizer result to the credited team, product and distinct CVE in the vendor CNA and Pwn2Own-tagged ZDI advisory; checked official currency and one-entry-per-target rules.",
+        "reviewed_at": "2026-12-12T14:06:32Z",
+        "method": "Rechecked the vendor CVE record’s affected and unaffected versions, ZDI’s advisory, and the organizer’s dated result and USD prize rules. No target testing.",
         "limitations": [
           "Competition award, not an ordinary vendor bounty or a team’s total earnings.",
           "Original organizer submission and cash-transfer dates are unknown.",
