@@ -10,7 +10,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-10T23:09:12Z.
+**Capture time:** 2026-12-11T23:47:24Z.
 
 **Directory category:** Vulnerability Disclosure.
 
@@ -18,7 +18,7 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 
 **Access label:** open.
 
-**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/cengage-vdp/changelog/71785f08-674c-4aeb-9214-9f1e55e800a3.json>)
+**Scope source:** [Official source 1](<https://bugcrowd.com/engagements/cengage-vdp/changelog/ca3ea54b-0c6e-4370-8b7f-778fff6db7d1.json>)
 
 ## In-scope entries (28)
 
@@ -33,19 +33,19 @@ Official public Bugcrowd directory and scope-table snapshots. A listing or asset
 | https://\*\.infosec-skills\.com | website | — | In Scope Targets | — |
 | https://\*\.infosec-iq\.com | website | — | In Scope Targets | — |
 | https://\*\.infosecinstitute\.com | website | — | In Scope Targets | — |
-| http://starship-emulator\.cengage\.com/ | website | http://starship-emulator\.cengage\.com/ | In Scope Targets | — |
-| https://a2s\.cengage\.com/ | website | https://a2s\.cengage\.com/ | In Scope Targets | — |
+| http://starship-emulator\.cengage\.com/ | website | — | In Scope Targets | — |
+| https://a2s\.cengage\.com/ | website | — | In Scope Targets | — |
 | https://websuite\.visiblebody\.com | website | https://websuite\.visiblebody\.com | In Scope Targets | — |
 | https://www\.visiblebody\.com | website | https://www\.visiblebody\.com | In Scope Targets | — |
 | https://www\.pmguidedreading\.com | website | https://www\.pmguidedreading\.com | Australia In Scope Targets | — |
 | https://\*\.cengage\.com\.au | website | — | Australia In Scope Targets | — |
 | https://\*\.cengage\.co\.nz | website | — | Australia In Scope Targets | — |
-| https://gotit\.net\.au/dosage-calculations | website | https://gotit\.net\.au/dosage-calculations | Australia In Scope Targets | — |
+| https://gotit\.net\.au/dosage-calculations | website | — | Australia In Scope Targets | — |
 | https://\*\.nelsonnet\.com\.au | website | — | Australia In Scope Targets | — |
 | https://\*\.pmecollection\.com\.au | website | — | Australia In Scope Targets | — |
 | https://\*\.iqcentral\.cengage\.com\.au | website | — | Australia In Scope Targets | — |
-| https://pmolcards\.com | website | https://pmolcards\.com | Australia In Scope Targets | — |
-| https://nldcomprehension\.com | website | https://\*\.nldcomprehension\.com | Australia In Scope Targets | — |
+| https://pmolcards\.com | website | — | Australia In Scope Targets | — |
+| https://nldcomprehension\.com | website | — | Australia In Scope Targets | — |
 | https://\*\.nelsonhub\.cengagelearning\.com\.au | website | — | Australia In Scope Targets | — |
 | https://\*\.cengagelearning\.com\.au | website | — | Australia In Scope Targets | — |
 | https://\*\.cengageasia\.com | website | — | Cengage Asia - In Scope Targets | — |

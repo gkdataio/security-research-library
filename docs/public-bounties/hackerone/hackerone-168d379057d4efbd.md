@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-10T23:41:31Z.
+**Capture time:** 2026-12-12T00:19:40Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/marriott/assets/download_csv.csv>)
 
-## In-scope entries (58)
+## In-scope entries (59)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | hotshoppeservices\.com | URL | — | — | Bounty eligible |
 | uat\.marriott\.com | URL | — | — | Not bounty eligible |
 | \*uat\.marriott\.com | WILDCARD | — | — | Not bounty eligible |
+| glpp\.marriott\.com | URL | — | — | Bounty eligible |
 
 ## Out-of-scope entries (41)
 

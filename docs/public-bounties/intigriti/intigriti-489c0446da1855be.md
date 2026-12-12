@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-10T23:48:39Z.
+**Capture time:** 2026-12-12T00:26:48Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/truelayer/truelayer/detail>)
 
@@ -39,7 +39,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | sftp\.reports\.truelayer\.com | URL | http://sftp\.reports\.truelayer\.com | Tier 2 | — |
 | Java SDK | Other | — | Tier 2 | — |
 | PHP SDK | Other | — | Tier 2 | — |
-| TrueLayer for Magento \(Magento plugin\) | Other | — | Tier 2 | — |
+| TrueLayer for Magento \(Magento plugin\) | Other | — | Tier 3 | — |
 | shopify-admin\.truelayer\.com | URL | http://shopify-admin\.truelayer\.com | Tier 2 | — |
 | shop-pay-app-api\.truelayer\.com | URL | http://shop-pay-app-api\.truelayer\.com | Tier 2 | — |
 | truelayer-signing | Other | — | Tier 2 | — |

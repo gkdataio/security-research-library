@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-10T23:48:22Z.
+**Capture time:** 2026-12-12T00:26:30Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/simscale/simscale/detail>)
 

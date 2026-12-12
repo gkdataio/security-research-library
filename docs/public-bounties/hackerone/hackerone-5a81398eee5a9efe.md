@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-10T23:42:03Z.
+**Capture time:** 2026-12-12T00:20:12Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/newegg/assets/download_csv.csv>)
 
-## In-scope entries (8)
+## In-scope entries (7)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -25,11 +25,13 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://secure\.newegg\.com | URL | — | — | Bounty eligible |
 | secure\.newegg\.ca | URL | — | — | Bounty eligible |
 | pmtcards\.newegg\.com | URL | — | — | Bounty eligible |
-| www\.sellingpilot\.com | URL | — | — | Bounty eligible |
 
-## Out-of-scope entries (0)
+## Out-of-scope entries (2)
 
-No explicit asset rows were captured in this category. The policy may still impose exclusions.
+| Asset | Type | Location | Group | Qualification |
+| --- | --- | --- | --- | --- |
+| sellingpilot\.com | URL | — | — | Not bounty eligible |
+| www\.sellingpilot\.com | URL | — | — | Not bounty eligible |
 
 **Limits**
 
