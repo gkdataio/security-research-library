@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-12T00:21:56Z.
+**Capture time:** 2026-12-13T22:32:59Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/stripe/assets/download_csv.csv>)
 
-## In-scope entries (55)
+## In-scope entries (54)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,6 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | Stripe Sigma | OTHER | — | — | Bounty eligible |
 | Stripe Atlas | OTHER | — | — | Bounty eligible |
 | Stripe SDKs | OTHER | — | — | Bounty eligible |
-| Stripe Open Source | OTHER | — | — | Bounty eligible |
 | api\.taxjar\.com | URL | — | — | Bounty eligible |
 | app\.taxjar\.com | URL | — | — | Bounty eligible |
 | \*\.recko\.io | URL | — | — | Bounty eligible |
@@ -61,11 +60,9 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | Sandboxes | OTHER | — | — | Bounty eligible |
 | Stripe Organizations | OTHER | — | — | Bounty eligible |
 | \*\.bridge\.xyz | WILDCARD | — | — | Bounty eligible |
-| Smokescreen Open Source Project | OTHER | — | — | Bounty eligible |
 | Munkisrv Open Source Project | OTHER | — | — | Bounty eligible |
 | \*\.metronome\.com | WILDCARD | — | — | Bounty eligible |
 | mcp\.stripe\.com | URL | — | — | Bounty eligible |
-| Stripe CLI | OTHER | — | — | Bounty eligible |
 | Stripe Projects | OTHER | — | — | Bounty eligible |
 | Stripe fiat-to-crypto onramp | OTHER | — | — | Bounty eligible |
 | Global Payouts | OTHER | — | — | Bounty eligible |
@@ -73,14 +70,19 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | files\.stripe\.com | URL | — | — | Bounty eligible |
 | stripe\.com | URL | — | — | Bounty eligible |
 | stripe\.dev | URL | — | — | Bounty eligible |
+| Stripe Retained Developer Tools | OTHER | — | — | Bounty eligible |
+| Stripe-supported Connectors | OTHER | — | — | Bounty eligible |
 
-## Out-of-scope entries (3)
+## Out-of-scope entries (6)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
+| Stripe Open Source | OTHER | — | — | Not bounty eligible |
 | \*\.getbouncer\.com | URL | — | — | Not bounty eligible |
 | Stripe Third Party Apps and Integrations | OTHER | — | — | Not bounty eligible |
 | Onboarding Verification Link Crawling | OTHER | — | — | Not bounty eligible |
+| Smokescreen Open Source Project | OTHER | — | — | Not bounty eligible |
+| Stripe CLI | OTHER | — | — | Not bounty eligible |
 
 **Limits**
 

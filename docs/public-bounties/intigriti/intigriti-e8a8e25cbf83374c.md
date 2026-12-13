@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-12T00:27:17Z.
+**Capture time:** 2026-12-13T22:38:21Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/wpengine/wpenginebugbounty/detail>)
 

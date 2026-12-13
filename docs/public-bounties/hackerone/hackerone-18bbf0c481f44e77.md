@@ -10,7 +10,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-12T00:20:16Z.
+**Capture time:** 2026-12-13T22:31:20Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/nintendo/assets/download_csv.csv>)
 
