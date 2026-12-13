@@ -50,9 +50,10 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:39:00Z. Primary public source read; individual award and source provenance verified\. No target testing or exploit reproduction performed\.
+Reviewed: 2026-12-13T14:26:21Z. Rechecked the original researcher account for the publication date, controlled-account demonstration, and individual award\. No testing performed\.
 
-- Award is reported by the cited source; cash settlement is not independently audited\.
+- The $20,000 base award and separate $1,337 event bonus are researcher-reported\. The article’s $50,000 headline is the team’s total across findings, not the award for this case\. Cash settlement is unverified\.
+- The account describes disclosure in a controlled demonstration, not access to other users’ data in the wild\. The source does not establish what Google changed or when\.
 
 ## Sources and attribution
 

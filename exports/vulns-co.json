@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-12T14:06:32Z",
+  "latest_reviewed_at": "2026-12-13T14:26:21Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -6921,10 +6921,11 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:39:00Z",
-        "method": "Primary public source read; individual award and source provenance verified. No target testing or exploit reproduction performed.",
+        "reviewed_at": "2026-12-13T14:26:21Z",
+        "method": "Rechecked the original researcher account for the publication date, controlled-account demonstration, and individual award. No testing performed.",
         "limitations": [
-          "Award is reported by the cited source; cash settlement is not independently audited."
+          "The $20,000 base award and separate $1,337 event bonus are researcher-reported. The article’s $50,000 headline is the team’s total across findings, not the award for this case. Cash settlement is unverified.",
+          "The account describes disclosure in a controlled demonstration, not access to other users’ data in the wild. The source does not establish what Google changed or when."
         ]
       },
       "content_scope": "historical_defensive_summary"
@@ -8419,7 +8420,7 @@
       ],
       "summary": "Microsoft account recovery did not consistently enforce attempt limits during simultaneous verification activity. The researcher reports potential account takeover, but says Microsoft rated it Important because practical exploitation required substantial resources. He reports a USD 50,000 award and payment.",
       "root_cause": "Recovery controls did not enforce attempt limits consistently across simultaneous verification operations. Defensive reviews should verify atomic, account-bound limits and consistent treatment of recovery and multifactor checks.",
-      "impact": "Potential account takeover; the researcher says Microsoft classified severity as Important because practical exploitation required substantial resources.",
+      "impact": "The finding could have allowed account takeover. The researcher says Microsoft classified it as elevation of privilege involving multifactor authentication bypass and rated it Important rather than Critical because of the complexity.",
       "defensive_takeaways": [
         "Bind recovery attempts and verification state to the intended account.",
         "Use atomic security counters and test concurrent state transitions locally."
@@ -8533,12 +8534,11 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:43:00Z",
-        "method": "Primary public sources read; individual reward, dates, and attribution reviewed. No target testing performed.",
+        "reviewed_at": "2026-12-13T14:26:21Z",
+        "method": "Rechecked the researcher’s report and archive for Microsoft’s reported severity decision, patch month, payment date, and original publication. No testing performed.",
         "limitations": [
-          "The article header now shows a 2024 update; its archive preserves March 2, 2021 publication",
-          "No independent vendor-hosted payout confirmation retrieved",
-          "Current article update: 2024-12-06; original publication is stored separately."
+          "The author’s archive lists publication on March 2, 2021; the current article shows a December 6, 2024 update. The researcher reports receiving approval to publish on March 1, 2021.",
+          "The researcher reports the November 2020 patch and payment through HackerOne. The sources do not independently verify the transfer or identify what Microsoft changed in the patch."
         ]
       },
       "content_scope": "historical_defensive_summary"
