@@ -20,7 +20,7 @@ Recovery controls did not enforce attempt limits consistently across simultaneou
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-Potential account takeover; the researcher says Microsoft classified severity as Important because practical exploitation required substantial resources\.
+The finding could have allowed account takeover\. The researcher says Microsoft classified it as elevation of privilege involving multifactor authentication bypass and rated it Important rather than Critical because of the complexity\.
 
 ## Defensive lessons
 
@@ -50,11 +50,10 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:43:00Z. Primary public sources read; individual reward, dates, and attribution reviewed\. No target testing performed\.
+Reviewed: 2026-12-13T14:26:21Z. Rechecked the researcher’s report and archive for Microsoft’s reported severity decision, patch month, payment date, and original publication\. No testing performed\.
 
-- The article header now shows a 2024 update; its archive preserves March 2, 2021 publication
-- No independent vendor-hosted payout confirmation retrieved
-- Current article update: 2024-12-06; original publication is stored separately\.
+- The author’s archive lists publication on March 2, 2021; the current article shows a December 6, 2024 update\. The researcher reports receiving approval to publish on March 1, 2021\.
+- The researcher reports the November 2020 patch and payment through HackerOne\. The sources do not independently verify the transfer or identify what Microsoft changed in the patch\.
 
 ## Related conceptual diagrams
 
