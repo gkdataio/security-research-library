@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -88,6 +89,27 @@ def refresh_due(audit, event, now):
         return True
 
 
+def freshness_decision(audit, event, now, repository):
+    """Return the existing scheduling decision and its human-readable evidence."""
+    day = now.astimezone(dt.timezone.utc).date()
+    if refresh_due(audit, event, now):
+        reason = ('No validated attempt covers' if event == 'schedule'
+                  else 'A fresh attempt was requested for')
+        return True, f'{reason} {day} UTC; refresh is due.'
+    completed = audit_timestamp(audit['completed_at']).isoformat()
+    run_id = audit['workflow_run_id']
+    attempt = audit['workflow_run_attempt']
+    run = f'run {run_id}'
+    if repository and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+', repository):
+        if repository.split('/')[1] not in ('.', '..'):
+            run = f'[{run}](https://github.com/{repository}/actions/runs/{run_id})'
+    return False, (
+        f'Skipped: a validated audit already counts for {day} UTC. '
+        f'The prior audit completed at {completed} ({run}, attempt {attempt}). '
+        'This run did not refresh scopes, check directories, or publish an audit.'
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--validate-audit', type=Path,
@@ -104,10 +126,9 @@ def main():
         audit = json.loads((ROOT / 'data/scope-refresh-status.json').read_text())
     except (OSError, ValueError):
         audit = {}
-    due = refresh_due(audit, os.environ.get('GITHUB_EVENT_NAME'), dt.datetime.now(dt.timezone.utc))
-    message = ('No published attempt today; refresh is due.' if due else
-               'A completed attempt is already published today; skipping duplicate collection. '
-               'This does not mean complete scope or discovery coverage. Inspect the published audit.')
+    due, message = freshness_decision(audit, os.environ.get('GITHUB_EVENT_NAME'),
+                                      dt.datetime.now(dt.timezone.utc),
+                                      os.environ.get('GITHUB_REPOSITORY'))
     print(message)
     with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
         output.write(f'due={str(due).lower()}\n')

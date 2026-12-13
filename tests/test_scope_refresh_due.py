@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from scope_refresh_due import refresh_due, validate_audit
+from scope_refresh_due import freshness_decision, refresh_due, validate_audit
 
 
 class DailyRefreshDueTests(unittest.TestCase):
@@ -23,6 +23,38 @@ class DailyRefreshDueTests(unittest.TestCase):
 
     def test_completed_partial_attempt_is_not_retried(self):
         self.assertFalse(refresh_due(self.audit, 'schedule', self.now))
+
+    def test_skip_identifies_prior_audit_and_utc_boundary(self):
+        self.audit['started_at'] = '2026-11-09T00:00:00Z'
+        self.audit['results'][0]['attempted_at'] = self.audit['started_at']
+        self.audit['completed_at'] = '2026-11-08T18:15:00-06:00'
+        due, message = freshness_decision(self.audit, 'schedule', self.now, 'owner/repository')
+        self.assertFalse(due)
+        self.assertIn('2026-11-09 UTC', message)
+        self.assertIn('2026-11-09T00:15:00+00:00', message)
+        self.assertIn('[run 123](https://github.com/owner/repository/actions/runs/123)', message)
+        self.assertIn('attempt 1', message)
+        self.assertIn('did not refresh scopes, check directories, or publish an audit', message)
+
+    def test_due_message_does_not_cite_invalid_or_stale_audit(self):
+        stale = copy.deepcopy(self.audit)
+        stale['started_at'] = stale['results'][0]['attempted_at'] = '2026-11-08T07:00:00Z'
+        stale['completed_at'] = '2026-11-08T07:10:00Z'
+        for audit, event in (({'workflow_run_id': '123'}, 'schedule'),
+                             (self.audit, 'workflow_dispatch'), (stale, 'schedule')):
+            with self.subTest(event=event, audit=audit):
+                due, message = freshness_decision(audit, event, self.now, 'owner/repository')
+                self.assertTrue(due)
+                self.assertNotIn('Skipped', message)
+                self.assertNotIn('/actions/runs/', message)
+
+    def test_skip_omits_untrusted_repository_link(self):
+        for repository in (None, 'owner/..', 'owner/repo)bad', 'https://example.invalid'):
+            with self.subTest(repository=repository):
+                due, message = freshness_decision(self.audit, 'schedule', self.now, repository)
+                self.assertFalse(due)
+                self.assertIn('run 123, attempt 1', message)
+                self.assertNotIn('https://', message)
 
     def test_manual_dispatch_always_runs(self):
         self.assertTrue(refresh_due(self.audit, 'workflow_dispatch', self.now))
