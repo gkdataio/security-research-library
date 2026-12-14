@@ -20,7 +20,7 @@ Account recovery relied on verification limits that did not provide a consistent
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-The researcher demonstrated unauthorized password reset and reports remediation before publication\.
+The researcher reports demonstrating a password reset without the account owner’s authorization\. That does not establish misuse outside the research\.
 
 ## Defensive lessons
 
@@ -50,12 +50,10 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:43:00Z. Primary public sources read; individual reward, dates, and attribution reviewed\. No target testing performed\.
+Reviewed: 2026-12-14T14:44:02Z. Rechecked Laxman Muthiyah’s original write-up for the USD denomination, award, demonstration, and reported fix, and the author’s archive for the original publication date\. No testing performed\.
 
-- The current 2024 article header is not the original disclosure date
-- Exact report, fix, and award dates are unavailable
-- Distinct from the August 2019 device-binding report
-- Current article update: 2024-10-19; original publication is stored separately\.
+- The author’s archive dates this report to July 14, 2019; the current article shows an October 19, 2024 update\. This is distinct from the later 2019 Instagram recovery report\.
+- The researcher says the issue was fixed before publication\. The reviewed sources do not establish what changed, exact report or fix dates, or when payment settled\.
 
 ## Sources and attribution
 

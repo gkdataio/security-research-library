@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-13T14:26:21Z",
+  "latest_reviewed_at": "2026-12-14T14:44:02Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -8022,7 +8022,7 @@
           "precision": "day",
           "basis": "explicit",
           "source_id": "primary",
-          "note": "GitHub Enterprise Server 3.0.1 release; github.com was fixed earlier in February, without an exact final timestamp in the source."
+          "note": "GitHub Enterprise Server 3.0.1 fixed the issue on March 2, 2021. GitHub’s CVE record confirms the fixed version. The researcher reports an earlier GitHub.com fix in February without an exact final date."
         },
         "paid": {
           "value": null,
@@ -8068,15 +8068,29 @@
             "impact",
             "remediation"
           ]
+        },
+        {
+          "id": "vendor-cna",
+          "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/22xxx/CVE-2021-22862.json",
+          "title": "GitHub CNA record for CVE-2021-22862",
+          "type": "vendor",
+          "author": "GitHub CNA, distributed through the CVE Program",
+          "retrieved_at": "2026-12-14T14:44:02Z",
+          "supports": [
+            "cve",
+            "impact",
+            "remediation"
+          ]
         }
       ],
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:39:00Z",
-        "method": "Primary public source read; individual award and source provenance verified. No target testing or exploit reproduction performed.",
+        "reviewed_at": "2026-12-14T14:44:02Z",
+        "method": "Rechecked Teddy Katz’s report and GitHub’s CVE record for identity, historical affected versions, and remediation. The award and its date come from the researcher. No testing performed.",
         "limitations": [
-          "Award is reported by the cited source; cash settlement is not independently audited."
+          "GitHub confirms an affected release candidate pair and Enterprise Server 3.0.0; version 3.0.1 is the historical fix, not a current upgrade recommendation.",
+          "The vendor record confirms exposure of Actions secrets but does not establish the extent of actual use or independently verify the researcher-reported award or payment."
         ]
       },
       "content_scope": "historical_defensive_summary"
@@ -9153,7 +9167,7 @@
       ],
       "summary": "Instagram's mobile recovery checks did not consistently enforce account-level verification limits during concurrent activity. The researcher demonstrated an unauthorized password reset and reports a USD 30,000 award. He says the issue was fixed before publication.",
       "root_cause": "Account recovery relied on verification limits that did not provide a consistent account-level security boundary under concurrent activity. Centralized, atomic attempt accounting is the defensive concern.",
-      "impact": "The researcher demonstrated unauthorized password reset and reports remediation before publication.",
+      "impact": "The researcher reports demonstrating a password reset without the account owner’s authorization. That does not establish misuse outside the research.",
       "defensive_takeaways": [
         "Bind recovery attempts and verification state to the intended account.",
         "Use atomic security counters and test concurrent state transitions locally."
@@ -9267,13 +9281,11 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T14:43:00Z",
-        "method": "Primary public sources read; individual reward, dates, and attribution reviewed. No target testing performed.",
+        "reviewed_at": "2026-12-14T14:44:02Z",
+        "method": "Rechecked Laxman Muthiyah’s original write-up for the USD denomination, award, demonstration, and reported fix, and the author’s archive for the original publication date. No testing performed.",
         "limitations": [
-          "The current 2024 article header is not the original disclosure date",
-          "Exact report, fix, and award dates are unavailable",
-          "Distinct from the August 2019 device-binding report",
-          "Current article update: 2024-10-19; original publication is stored separately."
+          "The author’s archive dates this report to July 14, 2019; the current article shows an October 19, 2024 update. This is distinct from the later 2019 Instagram recovery report.",
+          "The researcher says the issue was fixed before publication. The reviewed sources do not establish what changed, exact report or fix dates, or when payment settled."
         ]
       },
       "content_scope": "historical_defensive_summary"

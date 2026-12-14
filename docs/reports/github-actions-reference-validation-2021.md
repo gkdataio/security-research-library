@@ -43,16 +43,17 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 - **public disclosure:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **reported:** 2021-02-04; precision: day; basis: explicit; source: [Stealing arbitrary GitHub Actions secrets](<https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html>) (source ID: primary).
 - **awarded:** 2021-03-03; precision: day; basis: explicit; source: [Stealing arbitrary GitHub Actions secrets](<https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html>) (source ID: primary).
-- **fixed:** 2021-03-02; precision: day; basis: explicit; source: [Stealing arbitrary GitHub Actions secrets](<https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html>) (source ID: primary). GitHub Enterprise Server 3\.0\.1 release; github\.com was fixed earlier in February, without an exact final timestamp in the source\.
+- **fixed:** 2021-03-02; precision: day; basis: explicit; source: [Stealing arbitrary GitHub Actions secrets](<https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html>) (source ID: primary). GitHub Enterprise Server 3\.0\.1 fixed the issue on March 2, 2021\. GitHub’s CVE record confirms the fixed version\. The researcher reports an earlier GitHub\.com fix in February without an exact final date\.
 - **paid:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **award announced:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **mitigated:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 
 ## Verification limits
 
-Reviewed: 2026-10-02T14:39:00Z. Primary public source read; individual award and source provenance verified\. No target testing or exploit reproduction performed\.
+Reviewed: 2026-12-14T14:44:02Z. Rechecked Teddy Katz’s report and GitHub’s CVE record for identity, historical affected versions, and remediation\. The award and its date come from the researcher\. No testing performed\.
 
-- Award is reported by the cited source; cash settlement is not independently audited\.
+- GitHub confirms an affected release candidate pair and Enterprise Server 3\.0\.0; version 3\.0\.1 is the historical fix, not a current upgrade recommendation\.
+- The vendor record confirms exposure of Actions secrets but does not establish the extent of actual use or independently verify the researcher-reported award or payment\.
 
 ## Related conceptual diagrams
 
@@ -61,5 +62,6 @@ Reviewed: 2026-10-02T14:39:00Z. Primary public source read; individual award and
 ## Sources and attribution
 
 - [Stealing arbitrary GitHub Actions secrets](<https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html>) — Teddy Katz; source ID: primary; retrieved 2026-10-02T14:39:00Z.
+- [GitHub CNA record for CVE-2021-22862](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/22xxx/CVE-2021-22862.json>) — GitHub CNA, distributed through the CVE Program; source ID: vendor-cna; retrieved 2026-12-14T14:44:02Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
