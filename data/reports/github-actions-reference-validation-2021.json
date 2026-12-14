@@ -77,7 +77,7 @@
       "precision": "day",
       "basis": "explicit",
       "source_id": "primary",
-      "note": "GitHub Enterprise Server 3.0.1 release; github.com was fixed earlier in February, without an exact final timestamp in the source."
+      "note": "GitHub Enterprise Server 3.0.1 fixed the issue on March 2, 2021. GitHub’s CVE record confirms the fixed version. The researcher reports an earlier GitHub.com fix in February without an exact final date."
     },
     "paid": {
       "value": null,
@@ -123,15 +123,29 @@
         "impact",
         "remediation"
       ]
+    },
+    {
+      "id": "vendor-cna",
+      "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/22xxx/CVE-2021-22862.json",
+      "title": "GitHub CNA record for CVE-2021-22862",
+      "type": "vendor",
+      "author": "GitHub CNA, distributed through the CVE Program",
+      "retrieved_at": "2026-12-14T14:44:02Z",
+      "supports": [
+        "cve",
+        "impact",
+        "remediation"
+      ]
     }
   ],
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T14:39:00Z",
-    "method": "Primary public source read; individual award and source provenance verified. No target testing or exploit reproduction performed.",
+    "reviewed_at": "2026-12-14T14:44:02Z",
+    "method": "Rechecked Teddy Katz’s report and GitHub’s CVE record for identity, historical affected versions, and remediation. The award and its date come from the researcher. No testing performed.",
     "limitations": [
-      "Award is reported by the cited source; cash settlement is not independently audited."
+      "GitHub confirms an affected release candidate pair and Enterprise Server 3.0.0; version 3.0.1 is the historical fix, not a current upgrade recommendation.",
+      "The vendor record confirms exposure of Actions secrets but does not establish the extent of actual use or independently verify the researcher-reported award or payment."
     ]
   },
   "content_scope": "historical_defensive_summary"
