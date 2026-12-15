@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-Apple Private Cloud Compute did not adequately restrict where startup archives could write files\. The researcher demonstrated configuration changes and telemetry disclosure in Apple's virtual environment; Apple confirms possible sensitive-data leakage from a privileged network position\. Sentry reports a USD 150,000 award to Drinor Selmanaj, but the research did not establish production prompt-content leakage\.
+Apple fixed a path validation flaw in Private Cloud Compute Release 5E290\.3\. The researcher demonstrated configuration changes and telemetry disclosure in Apple’s virtual research environment, not in production\. Sentry reports a USD 150,000 award to Drinor Selmanaj; Apple’s vulnerability record confirms the fix, not the award\.
 
 **Organization:** Apple  
 **Product:** Private Cloud Compute server software
@@ -51,7 +51,7 @@ Publication window: within the preferred 12-month window; reviewed as of 2026-10
 
 ## Verification limits
 
-Reviewed: 2026-10-02T17:03:00Z. Read the researcher article, publication index, full Apple-authored CNA record and official currency context; reviewed the researcher-hosted offer graphic\.
+Reviewed: 2026-12-15T14:41:45Z. Rechecked the researcher’s account and Sentry’s dated index against Apple’s CNA record\. The CNA record identifies the affected versions and fix; it does not establish the deployment date or payment\.
 
 - Research was demonstrated in Apple’s virtual environment; production was not tested by the researcher\.
 - No confirmed production prompt-content leakage is claimed here\.
@@ -60,9 +60,9 @@ Reviewed: 2026-10-02T17:03:00Z. Read the researcher article, publication index, 
 
 ## Sources and attribution
 
-- [Beyond Prompt Injection: Hacking Apple's Private Cloud Compute](<https://blog.sentry.security/beyond-prompt-injection-hacking-apples-private-cloud-compute/>) — Drinor Selmanaj / Sentry; source ID: primary; retrieved 2026-10-02T17:03:00Z.
-- [Sentry article listing](<https://blog.sentry.security/>) — Sentry; source ID: publication-index; retrieved 2026-10-02T17:03:00Z.
-- [Apple CNA record for CVE-2026-20685](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/20xxx/CVE-2026-20685.json>) — Apple CNA, distributed through the CVE Program; source ID: vendor-cna; retrieved 2026-10-02T17:03:00Z.
+- [Beyond Prompt Injection: Hacking Apple's Private Cloud Compute](<https://blog.sentry.security/beyond-prompt-injection-hacking-apples-private-cloud-compute/>) — Drinor Selmanaj / Sentry; source ID: primary; retrieved 2026-12-15T14:41:45Z.
+- [Sentry article listing](<https://blog.sentry.security/>) — Sentry; source ID: publication-index; retrieved 2026-12-15T14:41:45Z.
+- [Apple CNA record for CVE-2026-20685](<https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/20xxx/CVE-2026-20685.json>) — Apple CNA, distributed through the CVE Program; source ID: vendor-cna; retrieved 2026-12-15T14:41:45Z.
 - [Researcher-hosted Apple award-offer graphic](<https://storage.ghost.io/c/3c/85/3c852989-e4b5-4868-8226-9c9bebdfb8f2/content/images/2026/07/150k-post2.png>) — Sentry; source ID: award-image; retrieved 2026-10-02T17:03:00Z.
 - [Apple Security Bounty US-dollar program context](<https://www.apple.com/nz/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/>) — Apple Newsroom; source ID: currency-context; retrieved 2026-10-02T17:03:00Z.
 
