@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-13T22:33:14Z.
+**Capture time:** 2026-12-15T02:46:53Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/toolsforhumanity/assets/download_csv.csv>)
 
-## In-scope entries (22)
+## In-scope entries (23)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://github\.com/worldcoin/orb-secure-element | SOURCE\_CODE | — | — | Bounty eligible |
 | https://github\.com/worldcoin/orb-relay-messages | SOURCE\_CODE | — | — | Bounty eligible |
 | https://github\.com/worldcoin/orb-rustzone | SOURCE\_CODE | — | — | Bounty eligible |
+| https://github\.com/worldfnd/provekit | SOURCE\_CODE | — | — | Bounty eligible |
 
 ## Out-of-scope entries (3)
 

@@ -10,11 +10,11 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-13T22:33:46Z.
+**Capture time:** 2026-12-15T02:47:25Z.
 
 **Scope source:** [Official source 1](<https://hackerone.com/teams/visa/assets/download_csv.csv>)
 
-## In-scope entries (177)
+## In-scope entries (178)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
@@ -43,8 +43,8 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | www\.visaeurope\.lu | URL | — | — | Bounty eligible |
 | forms\.cybersource\.com | URL | — | — | Bounty eligible |
 | https://www\.myvisacardportal\.com/enbd/en\_ae/landing/ | URL | — | — | Bounty eligible |
-| developers\.pismo\.io | URL | — | — | Bounty eligible |
 | www\.visasoutheasteurope\.com | URL | — | — | Bounty eligible |
+| developers\.pismo\.io | URL | — | — | Bounty eligible |
 | sandbox\.authorize\.net | URL | — | — | Bounty eligible |
 | www\.visa\.com\.kh | URL | — | — | Bounty eligible |
 | www\.visa\.fr | URL | — | — | Bounty eligible |
@@ -69,6 +69,7 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 | https://ebctest\.cybersource\.com/payerauthentication | URL | — | — | Bounty eligible |
 | my\.visa\.fr | URL | — | — | Bounty eligible |
 | usa\.visa\.com | URL | — | — | Bounty eligible |
+| https://ebctest\.cybersource\.com/crm | URL | — | — | Bounty eligible |
 | direct-demo\.currencycloud\.com | URL | — | — | Bounty eligible |
 | myvu\.visauniversity\.com | URL | — | — | Bounty eligible |
 | https://ebctest\.cybersource\.com/varm | URL | — | — | Bounty eligible |

@@ -10,17 +10,16 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-13T22:35:53Z.
+**Capture time:** 2026-12-15T02:49:33Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/dpgm/hetparool/detail>)
 
-## In-scope entries (6)
+## In-scope entries (5)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | myaccount\.parool\.nl | URL | http://myaccount\.parool\.nl | Tier 2 | — |
 | shop\.parool\.nl | URL | http://shop\.parool\.nl | Tier 2 | — |
-| webwinkel\.parool\.nl | URL | http://webwinkel\.parool\.nl | Tier 2 | — |
 | www\.parool\.nl | URL | http://www\.parool\.nl | Tier 2 | — |
 | www\.parool\.nl/abonnementen | URL | http://www\.parool\.nl/abonnementen | Tier 2 | — |
 | \*\.parool\.nl | Wildcard | — | Tier 3 | — |

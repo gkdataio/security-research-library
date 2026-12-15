@@ -10,17 +10,16 @@ Dated official directory and scope-table snapshots for publicly listed bounties.
 
 **Policy review:** scope table only.
 
-**Capture time:** 2026-12-13T22:35:55Z.
+**Capture time:** 2026-12-15T02:49:34Z.
 
 **Scope source:** [Official source 1](<https://app.intigriti.com/programs/dpgm/humo/detail>)
 
-## In-scope entries (6)
+## In-scope entries (5)
 
 | Asset | Type | Location | Group | Qualification |
 | --- | --- | --- | --- | --- |
 | humo\.be/registreren | URL | http://humo\.be/registreren | Tier 2 | — |
 | myaccount\.humo\.be | URL | http://myaccount\.humo\.be | Tier 2 | — |
-| shop\.humo\.be | URL | http://shop\.humo\.be | Tier 2 | — |
 | www\.humo\.be | URL | http://www\.humo\.be | Tier 2 | — |
 | www\.humo\.be/abonnementen | URL | http://www\.humo\.be/abonnementen | Tier 2 | — |
 | \*\.humo\.be | Wildcard | — | Tier 3 | — |
