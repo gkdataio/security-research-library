@@ -28,7 +28,7 @@
     "integration-threat-modeling",
     "patch-verification"
   ],
-  "summary": "Apple Private Cloud Compute did not adequately restrict where startup archives could write files. The researcher demonstrated configuration changes and telemetry disclosure in Apple's virtual environment; Apple confirms possible sensitive-data leakage from a privileged network position. Sentry reports a USD 150,000 award to Drinor Selmanaj, but the research did not establish production prompt-content leakage.",
+  "summary": "Apple fixed a path validation flaw in Private Cloud Compute Release 5E290.3. The researcher demonstrated configuration changes and telemetry disclosure in Apple’s virtual research environment, not in production. Sentry reports a USD 150,000 award to Drinor Selmanaj; Apple’s vulnerability record confirms the fix, not the award.",
   "root_cause": "Privileged startup archive handling did not adequately confine output paths; mutable configuration could undermine runtime integrity assumptions.",
   "impact": "Researcher demonstrated configuration changes and telemetry disclosure in Apple’s virtual environment. Apple confirms potential sensitive-information leakage from a privileged network position.",
   "defensive_takeaways": [
@@ -122,7 +122,7 @@
       "title": "Beyond Prompt Injection: Hacking Apple's Private Cloud Compute",
       "type": "researcher",
       "author": "Drinor Selmanaj / Sentry",
-      "retrieved_at": "2026-10-02T17:03:00Z",
+      "retrieved_at": "2026-12-15T14:41:45Z",
       "supports": [
         "reward",
         "root_cause",
@@ -137,7 +137,7 @@
       "title": "Sentry article listing",
       "type": "researcher",
       "author": "Sentry",
-      "retrieved_at": "2026-10-02T17:03:00Z",
+      "retrieved_at": "2026-12-15T14:41:45Z",
       "supports": [
         "dates"
       ]
@@ -148,7 +148,7 @@
       "title": "Apple CNA record for CVE-2026-20685",
       "type": "vendor",
       "author": "Apple CNA, distributed through the CVE Program",
-      "retrieved_at": "2026-10-02T17:03:00Z",
+      "retrieved_at": "2026-12-15T14:41:45Z",
       "supports": [
         "dates",
         "root_cause",
@@ -183,8 +183,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T17:03:00Z",
-    "method": "Read the researcher article, publication index, full Apple-authored CNA record and official currency context; reviewed the researcher-hosted offer graphic.",
+    "reviewed_at": "2026-12-15T14:41:45Z",
+    "method": "Rechecked the researcher’s account and Sentry’s dated index against Apple’s CNA record. The CNA record identifies the affected versions and fix; it does not establish the deployment date or payment.",
     "limitations": [
       "Research was demonstrated in Apple’s virtual environment; production was not tested by the researcher.",
       "No confirmed production prompt-content leakage is claimed here.",
