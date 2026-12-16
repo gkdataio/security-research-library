@@ -20,7 +20,7 @@
     "untrusted-input-handling",
     "integration-threat-modeling"
   ],
-  "summary": "Facebook's SDK used weak message authentication and could render supplied content as active HTML. The researcher reports account takeover under mobile in-app browser conditions and a USD 66,000 award. The effect on other websites depended on their framing controls, so the report does not show that every SDK integration was equally affected.",
+  "summary": "Facebook’s SDK did not reliably verify that incoming messages were authentic and could render their content as active HTML. The researcher reported account takeover in a mobile in-app browser, a USD 66,000 award, and a December 2023 fix. The effect on other sites depended on their framing controls; the result did not apply equally to every SDK integration.",
   "root_cause": "The SDK treated a callback identifier as an authentication secret even though it came from non-cryptographic randomness. The researcher traced messages from an embedded plugin into the SDK’s handlers and checked how they were authorized. A separate handler rendered supplied content as active HTML. Checking the message’s origin alone did not prove that its content was authorized or safe to render.",
   "impact": "The researcher reports script execution and Facebook account takeover under mobile in-app browser conditions. Impact on an arbitrary embedding site depended on its framing controls. The article does not establish that every website using the SDK was affected equally.",
   "defensive_takeaways": [
@@ -115,7 +115,7 @@
       "title": "Account Takeover in Facebook mobile app due to usage of cryptographically unsecure random number generator and XSS in Facebook JS SDK",
       "type": "researcher",
       "author": "Youssef Sammouda",
-      "retrieved_at": "2026-10-02T19:21:00Z",
+      "retrieved_at": "2026-12-16T14:45:22Z",
       "supports": [
         "reward",
         "dates",
@@ -139,8 +139,8 @@
   "primary_source_id": "researcher-writeup",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T19:21:00Z",
-    "method": "Re-read the SDK introduction, trust checks, randomness analysis, bounded impact and timeline. Expanded conceptual reasoning without adding reproduction instructions. Original publication remains unknown.",
+    "reviewed_at": "2026-12-16T14:45:22Z",
+    "method": "Rechecked the original researcher timeline for the June 2023 submission and award and the December 15 fix. The current archive header does not establish the first public disclosure date, and the timeline does not verify settlement.",
     "limitations": [
       "Researcher-reported award; no independent vendor confirmation or audited transfer.",
       "January 2026 page dates may reflect publication or archive migration; original disclosure is not established.",
