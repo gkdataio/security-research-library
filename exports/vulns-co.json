@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-15T14:41:45Z",
+  "latest_reviewed_at": "2026-12-16T14:45:22Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -7124,7 +7124,7 @@
         "error-response-design",
         "defensive-evidence-writing"
       ],
-      "summary": "An Instagram embedding fallback retrieved media with elevated service permissions instead of preserving the requester's privacy limits. Private post text and media could be exposed, but the researcher did not establish the same effect for profile embedding. The researcher reports USD 14,500 for one finding: a 10,000 base award and two event bonuses.",
+      "summary": "Instagram’s tool for embedding posts sometimes fetched them with more access than the requester had. The researcher showed that private post text and media could be exposed, but did not establish the same effect for profile embedding. The researcher says the issue was fixed and reports USD 14,500 for one finding: a USD 10,000 award and two event bonuses.",
       "root_cause": "A client-specific error path retrieved media under an elevated service identity, losing the original requester’s privacy constraints.",
       "impact": "Private post text and media could be exposed. The researcher did not establish the same effect for profile embedding.",
       "defensive_takeaways": [
@@ -7218,7 +7218,7 @@
           "title": "How I Exposed Instagram's Private Posts by Blocking Users",
           "type": "researcher",
           "author": "003random",
-          "retrieved_at": "2026-10-02T18:24:00Z",
+          "retrieved_at": "2026-12-16T14:45:22Z",
           "supports": [
             "reward",
             "dates",
@@ -7242,8 +7242,8 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T18:24:00Z",
-        "method": "Read researcher timeline, bounded impact and attributed vendor explanation. Summed only the three reward components explicitly attached to this report; used official program context for USD notation.",
+        "reviewed_at": "2026-12-16T14:45:22Z",
+        "method": "Rechecked the researcher’s dated article and timeline. The two event bonuses belong to the same finding, and the November 2022 permission date is not a publication date. The article confirms a fix without dating deployment or documenting payment.",
         "limitations": [
           "Researcher-reported award, not independent vendor confirmation or audited settlement.",
           "Currency context comes from an earlier official program retrospective, not a reproduced award receipt.",
@@ -7274,7 +7274,7 @@
         "security-token-design",
         "browser-isolation-review"
       ],
-      "summary": "A change to Meta Quest's login flow allowed access tokens to reach unintended recipients through redirects. Meta confirms possible account takeover requiring user interaction and says its investigation found no abuse. It confirms a USD 44,250 total award for this report, including bonuses.",
+      "summary": "A flaw in Meta Quest’s sign-in flow could expose access tokens to the wrong recipient. Meta says taking over an account would have required user interaction and that its investigation found no evidence of abuse. Meta confirmed a fix by December 15, 2022, and a USD 44,250 award including bonuses. The researcher’s later writeup did not establish that every related redirect issue was fixed.",
       "root_cause": "During an identity-system migration, a previously permitted OAuth return destination began forwarding credentials through a changed redirect flow. The researcher compared behavior before and after the change and found that an earlier credential-containment control had been lost. Trusting the first destination did not establish that the eventual recipient was allowed to receive the credential.",
       "impact": "The researcher reports exposure of a privileged first-party credential with account-access implications. Meta confirms possible account takeover requiring user interaction and says its investigation found no abuse. Those statements do not establish that customer accounts were actually compromised.",
       "defensive_takeaways": [
@@ -7368,7 +7368,7 @@
           "title": "Account takeover of Facebook/Oculus accounts due to First-Party access_token stealing",
           "type": "researcher",
           "author": "Youssef Sammouda",
-          "retrieved_at": "2026-10-02T19:39:00Z",
+          "retrieved_at": "2026-12-16T14:45:22Z",
           "supports": [
             "reward",
             "dates",
@@ -7383,7 +7383,7 @@
           "title": "Looking Back at Our Bug Bounty Program in 2022",
           "type": "vendor",
           "author": "Neta Oren / Meta",
-          "retrieved_at": "2026-10-02T19:39:00Z",
+          "retrieved_at": "2026-12-16T14:45:22Z",
           "supports": [
             "reward",
             "dates",
@@ -7407,8 +7407,8 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T19:39:00Z",
-        "method": "Matched the researcher, Quest/Oculus OAuth issue and identical report-specific total across the researcher timeline and Meta retrospective. Summarized the migration-related trust failure without reproducing the operational flow.",
+        "reviewed_at": "2026-12-16T14:45:22Z",
+        "method": "Rechecked Meta’s dated announcement against the researcher timeline. Both confirm the same total award. The researcher dates the fix to September 25, 2022; Meta confirms it by its December announcement without giving a deployment date or confirming a transfer.",
         "limitations": [
           "Bonus components are not individually quantified; the documented total is counted once.",
           "The technical article says an associated redirect detail was withheld because it was not fully fixed at publication. No current vulnerability or exact patch implementation is inferred.",
@@ -10679,7 +10679,7 @@
         "untrusted-input-handling",
         "integration-threat-modeling"
       ],
-      "summary": "Facebook's SDK used weak message authentication and could render supplied content as active HTML. The researcher reports account takeover under mobile in-app browser conditions and a USD 66,000 award. The effect on other websites depended on their framing controls, so the report does not show that every SDK integration was equally affected.",
+      "summary": "Facebook’s SDK did not reliably verify that incoming messages were authentic and could render their content as active HTML. The researcher reported account takeover in a mobile in-app browser, a USD 66,000 award, and a December 2023 fix. The effect on other sites depended on their framing controls; the result did not apply equally to every SDK integration.",
       "root_cause": "The SDK treated a callback identifier as an authentication secret even though it came from non-cryptographic randomness. The researcher traced messages from an embedded plugin into the SDK’s handlers and checked how they were authorized. A separate handler rendered supplied content as active HTML. Checking the message’s origin alone did not prove that its content was authorized or safe to render.",
       "impact": "The researcher reports script execution and Facebook account takeover under mobile in-app browser conditions. Impact on an arbitrary embedding site depended on its framing controls. The article does not establish that every website using the SDK was affected equally.",
       "defensive_takeaways": [
@@ -10774,7 +10774,7 @@
           "title": "Account Takeover in Facebook mobile app due to usage of cryptographically unsecure random number generator and XSS in Facebook JS SDK",
           "type": "researcher",
           "author": "Youssef Sammouda",
-          "retrieved_at": "2026-10-02T19:21:00Z",
+          "retrieved_at": "2026-12-16T14:45:22Z",
           "supports": [
             "reward",
             "dates",
@@ -10798,8 +10798,8 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T19:21:00Z",
-        "method": "Re-read the SDK introduction, trust checks, randomness analysis, bounded impact and timeline. Expanded conceptual reasoning without adding reproduction instructions. Original publication remains unknown.",
+        "reviewed_at": "2026-12-16T14:45:22Z",
+        "method": "Rechecked the original researcher timeline for the June 2023 submission and award and the December 15 fix. The current archive header does not establish the first public disclosure date, and the timeline does not verify settlement.",
         "limitations": [
           "Researcher-reported award; no independent vendor confirmation or audited transfer.",
           "January 2026 page dates may reflect publication or archive migration; original disclosure is not established.",

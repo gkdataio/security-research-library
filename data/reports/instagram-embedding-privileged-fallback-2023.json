@@ -19,7 +19,7 @@
     "error-response-design",
     "defensive-evidence-writing"
   ],
-  "summary": "An Instagram embedding fallback retrieved media with elevated service permissions instead of preserving the requester's privacy limits. Private post text and media could be exposed, but the researcher did not establish the same effect for profile embedding. The researcher reports USD 14,500 for one finding: a 10,000 base award and two event bonuses.",
+  "summary": "Instagram’s tool for embedding posts sometimes fetched them with more access than the requester had. The researcher showed that private post text and media could be exposed, but did not establish the same effect for profile embedding. The researcher says the issue was fixed and reports USD 14,500 for one finding: a USD 10,000 award and two event bonuses.",
   "root_cause": "A client-specific error path retrieved media under an elevated service identity, losing the original requester’s privacy constraints.",
   "impact": "Private post text and media could be exposed. The researcher did not establish the same effect for profile embedding.",
   "defensive_takeaways": [
@@ -113,7 +113,7 @@
       "title": "How I Exposed Instagram's Private Posts by Blocking Users",
       "type": "researcher",
       "author": "003random",
-      "retrieved_at": "2026-10-02T18:24:00Z",
+      "retrieved_at": "2026-12-16T14:45:22Z",
       "supports": [
         "reward",
         "dates",
@@ -137,8 +137,8 @@
   "primary_source_id": "researcher-writeup",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T18:24:00Z",
-    "method": "Read researcher timeline, bounded impact and attributed vendor explanation. Summed only the three reward components explicitly attached to this report; used official program context for USD notation.",
+    "reviewed_at": "2026-12-16T14:45:22Z",
+    "method": "Rechecked the researcher’s dated article and timeline. The two event bonuses belong to the same finding, and the November 2022 permission date is not a publication date. The article confirms a fix without dating deployment or documenting payment.",
     "limitations": [
       "Researcher-reported award, not independent vendor confirmation or audited settlement.",
       "Currency context comes from an earlier official program retrospective, not a reproduced award receipt.",

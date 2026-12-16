@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-An Instagram embedding fallback retrieved media with elevated service permissions instead of preserving the requester's privacy limits\. Private post text and media could be exposed, but the researcher did not establish the same effect for profile embedding\. The researcher reports USD 14,500 for one finding: a 10,000 base award and two event bonuses\.
+Instagram’s tool for embedding posts sometimes fetched them with more access than the requester had\. The researcher showed that private post text and media could be exposed, but did not establish the same effect for profile embedding\. The researcher says the issue was fixed and reports USD 14,500 for one finding: a USD 10,000 award and two event bonuses\.
 
 **Organization:** Meta  
 **Product:** Instagram media embedding
@@ -51,7 +51,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T18:24:00Z. Read researcher timeline, bounded impact and attributed vendor explanation\. Summed only the three reward components explicitly attached to this report; used official program context for USD notation\.
+Reviewed: 2026-12-16T14:45:22Z. Rechecked the researcher’s dated article and timeline\. The two event bonuses belong to the same finding, and the November 2022 permission date is not a publication date\. The article confirms a fix without dating deployment or documenting payment\.
 
 - Researcher-reported award, not independent vendor confirmation or audited settlement\.
 - Currency context comes from an earlier official program retrospective, not a reproduced award receipt\.
@@ -63,7 +63,7 @@ Reviewed: 2026-10-02T18:24:00Z. Read researcher timeline, bounded impact and att
 
 ## Sources and attribution
 
-- [How I Exposed Instagram's Private Posts by Blocking Users](<https://003random.com/posts/meta-bountycon-instagram-writeup/>) — 003random; source ID: researcher-writeup; retrieved 2026-10-02T18:24:00Z.
+- [How I Exposed Instagram's Private Posts by Blocking Users](<https://003random.com/posts/meta-bountycon-instagram-writeup/>) — 003random; source ID: researcher-writeup; retrieved 2026-12-16T14:45:22Z.
 - [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-02T18:24:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

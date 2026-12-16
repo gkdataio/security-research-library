@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-A change to Meta Quest's login flow allowed access tokens to reach unintended recipients through redirects\. Meta confirms possible account takeover requiring user interaction and says its investigation found no abuse\. It confirms a USD 44,250 total award for this report, including bonuses\.
+A flaw in Meta Quest’s sign-in flow could expose access tokens to the wrong recipient\. Meta says taking over an account would have required user interaction and that its investigation found no evidence of abuse\. Meta confirmed a fix by December 15, 2022, and a USD 44,250 award including bonuses\. The researcher’s later writeup did not establish that every related redirect issue was fixed\.
 
 **Organization:** Meta  
 **Product:** Meta Quest / Oculus account login
@@ -51,7 +51,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T19:39:00Z. Matched the researcher, Quest/Oculus OAuth issue and identical report-specific total across the researcher timeline and Meta retrospective\. Summarized the migration-related trust failure without reproducing the operational flow\.
+Reviewed: 2026-12-16T14:45:22Z. Rechecked Meta’s dated announcement against the researcher timeline\. Both confirm the same total award\. The researcher dates the fix to September 25, 2022; Meta confirms it by its December announcement without giving a deployment date or confirming a transfer\.
 
 - Bonus components are not individually quantified; the documented total is counted once\.
 - The technical article says an associated redirect detail was withheld because it was not fully fixed at publication\. No current vulnerability or exact patch implementation is inferred\.
@@ -60,8 +60,8 @@ Reviewed: 2026-10-02T19:39:00Z. Matched the researcher, Quest/Oculus OAuth issue
 
 ## Sources and attribution
 
-- [Account takeover of Facebook/Oculus accounts due to First-Party access\_token stealing](<https://ysamm.com/uncategorized/2023/01/29/account-takeover-of-facebook-oculus-accounts-due-to-first-party-access_token-stealing.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-10-02T19:39:00Z.
-- [Looking Back at Our Bug Bounty Program in 2022](<https://about.fb.com/news/2022/12/metas-bug-bounty-program-2022/>) — Neta Oren / Meta; source ID: vendor-retrospective; retrieved 2026-10-02T19:39:00Z.
+- [Account takeover of Facebook/Oculus accounts due to First-Party access\_token stealing](<https://ysamm.com/uncategorized/2023/01/29/account-takeover-of-facebook-oculus-accounts-due-to-first-party-access_token-stealing.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-12-16T14:45:22Z.
+- [Looking Back at Our Bug Bounty Program in 2022](<https://about.fb.com/news/2022/12/metas-bug-bounty-program-2022/>) — Neta Oren / Meta; source ID: vendor-retrospective; retrieved 2026-12-16T14:45:22Z.
 - [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-02T18:24:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-Facebook's SDK used weak message authentication and could render supplied content as active HTML\. The researcher reports account takeover under mobile in-app browser conditions and a USD 66,000 award\. The effect on other websites depended on their framing controls, so the report does not show that every SDK integration was equally affected\.
+Facebook’s SDK did not reliably verify that incoming messages were authentic and could render their content as active HTML\. The researcher reported account takeover in a mobile in-app browser, a USD 66,000 award, and a December 2023 fix\. The effect on other sites depended on their framing controls; the result did not apply equally to every SDK integration\.
 
 **Organization:** Meta  
 **Product:** Facebook JavaScript SDK and mobile application web content
@@ -52,7 +52,7 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 
 ## Verification limits
 
-Reviewed: 2026-10-02T19:21:00Z. Re-read the SDK introduction, trust checks, randomness analysis, bounded impact and timeline\. Expanded conceptual reasoning without adding reproduction instructions\. Original publication remains unknown\.
+Reviewed: 2026-12-16T14:45:22Z. Rechecked the original researcher timeline for the June 2023 submission and award and the December 15 fix\. The current archive header does not establish the first public disclosure date, and the timeline does not verify settlement\.
 
 - Researcher-reported award; no independent vendor confirmation or audited transfer\.
 - January 2026 page dates may reflect publication or archive migration; original disclosure is not established\.
@@ -64,7 +64,7 @@ Reviewed: 2026-10-02T19:21:00Z. Re-read the SDK introduction, trust checks, rand
 
 ## Sources and attribution
 
-- [Account Takeover in Facebook mobile app due to usage of cryptographically unsecure random number generator and XSS in Facebook JS SDK](<https://ysamm.com/uncategorized/2026/01/17/math-random-facebook-sdk.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-10-02T19:21:00Z.
+- [Account Takeover in Facebook mobile app due to usage of cryptographically unsecure random number generator and XSS in Facebook JS SDK](<https://ysamm.com/uncategorized/2026/01/17/math-random-facebook-sdk.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-12-16T14:45:22Z.
 - [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-02T18:24:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
