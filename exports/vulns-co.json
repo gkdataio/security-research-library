@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-16T14:45:22Z",
+  "latest_reviewed_at": "2026-12-17T14:48:44Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -8577,7 +8577,7 @@
       ],
       "summary": "Sign in with Apple did not reliably check that identity claims belonged to the signed-in user, putting some third-party accounts at risk. Bhavuk Jain reports a $100,000 payment; he did not test the named third-party applications. USD is inferred from Apple's May 2019 program documentation, about a year before the May 2020 disclosure.",
       "root_cause": "Token issuance did not reliably bind identity claims to the authenticated user. A relying application could receive a cryptographically valid token whose claims did not belong to that user. Checking the token’s cryptography alone could not establish claim ownership.",
-      "impact": "Potential takeover of third-party application accounts using the integration without additional safeguards. Named third-party applications were not tested by the researcher.",
+      "impact": "Jain verified that the tokens Apple issued were correctly signed despite carrying an identity claim that did not belong to the signed-in user. Account takeover remained a possible consequence for apps without additional safeguards; Jain did not test the named apps.",
       "defensive_takeaways": [
         "Validate identity-claim ownership in addition to token cryptographic validity.",
         "Document relying-party assumptions and additional authentication safeguards."
@@ -8668,7 +8668,7 @@
           "title": "Sign in with Apple failed to bind identity claims to the authenticated user",
           "type": "researcher",
           "author": "Bhavuk Jain",
-          "retrieved_at": "2026-10-04T14:42:20Z",
+          "retrieved_at": "2026-12-17T14:48:44Z",
           "supports": [
             "reward",
             "dates",
@@ -8682,7 +8682,7 @@
           "title": "iOS Security, iOS 12.3, May 2019, printed page 87: denomination context only",
           "type": "vendor",
           "author": "Apple",
-          "retrieved_at": "2026-10-04T14:42:30Z",
+          "retrieved_at": "2026-12-17T14:48:44Z",
           "supports": [
             "reward"
           ]
@@ -8691,8 +8691,8 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-04T14:44:04Z",
-        "method": "Primary researcher payment statement reread; Apple's May 2019 iOS Security guide reviewed for earlier program-level denomination context only. Individual payment attribution remains researcher-reported. No target testing performed.",
+        "reviewed_at": "2026-12-17T14:48:44Z",
+        "method": "Reread Jain’s May 30, 2020 disclosure for the token validation he demonstrated, the untested third-party impact, and his reported payment. Apple’s May 2019 iOS Security guide gives program denomination on printed page 87, not payment confirmation. Neither source establishes when Apple fixed this case.",
         "limitations": [
           "No exact report, fix, or payment date stated",
           "Researcher says Apple's investigation found no misuse; independent vendor payout confirmation was not retrieved",
@@ -10832,8 +10832,8 @@
         "defensive-evidence-writing"
       ],
       "summary": "Rejecting a network response did not fully reset macOS filesystem state. The researcher demonstrated kernel crashes when a Mac connected to a malicious SMB share, but did not demonstrate general-purpose code execution. He reports a $20,000 award and subsequent payment.",
-      "root_cause": "The parser published a count before validating the associated allocation. Error cleanup did not restore the count and pointer together. The researcher compared parsing, cleanup and later consumption to explain why a failed validation still contaminated trusted kernel state.",
-      "impact": "A Mac had to connect to a malicious SMB share; guest access was sufficient. The researcher demonstrated kernel panics on Apple silicon. Apple describes possible system termination or kernel-memory corruption. General-purpose code execution was not demonstrated.",
+      "root_cause": "A rejected network response left related fields out of sync. Later filesystem code treated the incomplete state as valid.",
+      "impact": "The Mac had to connect to a malicious SMB share; the researcher reproduced kernel panics on Apple silicon with guest access on macOS Tahoe 26.4 and 26.5 beta 4. Apple also lists possible kernel-memory corruption. The report does not establish general-purpose code execution.",
       "defensive_takeaways": [
         "Publish related parser fields atomically only after validation succeeds; reset them consistently on every failure.",
         "Require consumers to validate compound state, not merely individual fields.",
@@ -10925,7 +10925,7 @@
           "title": "CVE-2026-84543: a remote kernel vulnerability in macOS SMBFS",
           "type": "researcher",
           "author": "Peter Malone",
-          "retrieved_at": "2026-10-02T23:01:00Z",
+          "retrieved_at": "2026-12-17T14:48:44Z",
           "supports": [
             "reward",
             "dates",
@@ -10941,7 +10941,7 @@
           "title": "About the security content of macOS Golden Gate 27",
           "type": "vendor",
           "author": "Apple",
-          "retrieved_at": "2026-10-02T23:01:00Z",
+          "retrieved_at": "2026-12-17T14:48:44Z",
           "supports": [
             "dates",
             "impact",
@@ -10955,7 +10955,7 @@
           "title": "Apple expands industry-leading commitment to protect users from highly targeted mercenary spyware",
           "type": "vendor",
           "author": "Apple",
-          "retrieved_at": "2026-10-02T23:01:00Z",
+          "retrieved_at": "2026-12-17T14:48:44Z",
           "supports": [
             "reward"
           ]
@@ -10964,8 +10964,8 @@
       "primary_source_id": "primary",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T23:06:13Z",
-        "method": "Read primary public disclosures and corroborating sources; checked individual award scope. No target interaction or exploit reproduction.",
+        "reviewed_at": "2026-12-17T14:48:44Z",
+        "method": "Reread Malone’s public timeline for the separately dated $20,000 award notification and researcher-reported receipt. Matched CVE-2026-84543 to Apple’s Golden Gate 27 SMB entry, which confirms improved bounds checking without describing the implementation. Apple’s 2022 announcement gives program-level currency context only.",
         "limitations": [
           "Payment is researcher-reported, not independently audited.",
           "Detailed disclosure publication date remains unknown.",

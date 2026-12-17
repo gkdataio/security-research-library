@@ -18,7 +18,7 @@
   ],
   "summary": "Sign in with Apple did not reliably check that identity claims belonged to the signed-in user, putting some third-party accounts at risk. Bhavuk Jain reports a $100,000 payment; he did not test the named third-party applications. USD is inferred from Apple's May 2019 program documentation, about a year before the May 2020 disclosure.",
   "root_cause": "Token issuance did not reliably bind identity claims to the authenticated user. A relying application could receive a cryptographically valid token whose claims did not belong to that user. Checking the token’s cryptography alone could not establish claim ownership.",
-  "impact": "Potential takeover of third-party application accounts using the integration without additional safeguards. Named third-party applications were not tested by the researcher.",
+  "impact": "Jain verified that the tokens Apple issued were correctly signed despite carrying an identity claim that did not belong to the signed-in user. Account takeover remained a possible consequence for apps without additional safeguards; Jain did not test the named apps.",
   "defensive_takeaways": [
     "Validate identity-claim ownership in addition to token cryptographic validity.",
     "Document relying-party assumptions and additional authentication safeguards."
@@ -109,7 +109,7 @@
       "title": "Sign in with Apple failed to bind identity claims to the authenticated user",
       "type": "researcher",
       "author": "Bhavuk Jain",
-      "retrieved_at": "2026-10-04T14:42:20Z",
+      "retrieved_at": "2026-12-17T14:48:44Z",
       "supports": [
         "reward",
         "dates",
@@ -123,7 +123,7 @@
       "title": "iOS Security, iOS 12.3, May 2019, printed page 87: denomination context only",
       "type": "vendor",
       "author": "Apple",
-      "retrieved_at": "2026-10-04T14:42:30Z",
+      "retrieved_at": "2026-12-17T14:48:44Z",
       "supports": [
         "reward"
       ]
@@ -132,8 +132,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-04T14:44:04Z",
-    "method": "Primary researcher payment statement reread; Apple's May 2019 iOS Security guide reviewed for earlier program-level denomination context only. Individual payment attribution remains researcher-reported. No target testing performed.",
+    "reviewed_at": "2026-12-17T14:48:44Z",
+    "method": "Reread Jain’s May 30, 2020 disclosure for the token validation he demonstrated, the untested third-party impact, and his reported payment. Apple’s May 2019 iOS Security guide gives program denomination on printed page 87, not payment confirmation. Neither source establishes when Apple fixed this case.",
     "limitations": [
       "No exact report, fix, or payment date stated",
       "Researcher says Apple's investigation found no misuse; independent vendor payout confirmation was not retrieved",
