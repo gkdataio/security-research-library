@@ -20,7 +20,7 @@ Token issuance did not reliably bind identity claims to the authenticated user\.
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-Potential takeover of third-party application accounts using the integration without additional safeguards\. Named third-party applications were not tested by the researcher\.
+Jain verified that the tokens Apple issued were correctly signed despite carrying an identity claim that did not belong to the signed-in user\. Account takeover remained a possible consequence for apps without additional safeguards; Jain did not test the named apps\.
 
 ## Defensive lessons
 
@@ -50,7 +50,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-04T14:44:04Z. Primary researcher payment statement reread; Apple's May 2019 iOS Security guide reviewed for earlier program-level denomination context only\. Individual payment attribution remains researcher-reported\. No target testing performed\.
+Reviewed: 2026-12-17T14:48:44Z. Reread Jain’s May 30, 2020 disclosure for the token validation he demonstrated, the untested third-party impact, and his reported payment\. Apple’s May 2019 iOS Security guide gives program denomination on printed page 87, not payment confirmation\. Neither source establishes when Apple fixed this case\.
 
 - No exact report, fix, or payment date stated
 - Researcher says Apple's investigation found no misuse; independent vendor payout confirmation was not retrieved
@@ -62,7 +62,7 @@ Reviewed: 2026-10-04T14:44:04Z. Primary researcher payment statement reread; App
 
 ## Sources and attribution
 
-- [Sign in with Apple failed to bind identity claims to the authenticated user](<https://bhavukjain.com/blog/2020/05/30/zeroday-signin-with-apple/>) — Bhavuk Jain; source ID: primary; retrieved 2026-10-04T14:42:20Z.
-- [iOS Security, iOS 12\.3, May 2019, printed page 87: denomination context only](<https://www.apple.com/jp/business/site/docs/site/iOS_Security_Guide.pdf>) — Apple; source ID: currency-context; retrieved 2026-10-04T14:42:30Z.
+- [Sign in with Apple failed to bind identity claims to the authenticated user](<https://bhavukjain.com/blog/2020/05/30/zeroday-signin-with-apple/>) — Bhavuk Jain; source ID: primary; retrieved 2026-12-17T14:48:44Z.
+- [iOS Security, iOS 12\.3, May 2019, printed page 87: denomination context only](<https://www.apple.com/jp/business/site/docs/site/iOS_Security_Guide.pdf>) — Apple; source ID: currency-context; retrieved 2026-12-17T14:48:44Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

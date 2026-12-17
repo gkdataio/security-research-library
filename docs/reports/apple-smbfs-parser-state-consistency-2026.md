@@ -15,12 +15,12 @@ Rejecting a network response did not fully reset macOS filesystem state\. The re
 <a id="root-cause"></a>
 ## What went wrong
 
-The parser published a count before validating the associated allocation\. Error cleanup did not restore the count and pointer together\. The researcher compared parsing, cleanup and later consumption to explain why a failed validation still contaminated trusted kernel state\.
+A rejected network response left related fields out of sync\. Later filesystem code treated the incomplete state as valid\.
 
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-A Mac had to connect to a malicious SMB share; guest access was sufficient\. The researcher demonstrated kernel panics on Apple silicon\. Apple describes possible system termination or kernel-memory corruption\. General-purpose code execution was not demonstrated\.
+The Mac had to connect to a malicious SMB share; the researcher reproduced kernel panics on Apple silicon with guest access on macOS Tahoe 26\.4 and 26\.5 beta 4\. Apple also lists possible kernel-memory corruption\. The report does not establish general-purpose code execution\.
 
 ## Defensive lessons
 
@@ -51,7 +51,7 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 
 ## Verification limits
 
-Reviewed: 2026-10-02T23:06:13Z. Read primary public disclosures and corroborating sources; checked individual award scope\. No target interaction or exploit reproduction\.
+Reviewed: 2026-12-17T14:48:44Z. Reread Malone’s public timeline for the separately dated $20,000 award notification and researcher-reported receipt\. Matched CVE-2026-84543 to Apple’s Golden Gate 27 SMB entry, which confirms improved bounds checking without describing the implementation\. Apple’s 2022 announcement gives program-level currency context only\.
 
 - Payment is researcher-reported, not independently audited\.
 - Detailed disclosure publication date remains unknown\.
@@ -60,8 +60,8 @@ Reviewed: 2026-10-02T23:06:13Z. Read primary public disclosures and corroboratin
 
 ## Sources and attribution
 
-- [CVE-2026-84543: a remote kernel vulnerability in macOS SMBFS](<https://github.com/petermalone/CVE-2026-84543>) — Peter Malone; source ID: primary; retrieved 2026-10-02T23:01:00Z.
-- [About the security content of macOS Golden Gate 27](<https://support.apple.com/en-us/149035>) — Apple; source ID: vendor; retrieved 2026-10-02T23:01:00Z.
-- [Apple expands industry-leading commitment to protect users from highly targeted mercenary spyware](<https://www.apple.com/nz/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/>) — Apple; source ID: currency-context; retrieved 2026-10-02T23:01:00Z.
+- [CVE-2026-84543: a remote kernel vulnerability in macOS SMBFS](<https://github.com/petermalone/CVE-2026-84543>) — Peter Malone; source ID: primary; retrieved 2026-12-17T14:48:44Z.
+- [About the security content of macOS Golden Gate 27](<https://support.apple.com/en-us/149035>) — Apple; source ID: vendor; retrieved 2026-12-17T14:48:44Z.
+- [Apple expands industry-leading commitment to protect users from highly targeted mercenary spyware](<https://www.apple.com/nz/newsroom/2022/07/apple-expands-commitment-to-protect-users-from-mercenary-spyware/>) — Apple; source ID: currency-context; retrieved 2026-12-17T14:48:44Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
