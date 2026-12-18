@@ -24,8 +24,8 @@ The demonstration disclosed another user’s original prompt and generated media
 
 ## Defensive lessons
 
-- Editorial lesson: preserve ownership checks across derived-media and editing operations\.
-- Editorial lesson: distinguish temporary mitigation, full-fix confirmation and actual deployment timing\.
+- Check that the signed-in user is allowed to access the underlying media, including during editing and when returning derived content\.
+- Record temporary mitigation separately from confirmation of the full fix\. AppSecure dates those milestones to January 24 and April 24, 2025, respectively, but does not establish when the full fix was deployed\.
 
 ## Award and evidence
 
@@ -50,7 +50,7 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 
 ## Verification limits
 
-Reviewed: 2026-10-03T05:09:57Z. Fresh read of the primary researcher article through web text extraction; compared prerequisites, authorization boundary, demonstrated impact and remediation chronology with the existing record\. No target testing or exploit reproduction\.
+Reviewed: 2026-12-18T14:08:51Z. Reread AppSecure’s public account and the vendor response it reproduces\. Checked the two-user demonstration, separate temporary and full-fix milestones, and the USD 10,000 award\. The article’s update label does not date the initial disclosure\.
 
 - Vendor wording is researcher-published, not independent vendor confirmation\.
 - An updated date does not establish original publication\. Full-fix confirmation does not establish deployment timing\.
@@ -59,6 +59,6 @@ Reviewed: 2026-10-03T05:09:57Z. Fresh read of the primary researcher article thr
 
 ## Sources and attribution
 
-- [Meta AI prompts and generated content: technical analysis](<https://www.appsecure.security/blog/meta-ai-prompt-and-genertaed-content-leakage-technical-analysis>) — Sandeep / AppSecure; source ID: researcher-writeup; retrieved 2026-10-03T05:09:57Z.
+- [Meta AI prompts and generated content: technical analysis](<https://www.appsecure.security/blog/meta-ai-prompt-and-genertaed-content-leakage-technical-analysis>) — Sandeep / AppSecure; source ID: researcher-writeup; retrieved 2026-12-18T14:08:51Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
