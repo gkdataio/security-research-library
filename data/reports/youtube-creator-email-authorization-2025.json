@@ -16,7 +16,7 @@
     "integration-threat-modeling",
     "defensive-evidence-writing"
   ],
-  "summary": "A monetized YouTube channel could access another monetized creator's private email because related APIs did not apply consistent permission checks. The exposed address was the one stored when the channel became monetized, which could differ from its current email. The researcher reports a USD 20,000 award; account compromise was not demonstrated.",
+  "summary": "Inconsistent permission checks let one monetized YouTube creator see another creator’s private email address. The address came from when the other channel first became monetized, so it might not have been current. The researcher reports two award decisions totaling USD 20,000 for the same report. No account compromise was demonstrated.",
   "root_cause": "Ordinary sensitive-field checks appeared effective, but an alternate metadata path exposed a cross-service association. The researcher then questioned whether monetized creator accounts inherited rights intended for specialist rights-management accounts.",
   "impact": "The demonstrated disclosure concerned the email stored when the target channel became monetized, which may differ from its current email. Broader phishing consequences were potential impact, not demonstrated account compromise.",
   "defensive_takeaways": [
@@ -109,7 +109,7 @@
       "title": "Disclosing YouTube Creator Emails for a $20k Bounty",
       "type": "researcher",
       "author": "Arvin Shivram (Brutecat)",
-      "retrieved_at": "2026-10-03T05:09:57Z",
+      "retrieved_at": "2026-12-19T14:17:01Z",
       "supports": [
         "reward",
         "dates",
@@ -122,8 +122,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-03T05:09:57Z",
-    "method": "Fresh read of the primary researcher article through web text extraction; compared prerequisites, authorization boundary, demonstrated impact and remediation chronology with the existing record. No target testing or exploit reproduction.",
+    "reviewed_at": "2026-12-19T14:17:01Z",
+    "method": "Reread the original March 13 disclosure and its timeline. The January 21 and 23 award decisions total $20,000 for one report. The February 21 entry records confirmation of the fix, not when it went live.",
     "limitations": [
       "Award is reported by the cited source; cash settlement is not independently audited.",
       "The article does not supply implementation-level patch details or establish actual deployment timing."

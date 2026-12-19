@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-A monetized YouTube channel could access another monetized creator's private email because related APIs did not apply consistent permission checks\. The exposed address was the one stored when the channel became monetized, which could differ from its current email\. The researcher reports a USD 20,000 award; account compromise was not demonstrated\.
+Inconsistent permission checks let one monetized YouTube creator see another creator’s private email address\. The address came from when the other channel first became monetized, so it might not have been current\. The researcher reports two award decisions totaling USD 20,000 for the same report\. No account compromise was demonstrated\.
 
 **Organization:** Google  
 **Product:** YouTube Studio and Content ID APIs
@@ -50,13 +50,13 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-03T05:09:57Z. Fresh read of the primary researcher article through web text extraction; compared prerequisites, authorization boundary, demonstrated impact and remediation chronology with the existing record\. No target testing or exploit reproduction\.
+Reviewed: 2026-12-19T14:17:01Z. Reread the original March 13 disclosure and its timeline\. The January 21 and 23 award decisions total $20,000 for one report\. The February 21 entry records confirmation of the fix, not when it went live\.
 
 - Award is reported by the cited source; cash settlement is not independently audited\.
 - The article does not supply implementation-level patch details or establish actual deployment timing\.
 
 ## Sources and attribution
 
-- [Disclosing YouTube Creator Emails for a $20k Bounty](<https://brutecat.com/articles/youtube-creator-emails/>) — Arvin Shivram \(Brutecat\); source ID: primary; retrieved 2026-10-03T05:09:57Z.
+- [Disclosing YouTube Creator Emails for a $20k Bounty](<https://brutecat.com/articles/youtube-creator-emails/>) — Arvin Shivram \(Brutecat\); source ID: primary; retrieved 2026-12-19T14:17:01Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

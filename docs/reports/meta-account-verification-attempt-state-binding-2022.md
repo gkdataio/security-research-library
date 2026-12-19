@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-Meta's phone-verification checks could affect an SMS authentication factor on a linked account without adequately verifying phone ownership\. The researcher demonstrated removal of that factor, and Meta confirms possible SMS-based two-factor authentication bypass; this alone did not establish a password leak or a signed-in session\. Meta confirms a USD 27,200 total award for the report\.
+A weakness in phone verification let the researcher remove an SMS second factor from a linked account\. Meta confirmed the risk to SMS-based two-factor authentication and reported fixing the bug\. The demonstration did not establish access to a password or a signed-in session\. Meta’s USD 27,200 award covers one report, including the later adjustment\.
 
 **Organization:** Meta  
 **Product:** Meta Accounts Center, Instagram and Facebook SMS verification
@@ -50,7 +50,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-02T19:03:00Z. Matched the researcher’s explicit vendor-retrospective link, name and account-verification issue to Meta’s per-report award\. Retained final reward adjustment separately from cash settlement and fix confirmation\.
+Reviewed: 2026-12-19T14:17:01Z. Reread the January 2023 researcher disclosure and the December 2022 Meta retrospective\. Verified Meta’s single $27,200 total, the separate initial and additional award events, and the researcher’s October 17 fix confirmation; exact deployment and settlement remain unverified\.
 
 - Exact reward-component amounts and cash-transfer date are unknown\.
 - Fix-confirmation date does not prove an exact deployment date\.
@@ -58,8 +58,8 @@ Reviewed: 2026-10-02T19:03:00Z. Matched the researcher’s explicit vendor-retro
 
 ## Sources and attribution
 
-- [Two Factor Authentication Bypass On Facebook](<https://medium.com/pentesternepal/two-factor-authentication-bypass-on-facebook-3f4ac3ea139c>) — Gtm Mänôz; source ID: researcher-writeup; retrieved 2026-10-02T19:03:00Z.
-- [Looking Back at Our Bug Bounty Program in 2022](<https://about.fb.com/news/2022/12/metas-bug-bounty-program-2022/>) — Neta Oren / Meta; source ID: vendor-retrospective; retrieved 2026-10-02T19:03:00Z.
+- [Two Factor Authentication Bypass On Facebook](<https://medium.com/pentesternepal/two-factor-authentication-bypass-on-facebook-3f4ac3ea139c>) — Gtm Mänôz; source ID: researcher-writeup; retrieved 2026-12-19T14:17:01Z.
+- [Looking Back at Our Bug Bounty Program in 2022](<https://about.fb.com/news/2022/12/metas-bug-bounty-program-2022/>) — Neta Oren / Meta; source ID: vendor-retrospective; retrieved 2026-12-19T14:17:01Z.
 - [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-02T18:24:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

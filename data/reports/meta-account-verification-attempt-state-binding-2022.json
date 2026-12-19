@@ -19,7 +19,7 @@
     "authorization-modeling",
     "integration-threat-modeling"
   ],
-  "summary": "Meta's phone-verification checks could affect an SMS authentication factor on a linked account without adequately verifying phone ownership. The researcher demonstrated removal of that factor, and Meta confirms possible SMS-based two-factor authentication bypass; this alone did not establish a password leak or a signed-in session. Meta confirms a USD 27,200 total award for the report.",
+  "summary": "A weakness in phone verification let the researcher remove an SMS second factor from a linked account. Meta confirmed the risk to SMS-based two-factor authentication and reported fixing the bug. The demonstration did not establish access to a password or a signed-in session. Meta’s USD 27,200 award covers one report, including the later adjustment.",
   "root_cause": "Insufficient verification-attempt limits undermined phone ownership checks, while linked-account state changes could affect an existing SMS authentication factor.",
   "impact": "The vendor confirms possible SMS-based two-factor authentication bypass. The researcher demonstrated factor revocation; this alone does not establish password disclosure or an authenticated session.",
   "defensive_takeaways": [
@@ -112,7 +112,7 @@
       "title": "Two Factor Authentication Bypass On Facebook",
       "type": "researcher",
       "author": "Gtm Mänôz",
-      "retrieved_at": "2026-10-02T19:03:00Z",
+      "retrieved_at": "2026-12-19T14:17:01Z",
       "supports": [
         "dates",
         "root_cause",
@@ -126,7 +126,7 @@
       "title": "Looking Back at Our Bug Bounty Program in 2022",
       "type": "vendor",
       "author": "Neta Oren / Meta",
-      "retrieved_at": "2026-10-02T19:03:00Z",
+      "retrieved_at": "2026-12-19T14:17:01Z",
       "supports": [
         "reward",
         "dates",
@@ -150,8 +150,8 @@
   "primary_source_id": "researcher-writeup",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-02T19:03:00Z",
-    "method": "Matched the researcher’s explicit vendor-retrospective link, name and account-verification issue to Meta’s per-report award. Retained final reward adjustment separately from cash settlement and fix confirmation.",
+    "reviewed_at": "2026-12-19T14:17:01Z",
+    "method": "Reread the January 2023 researcher disclosure and the December 2022 Meta retrospective. Verified Meta’s single $27,200 total, the separate initial and additional award events, and the researcher’s October 17 fix confirmation; exact deployment and settlement remain unverified.",
     "limitations": [
       "Exact reward-component amounts and cash-transfer date are unknown.",
       "Fix-confirmation date does not prove an exact deployment date.",
