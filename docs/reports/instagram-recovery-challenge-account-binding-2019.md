@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-Instagram recovery checks did not reliably keep the account, device context and verification secret tied together\. The researcher reports a separate account-takeover finding and a $10,000 award\. USD is inferred from Facebook's later retrospective of its 2019 bounty program, rather than stated in the individual award report\.
+Instagram did not consistently keep account recovery tied to the account and its associated verification state\. Muthiyah describes a separate, less severe account-takeover finding than his earlier report, says it was fixed, and reports a $10,000 reward\. Facebook’s retrospective of its 2019 program provides contextual USD evidence, not confirmation of this individual payment\.
 
 **Organization:** Facebook / Instagram  
 **Product:** Instagram account recovery
@@ -50,7 +50,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-03T23:53:25Z. Re-read the primary article award statement and Facebook’s official 2019 program retrospective for contextual currency evidence\. Existing publication chronology retained\. No target testing performed\.
+Reviewed: 2026-12-20T14:43:15Z. Reread Muthiyah’s article and original publication archive\. The author describes a separate, less severe recovery issue with a $10,000 reward and a fix before the article, but no exact report, award or fix date\. The archive dates publication August 25, 2019; the current article header shows December 6, 2024\. Facebook’s later program retrospective supplies USD context only\.
 
 - The current 2024 article header is not the original disclosure date
 - Exact report, fix, and award dates are unavailable
@@ -64,8 +64,8 @@ Reviewed: 2026-10-03T23:53:25Z. Re-read the primary article award statement and 
 
 ## Sources and attribution
 
-- [Instagram recovery challenges were insufficiently bound to accounts](<https://thezerohack.com/hack-instagram-again>) — Laxman Muthiyah; source ID: primary; retrieved 2026-10-03T23:51:11Z.
-- [Original publication archive](<https://thezerohack.com/digital-marketing>) — Laxman Muthiyah; source ID: source-2; retrieved 2026-10-02T14:43:00Z.
-- [Facebook 2019 Bug Bounty retrospective — contextual USD denomination only](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: source-3; retrieved 2026-10-03T23:50:58Z.
+- [Instagram recovery challenges were insufficiently bound to accounts](<https://thezerohack.com/hack-instagram-again>) — Laxman Muthiyah; source ID: primary; retrieved 2026-12-20T14:43:15Z.
+- [Original publication archive](<https://thezerohack.com/digital-marketing>) — Laxman Muthiyah; source ID: source-2; retrieved 2026-12-20T14:43:15Z.
+- [Facebook 2019 Bug Bounty retrospective — contextual USD denomination only](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: source-3; retrieved 2026-12-20T14:43:15Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

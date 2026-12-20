@@ -7,7 +7,7 @@
 <a id="what-the-evidence-establishes"></a>
 ## Main takeaway
 
-GitHub's request-handling layers disagreed about when an OAuth access grant required user consent\. A user visiting a malicious website could unintentionally grant an application access to private GitHub data\. The researcher reports a $25,000 award; USD is inferred from official program evidence published or updated outside the award period\.
+GitHub's OAuth consent checks did not agree across request-handling layers\. A user could grant an app access to private GitHub data without meaning to\. Katz reports a $25,000 award and distinguishes the GitHub\.com fix from the later Enterprise releases\. USD is inferred from an official program article, not the individual award\.
 
 **Organization:** GitHub  
 **Product:** GitHub OAuth authorization
@@ -52,7 +52,7 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 
 ## Verification limits
 
-Reviewed: 2026-10-05T20:41:30Z. Re-read the researcher's award statement and timeline, and GitHub's official program article for denomination context\. Kept primary as the amount and award-date evidence; used github-currency-context-2017 only for qualified USD inference, with its publication and update dates distinguished from the 2019 award\. No target interaction or exploit reproduction\.
+Reviewed: 2026-12-20T14:43:15Z. Reread Katz’s dated article and timeline\. The researcher records a June 20 GitHub\.com patch, June 26 Enterprise releases and a $25,000 award that day\. The linked legacy Enterprise release page no longer provided the patch detail in this review\. GitHub’s 2017 program article, updated in 2021, establishes USD context only\.
 
 - Researcher-reported award; cash settlement is not independently audited\.
 - The reported impact requires user interaction\. Exact vendor patch implementation and evidence of real-world abuse are not supplied\.
@@ -64,7 +64,7 @@ Reviewed: 2026-10-05T20:41:30Z. Re-read the researcher's award statement and tim
 
 ## Sources and attribution
 
-- [Bypassing GitHub’s OAuth flow](<https://blog.teddykatz.com/2019/11/05/github-oauth-bypass.html>) — Teddy Katz; source ID: primary; retrieved 2026-10-05T20:39:26Z.
-- [Bug Bounty anniversary promotion: bigger bounties in January and February](<https://github.blog/news-insights/company-news/bug-bounty-anniversary-promotion-bigger-bounties-in-january-and-february/>) — Neil Matatall; source ID: github-currency-context-2017; retrieved 2026-10-05T20:39:26Z.
+- [Bypassing GitHub’s OAuth flow](<https://blog.teddykatz.com/2019/11/05/github-oauth-bypass.html>) — Teddy Katz; source ID: primary; retrieved 2026-12-20T14:43:15Z.
+- [Bug Bounty anniversary promotion: bigger bounties in January and February](<https://github.blog/news-insights/company-news/bug-bounty-anniversary-promotion-bigger-bounties-in-january-and-february/>) — Neil Matatall; source ID: github-currency-context-2017; retrieved 2026-12-20T14:43:15Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
