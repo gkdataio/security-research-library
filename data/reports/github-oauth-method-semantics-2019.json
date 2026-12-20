@@ -20,7 +20,7 @@
     "secure-parser-review",
     "approval-state-integrity"
   ],
-  "summary": "GitHub's request-handling layers disagreed about when an OAuth access grant required user consent. A user visiting a malicious website could unintentionally grant an application access to private GitHub data. The researcher reports a $25,000 award; USD is inferred from official program evidence published or updated outside the award period.",
+  "summary": "GitHub's OAuth consent checks did not agree across request-handling layers. A user could grant an app access to private GitHub data without meaning to. Katz reports a $25,000 award and distinguishes the GitHub.com fix from the later Enterprise releases. USD is inferred from an official program article, not the individual award.",
   "root_cause": "The framework accepted request semantics that the controller did not expect. Application logic treated that unexpected case as permission to grant access, even though the usual consent checks did not apply. The researcher found the mismatch by comparing the consent screen’s intended action with routing and controller behavior. Every new grant should have required explicit, validated user approval.",
   "impact": "The researcher reports that a user visiting a malicious website could unintentionally grant an application access to read or modify private GitHub data. This demonstrates unauthorized delegated access, rather than evidence that the attacker learned the account password or that all unrelated account controls failed.",
   "defensive_takeaways": [
@@ -115,7 +115,7 @@
       "title": "Bypassing GitHub’s OAuth flow",
       "type": "researcher",
       "author": "Teddy Katz",
-      "retrieved_at": "2026-10-05T20:39:26Z",
+      "retrieved_at": "2026-12-20T14:43:15Z",
       "supports": [
         "reward",
         "dates",
@@ -130,7 +130,7 @@
       "title": "Bug Bounty anniversary promotion: bigger bounties in January and February",
       "type": "vendor",
       "author": "Neil Matatall",
-      "retrieved_at": "2026-10-05T20:39:26Z",
+      "retrieved_at": "2026-12-20T14:43:15Z",
       "supports": [
         "reward"
       ]
@@ -139,8 +139,8 @@
   "primary_source_id": "primary",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-05T20:41:30Z",
-    "method": "Re-read the researcher's award statement and timeline, and GitHub's official program article for denomination context. Kept primary as the amount and award-date evidence; used github-currency-context-2017 only for qualified USD inference, with its publication and update dates distinguished from the 2019 award. No target interaction or exploit reproduction.",
+    "reviewed_at": "2026-12-20T14:43:15Z",
+    "method": "Reread Katz’s dated article and timeline. The researcher records a June 20 GitHub.com patch, June 26 Enterprise releases and a $25,000 award that day. The linked legacy Enterprise release page no longer provided the patch detail in this review. GitHub’s 2017 program article, updated in 2021, establishes USD context only.",
     "limitations": [
       "Researcher-reported award; cash settlement is not independently audited.",
       "The reported impact requires user interaction. Exact vendor patch implementation and evidence of real-world abuse are not supplied.",
