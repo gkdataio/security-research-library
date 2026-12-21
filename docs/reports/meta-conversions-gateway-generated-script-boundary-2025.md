@@ -44,14 +44,14 @@ Publication window: uncertain original publication date; reviewed as of 2026-10-
 - **public disclosure:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded. Earliest public disclosure is not established\.
 - **reported:** 2024-11-22; precision: day; basis: explicit; source: [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) (source ID: researcher-writeup). Timeline entry specifically identified as Bug \#2\.
 - **awarded:** 2025-01-16; precision: day; basis: explicit; source: [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) (source ID: researcher-writeup). Timeline entry specifically identified as Bug \#2\.
-- **fixed:** 2025-01-03; precision: day; basis: explicit; source: [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) (source ID: researcher-writeup). Timeline entry specifically identified as Bug \#2\.
+- **fixed:** 2025-01-03; precision: day; basis: explicit; source: [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) (source ID: researcher-writeup). Researcher timeline explicitly labels this as Bug \#2 fixed; independent deployment timing and implementation are unverified\.
 - **paid:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **award announced:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **mitigated:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 
 ## Verification limits
 
-Reviewed: 2026-10-03T09:50:24Z. Read the primary article and separately assigned reward timeline; reviewed official currency context and checked the existing report inventory for duplicate identity\.
+Reviewed: 2026-12-21T14:18:46Z. Rechecked the researcher article header, the separately labeled Bug \#2 report, fix and award dates, and earlier official Meta program currency context\. Retained the existing bounded technical interpretation; no live testing\.
 
 - Researcher-reported award; neither vendor confirmation of this individual award nor payment settlement was established\.
 - USD denomination uses official program context published five years before the award and is not an individual payment audit\.
@@ -59,10 +59,11 @@ Reviewed: 2026-10-03T09:50:24Z. Read the primary article and separately assigned
 - Only the backend configuration-to-script finding, labeled Bug \#2, is included\. The article also describes a different client-side finding with a separate award\.
 - Configuration-write prerequisites, remediation implementation and broad deployment or employee-system consequences are not independently verified\.
 - The narrative places investigation of Bug \#2 after reporting Bug \#1, while the labeled timeline dates Bug \#2 first\. Recorded event dates follow the explicit labels; no corrected chronology is inferred\.
+- The timeline confirms the researcher’s labeled fix date, not independent validation of deployment or complete remediation\.
 
 ## Sources and attribution
 
-- [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-10-03T09:50:24Z.
-- [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-03T09:50:24Z.
+- [Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover](<https://ysamm.com/uncategorized/2026/01/13/capig-xss.html>) — Youssef Sammouda; source ID: researcher-writeup; retrieved 2026-12-21T14:18:46Z.
+- [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-12-21T14:18:46Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

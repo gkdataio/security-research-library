@@ -75,7 +75,7 @@
       "precision": "day",
       "basis": "explicit",
       "source_id": "researcher-writeup",
-      "note": "Explicit Timeline entry labeled Bug #1."
+      "note": "Researcher timeline explicitly labels this as Bug #1 fixed; independent deployment timing and implementation are unverified."
     },
     "paid": {
       "value": null,
@@ -113,7 +113,7 @@
       "title": "Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover",
       "type": "researcher",
       "author": "Youssef Sammouda",
-      "retrieved_at": "2026-10-03T12:49:20Z",
+      "retrieved_at": "2026-12-21T14:18:46Z",
       "supports": [
         "reward",
         "dates",
@@ -129,7 +129,7 @@
       "title": "Facebook Bug Bounty and BountyCon US-dollar reporting",
       "type": "vendor",
       "author": "Dan Gurfinkel / Facebook",
-      "retrieved_at": "2026-10-03T12:49:20Z",
+      "retrieved_at": "2026-12-21T14:18:46Z",
       "supports": [
         "reward"
       ]
@@ -138,15 +138,16 @@
   "primary_source_id": "researcher-writeup",
   "verification": {
     "status": "included",
-    "reviewed_at": "2026-10-03T12:49:20Z",
-    "method": "Freshly read the primary article and official denomination context; compared report boundaries against the existing backend record. No live testing.",
+    "reviewed_at": "2026-12-21T14:18:46Z",
+    "method": "Rechecked the researcher article header, the separately labeled Bug #1 report, fix and award dates, and earlier official Meta program currency context. Retained the existing bounded technical interpretation; no live testing.",
     "limitations": [
       "Researcher-reported award, not vendor-confirmed payment; settlement date remains unknown.",
       "USD is contextual inference with an almost five-year gap, not an individual receipt.",
       "Original publication and earliest disclosure remain unknown.",
       "The narrative puts Bug #2 after reporting Bug #1; the labeled timeline orders reports oppositely. Dates follow labels without reconciling the conflict.",
       "Execution is researcher-reported; completed account takeover, population-wide exposure and exact patch coverage are not independently established.",
-      "The article-wide zero-click framing should not be generalized to this interaction-dependent finding."
+      "The article-wide zero-click framing should not be generalized to this interaction-dependent finding.",
+      "The timeline confirms the researcher’s labeled fix date, not independent validation of deployment or complete remediation."
     ]
   },
   "content_scope": "historical_defensive_summary",
