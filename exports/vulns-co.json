@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-20T14:43:15Z",
+  "latest_reviewed_at": "2026-12-21T14:18:46Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -9770,7 +9770,7 @@
       ],
       "summary": "Facebook checked possession of a phone without separately checking permission to add it to the selected account for recovery. The 2013 researcher disclosure reports a $20,000 award. The lesson still applies: controlling a recovery phone does not prove ownership of the account it will recover.",
       "root_cause": "Phone possession and requester reauthentication did not establish permission to change the selected account. The missing boundary was authorization over the account receiving a recovery factor.",
-      "impact": "The researcher describes account takeover without victim interaction, requiring a researcher-controlled account and phone. The demonstrated flow reached password recovery; broader account coverage is the researcher’s claim.",
+      "impact": "The researcher reports completing account recovery and changing the password without victim interaction, with a researcher-controlled account and phone. The broader claim of access to any account is not independently verified.",
       "defensive_takeaways": [
         "Bind recovery-factor enrollment to the authenticated subject and authorized account.",
         "Possession of a new factor cannot substitute for authority over the account it will recover."
@@ -9809,7 +9809,7 @@
           "precision": "day",
           "basis": "explicit",
           "source_id": "researcher-writeup",
-          "note": null
+          "note": "Researcher timeline records both acknowledgment and fix on May 28, 2013; independent deployment timing is unverified."
         },
         "paid": {
           "value": null,
@@ -9847,7 +9847,7 @@
           "title": "Hijacking a Facebook Account with SMS",
           "type": "researcher",
           "author": "Jack Whitton",
-          "retrieved_at": "2026-10-03T14:00:08Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward",
             "dates",
@@ -9862,7 +9862,7 @@
           "title": "Facebook 2019 Bug Bounty retrospective, official Spanish edition",
           "type": "vendor",
           "author": "Dan Gurfinkel / Facebook",
-          "retrieved_at": "2026-10-03T14:00:08Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward"
           ]
@@ -9871,12 +9871,13 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-03T14:00:08Z",
-        "method": "Read the original dated researcher article and its report-specific award statement. Reviewed later official denomination context separately.",
+        "reviewed_at": "2026-12-21T14:18:46Z",
+        "method": "Rechecked the dated researcher disclosure, report and fix timeline, individual award statement and later official Facebook USD context. No live testing or independent settlement evidence.",
         "limitations": [
           "Exact award and payment dates are unknown; assigned does not establish paid.",
           "Currency is inferred from later official program context, not explicit in the individual award statement.",
-          "Researcher reports the fix added account-specific permission validation; implementation and discovery history are not supplied."
+          "Researcher reports the fix added account-specific permission validation; implementation and discovery history are not supplied.",
+          "The source reports a completed password change but provides no independent evidence of population-wide impact or exploitation in the wild."
         ]
       },
       "content_scope": "historical_defensive_summary",
@@ -10124,7 +10125,7 @@
           "precision": "day",
           "basis": "explicit",
           "source_id": "researcher-writeup",
-          "note": "Explicit Timeline entry labeled Bug #1."
+          "note": "Researcher timeline explicitly labels this as Bug #1 fixed; independent deployment timing and implementation are unverified."
         },
         "paid": {
           "value": null,
@@ -10162,7 +10163,7 @@
           "title": "Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover",
           "type": "researcher",
           "author": "Youssef Sammouda",
-          "retrieved_at": "2026-10-03T12:49:20Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward",
             "dates",
@@ -10178,7 +10179,7 @@
           "title": "Facebook Bug Bounty and BountyCon US-dollar reporting",
           "type": "vendor",
           "author": "Dan Gurfinkel / Facebook",
-          "retrieved_at": "2026-10-03T12:49:20Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward"
           ]
@@ -10187,15 +10188,16 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-03T12:49:20Z",
-        "method": "Freshly read the primary article and official denomination context; compared report boundaries against the existing backend record. No live testing.",
+        "reviewed_at": "2026-12-21T14:18:46Z",
+        "method": "Rechecked the researcher article header, the separately labeled Bug #1 report, fix and award dates, and earlier official Meta program currency context. Retained the existing bounded technical interpretation; no live testing.",
         "limitations": [
           "Researcher-reported award, not vendor-confirmed payment; settlement date remains unknown.",
           "USD is contextual inference with an almost five-year gap, not an individual receipt.",
           "Original publication and earliest disclosure remain unknown.",
           "The narrative puts Bug #2 after reporting Bug #1; the labeled timeline orders reports oppositely. Dates follow labels without reconciling the conflict.",
           "Execution is researcher-reported; completed account takeover, population-wide exposure and exact patch coverage are not independently established.",
-          "The article-wide zero-click framing should not be generalized to this interaction-dependent finding."
+          "The article-wide zero-click framing should not be generalized to this interaction-dependent finding.",
+          "The timeline confirms the researcher’s labeled fix date, not independent validation of deployment or complete remediation."
         ]
       },
       "content_scope": "historical_defensive_summary",
@@ -10284,7 +10286,7 @@
           "precision": "day",
           "basis": "explicit",
           "source_id": "researcher-writeup",
-          "note": "Timeline entry specifically identified as Bug #2."
+          "note": "Researcher timeline explicitly labels this as Bug #2 fixed; independent deployment timing and implementation are unverified."
         },
         "paid": {
           "value": null,
@@ -10322,7 +10324,7 @@
           "title": "Multiple XSS in Meta Conversion API Gateway Leading to Zero-Click Account Takeover",
           "type": "researcher",
           "author": "Youssef Sammouda",
-          "retrieved_at": "2026-10-03T09:50:24Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward",
             "dates",
@@ -10338,7 +10340,7 @@
           "title": "Facebook Bug Bounty and BountyCon US-dollar reporting",
           "type": "vendor",
           "author": "Dan Gurfinkel / Facebook",
-          "retrieved_at": "2026-10-03T09:50:24Z",
+          "retrieved_at": "2026-12-21T14:18:46Z",
           "supports": [
             "reward"
           ]
@@ -10347,15 +10349,16 @@
       "primary_source_id": "researcher-writeup",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-03T09:50:24Z",
-        "method": "Read the primary article and separately assigned reward timeline; reviewed official currency context and checked the existing report inventory for duplicate identity.",
+        "reviewed_at": "2026-12-21T14:18:46Z",
+        "method": "Rechecked the researcher article header, the separately labeled Bug #2 report, fix and award dates, and earlier official Meta program currency context. Retained the existing bounded technical interpretation; no live testing.",
         "limitations": [
           "Researcher-reported award; neither vendor confirmation of this individual award nor payment settlement was established.",
           "USD denomination uses official program context published five years before the award and is not an individual payment audit.",
           "Original publication remains unknown; current archive dates must not inflate recency.",
           "Only the backend configuration-to-script finding, labeled Bug #2, is included. The article also describes a different client-side finding with a separate award.",
           "Configuration-write prerequisites, remediation implementation and broad deployment or employee-system consequences are not independently verified.",
-          "The narrative places investigation of Bug #2 after reporting Bug #1, while the labeled timeline dates Bug #2 first. Recorded event dates follow the explicit labels; no corrected chronology is inferred."
+          "The narrative places investigation of Bug #2 after reporting Bug #1, while the labeled timeline dates Bug #2 first. Recorded event dates follow the explicit labels; no corrected chronology is inferred.",
+          "The timeline confirms the researcher’s labeled fix date, not independent validation of deployment or complete remediation."
         ]
       },
       "content_scope": "historical_defensive_summary",

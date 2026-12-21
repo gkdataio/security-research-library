@@ -20,7 +20,7 @@ Phone possession and requester reauthentication did not establish permission to 
 <a id="bounded-impact"></a>
 ## What the evidence shows
 
-The researcher describes account takeover without victim interaction, requiring a researcher-controlled account and phone\. The demonstrated flow reached password recovery; broader account coverage is the researcher’s claim\.
+The researcher reports completing account recovery and changing the password without victim interaction, with a researcher-controlled account and phone\. The broader claim of access to any account is not independently verified\.
 
 ## Defensive lessons
 
@@ -43,22 +43,23 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 - **public disclosure:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **reported:** 2013-05-23; precision: day; basis: explicit; source: [Hijacking a Facebook Account with SMS](<https://whitton.io/articles/hijacking-a-facebook-account-with-sms/>) (source ID: researcher-writeup).
 - **awarded:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
-- **fixed:** 2013-05-28; precision: day; basis: explicit; source: [Hijacking a Facebook Account with SMS](<https://whitton.io/articles/hijacking-a-facebook-account-with-sms/>) (source ID: researcher-writeup).
+- **fixed:** 2013-05-28; precision: day; basis: explicit; source: [Hijacking a Facebook Account with SMS](<https://whitton.io/articles/hijacking-a-facebook-account-with-sms/>) (source ID: researcher-writeup). Researcher timeline records both acknowledgment and fix on May 28, 2013; independent deployment timing is unverified\.
 - **paid:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **award announced:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **mitigated:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 
 ## Verification limits
 
-Reviewed: 2026-10-03T14:00:08Z. Read the original dated researcher article and its report-specific award statement\. Reviewed later official denomination context separately\.
+Reviewed: 2026-12-21T14:18:46Z. Rechecked the dated researcher disclosure, report and fix timeline, individual award statement and later official Facebook USD context\. No live testing or independent settlement evidence\.
 
 - Exact award and payment dates are unknown; assigned does not establish paid\.
 - Currency is inferred from later official program context, not explicit in the individual award statement\.
 - Researcher reports the fix added account-specific permission validation; implementation and discovery history are not supplied\.
+- The source reports a completed password change but provides no independent evidence of population-wide impact or exploitation in the wild\.
 
 ## Sources and attribution
 
-- [Hijacking a Facebook Account with SMS](<https://whitton.io/articles/hijacking-a-facebook-account-with-sms/>) — Jack Whitton; source ID: researcher-writeup; retrieved 2026-10-03T14:00:08Z.
-- [Facebook 2019 Bug Bounty retrospective, official Spanish edition](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-03T14:00:08Z.
+- [Hijacking a Facebook Account with SMS](<https://whitton.io/articles/hijacking-a-facebook-account-with-sms/>) — Jack Whitton; source ID: researcher-writeup; retrieved 2026-12-21T14:18:46Z.
+- [Facebook 2019 Bug Bounty retrospective, official Spanish edition](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-12-21T14:18:46Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
