@@ -26,6 +26,7 @@ The report demonstrated sandboxed renderer memory corruption\. A sandbox escape 
 
 - Check-removal optimizations must preserve initialization guarantees across all control-flow paths\.
 - Separate a compiler fix, stable-release availability and public report access in remediation records\.
+- The October 28, 2025 stable release identifies Linux 142\.0\.7444\.59, Windows 142\.0\.7444\.59/60 and macOS 142\.0\.7444\.60 as the historical releases containing the fix\. Use a currently supported, fully updated browser rather than installing this old release\.
 
 ## Award and evidence
 
@@ -59,7 +60,7 @@ Reviewed: 2026-10-02T16:21:50Z. Read the public rendered Chromium issue and offi
 ## Sources and attribution
 
 - [Chromium issue 450618029](<https://issues.chromium.org/issues/450618029>) — Google Chromium security team; source ID: vendor-report; retrieved 2026-10-02T16:21:50Z.
-- [Chrome Stable Channel Update for Desktop, 2025-10-28](<https://chromereleases.googleblog.com/2025/10/stable-channel-update-for-desktop_28.html?hl=fr>) — Google Chrome team; source ID: release; retrieved 2026-10-02T16:21:00Z.
+- [Chrome Stable Channel Update for Desktop, 2025-10-28](<https://chromereleases.googleblog.com/2025/10/stable-channel-update-for-desktop_28.html?hl=fr>) — Google Chrome team; source ID: release; retrieved 2026-12-22T14:21:14Z.
 - [Security rewards at Google: Two MEEELLION Dollars Later](<https://blog.chromium.org/2013/08/security-rewards-at-google-two.html>) — Chromium team; source ID: currency-context; retrieved 2026-10-02T16:08:00Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).

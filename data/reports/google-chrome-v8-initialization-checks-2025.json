@@ -26,7 +26,8 @@
   "impact": "The report demonstrated sandboxed renderer memory corruption. A sandbox escape or full-machine compromise is not established.",
   "defensive_takeaways": [
     "Check-removal optimizations must preserve initialization guarantees across all control-flow paths.",
-    "Separate a compiler fix, stable-release availability and public report access in remediation records."
+    "Separate a compiler fix, stable-release availability and public report access in remediation records.",
+    "The October 28, 2025 stable release identifies Linux 142.0.7444.59, Windows 142.0.7444.59/60 and macOS 142.0.7444.60 as the historical releases containing the fix. Use a currently supported, fully updated browser rather than installing this old release."
   ],
   "reward": {
     "amount": 50000,
@@ -130,7 +131,7 @@
       "title": "Chrome Stable Channel Update for Desktop, 2025-10-28",
       "type": "vendor",
       "author": "Google Chrome team",
-      "retrieved_at": "2026-10-02T16:21:00Z",
+      "retrieved_at": "2026-12-22T14:21:14Z",
       "supports": [
         "reward",
         "dates",
