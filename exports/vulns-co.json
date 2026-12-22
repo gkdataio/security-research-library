@@ -2,7 +2,7 @@
   "schema_version": "1.2.0",
   "dataset": "security-research-library",
   "as_of": "2026-10-03",
-  "latest_reviewed_at": "2026-12-21T14:18:46Z",
+  "latest_reviewed_at": "2026-12-22T14:21:14Z",
   "purpose": "Historical public-disclosure research and defensive skill development for authorized reviews",
   "inclusion_policy": {
     "minimum_individual_award": 10000,
@@ -3841,7 +3841,8 @@
       "impact": "The report demonstrated sandboxed renderer memory corruption. A sandbox escape or full-machine compromise is not established.",
       "defensive_takeaways": [
         "Check-removal optimizations must preserve initialization guarantees across all control-flow paths.",
-        "Separate a compiler fix, stable-release availability and public report access in remediation records."
+        "Separate a compiler fix, stable-release availability and public report access in remediation records.",
+        "The October 28, 2025 stable release identifies Linux 142.0.7444.59, Windows 142.0.7444.59/60 and macOS 142.0.7444.60 as the historical releases containing the fix. Use a currently supported, fully updated browser rather than installing this old release."
       ],
       "reward": {
         "amount": 50000,
@@ -3945,7 +3946,7 @@
           "title": "Chrome Stable Channel Update for Desktop, 2025-10-28",
           "type": "vendor",
           "author": "Google Chrome team",
-          "retrieved_at": "2026-10-02T16:21:00Z",
+          "retrieved_at": "2026-12-22T14:21:14Z",
           "supports": [
             "reward",
             "dates",
@@ -5991,7 +5992,8 @@
         "Bind recovery delivery to verified account state and validate security-sensitive input contracts.",
         "Review recovery paths independently of primary authentication and optional SSO.",
         "Vendor remediation added end-to-end reset tests covering address handling, email generation and content; review the whole recovery contract rather than one validation function.",
-        "Separate patch deployment from compromise assessment; apply the vendor’s incident-response guidance where compromise is suspected."
+        "Separate patch deployment from compromise assessment; apply the vendor’s incident-response guidance where compromise is suspected.",
+        "GitLab’s January 2024 advisory lists the first corrected releases for each affected branch: 16.1.6, 16.2.9, 16.3.7, 16.4.5, 16.5.6, 16.6.4 and 16.7.2. Its updated recommendation calls for 16.5.7, 16.6.5, 16.7.3 or newer to avoid a separate database migration issue. These are historical versions; follow the current supported upgrade path."
       ],
       "reward": {
         "amount": 35000,
@@ -6093,7 +6095,7 @@
           "title": "GitLab Critical Security Release: 16.7.2, 16.6.4, 16.5.6",
           "type": "vendor",
           "author": "GitLab",
-          "retrieved_at": "2026-10-02T21:18:25Z",
+          "retrieved_at": "2026-12-22T14:21:14Z",
           "supports": [
             "dates",
             "cve",
@@ -7856,7 +7858,7 @@
           "precision": null,
           "basis": "not_reported",
           "source_id": null,
-          "note": "The researcher records fix confirmation on February 24, 2022 and removal within hours. The exact deployment date is not independently established."
+          "note": "The researcher reports fix confirmation on February 24, 2022. Meta publicly confirmed remediation in its July 20, 2022 bulletin; neither source establishes the precise deployment time."
         },
         "paid": {
           "value": null,
@@ -7894,7 +7896,7 @@
           "title": "How Meta and the security industry collaborate to secure the internet",
           "type": "vendor",
           "author": "Meta Engineering",
-          "retrieved_at": "2026-10-02T20:20:00Z",
+          "retrieved_at": "2026-12-22T14:21:14Z",
           "supports": [
             "reward",
             "dates",
@@ -7908,7 +7910,7 @@
           "title": "Instagram App Access Token",
           "type": "researcher",
           "author": "Philippe Harewood",
-          "retrieved_at": "2026-10-02T20:20:00Z",
+          "retrieved_at": "2026-12-22T14:21:14Z",
           "supports": [
             "reward",
             "dates",
@@ -7923,7 +7925,7 @@
           "title": "Facebook Bug Bounty and BountyCon US-dollar reporting",
           "type": "vendor",
           "author": "Dan Gurfinkel / Facebook",
-          "retrieved_at": "2026-10-02T20:20:00Z",
+          "retrieved_at": "2026-12-22T14:21:14Z",
           "supports": [
             "reward"
           ]
@@ -7932,8 +7934,8 @@
       "primary_source_id": "vendor-bulletin",
       "verification": {
         "status": "included",
-        "reviewed_at": "2026-10-02T20:20:00Z",
-        "method": "Matched Meta’s named researcher and report-specific award to its directly linked technical article. Separated credential exposure, observed metadata access and vendor-stated containment.",
+        "reviewed_at": "2026-12-22T14:21:14Z",
+        "method": "Rechecked Meta’s July 2022 bulletin against the researcher’s timeline and bounded impact account, and the February 2020 official USD program context. The vendor confirms the base award and remediation, not settlement or an exact deployment date. No target testing.",
         "limitations": [
           "The vendor confirms the base; bonus breakdown and report/award timeline are researcher-reported.",
           "Original researcher publication and exact fix deployment are uncertain; the vendor bulletin supplies the publication date used here.",

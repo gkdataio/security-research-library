@@ -45,14 +45,14 @@ Publication window: historical / outside the preferred window; reviewed as of 20
 - **public disclosure:** 2022-07-20; precision: day; basis: explicit; source: [How Meta and the security industry collaborate to secure the internet](<https://engineering.fb.com/2022/07/20/security/how-meta-and-the-security-industry-collaborate-to-secure-the-internet/>) (source ID: vendor-bulletin). Vendor discussion and direct researcher link establish public availability by this date, not the earliest possible disclosure\.
 - **reported:** 2022-02-24; precision: day; basis: explicit; source: [Instagram App Access Token](<https://philippeharewood.com/instagram-app-access-token/>) (source ID: researcher-writeup).
 - **awarded:** 2022-05-19; precision: day; basis: explicit; source: [Instagram App Access Token](<https://philippeharewood.com/instagram-app-access-token/>) (source ID: researcher-writeup).
-- **fixed:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded. The researcher records fix confirmation on February 24, 2022 and removal within hours\. The exact deployment date is not independently established\.
+- **fixed:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded. The researcher reports fix confirmation on February 24, 2022\. Meta publicly confirmed remediation in its July 20, 2022 bulletin; neither source establishes the precise deployment time\.
 - **paid:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 - **award announced:** 2022-07-20; precision: day; basis: explicit; source: [How Meta and the security industry collaborate to secure the internet](<https://engineering.fb.com/2022/07/20/security/how-meta-and-the-security-industry-collaborate-to-secure-the-internet/>) (source ID: vendor-bulletin). Public vendor confirmation; an earlier researcher announcement is possible\.
 - **mitigated:** Unknown; precision: unknown; basis: not\_reported; source: Not recorded.
 
 ## Verification limits
 
-Reviewed: 2026-10-02T20:20:00Z. Matched Meta’s named researcher and report-specific award to its directly linked technical article\. Separated credential exposure, observed metadata access and vendor-stated containment\.
+Reviewed: 2026-12-22T14:21:14Z. Rechecked Meta’s July 2022 bulletin against the researcher’s timeline and bounded impact account, and the February 2020 official USD program context\. The vendor confirms the base award and remediation, not settlement or an exact deployment date\. No target testing\.
 
 - The vendor confirms the base; bonus breakdown and report/award timeline are researcher-reported\.
 - Original researcher publication and exact fix deployment are uncertain; the vendor bulletin supplies the publication date used here\.
@@ -61,8 +61,8 @@ Reviewed: 2026-10-02T20:20:00Z. Matched Meta’s named researcher and report-spe
 
 ## Sources and attribution
 
-- [How Meta and the security industry collaborate to secure the internet](<https://engineering.fb.com/2022/07/20/security/how-meta-and-the-security-industry-collaborate-to-secure-the-internet/>) — Meta Engineering; source ID: vendor-bulletin; retrieved 2026-10-02T20:20:00Z.
-- [Instagram App Access Token](<https://philippeharewood.com/instagram-app-access-token/>) — Philippe Harewood; source ID: researcher-writeup; retrieved 2026-10-02T20:20:00Z.
-- [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-10-02T20:20:00Z.
+- [How Meta and the security industry collaborate to secure the internet](<https://engineering.fb.com/2022/07/20/security/how-meta-and-the-security-industry-collaborate-to-secure-the-internet/>) — Meta Engineering; source ID: vendor-bulletin; retrieved 2026-12-22T14:21:14Z.
+- [Instagram App Access Token](<https://philippeharewood.com/instagram-app-access-token/>) — Philippe Harewood; source ID: researcher-writeup; retrieved 2026-12-22T14:21:14Z.
+- [Facebook Bug Bounty and BountyCon US-dollar reporting](<https://about.fb.com/ltam/news/2020/02/una-mirada-retrospectiva-a-los-aspectos-mas-destacados-de-bug-bounty-2019/>) — Dan Gurfinkel / Facebook; source ID: currency-context; retrieved 2026-12-22T14:21:14Z.
 
 Original summary: Security Research Library contributors, CC BY 4.0. Linked sources retain their own rights. [License scope](../../LICENSE.md).
